@@ -1,6 +1,87 @@
 {
-  "generated": "2026-11-29T19:44:52.728Z",
+  "generated": "2026-11-30T01:43:16.816Z",
   "news": [
+    {
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "desc": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "date": "Nov 30, 2026",
+      "rawDate": "Mon, 30 Nov 2026 00:58:10 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Google stops construction on Belgian data center over permit dispute",
+      "desc": "Google stopped construction on a data center in Belgium amid a permit dispute with regional authorities who said the construction was underway without proper approval. \"It was found that a building of",
+      "link": "https://thehill.com/policy/technology/6247546-google-stops-construction-on-belgium-data-center-over-permit-dispute/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 23:58:29 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Colom presses for tech jobs to go to Americans",
+      "desc": "Mississippi Sen.-elect Scott Colom (D) pushed for more tech jobs to go to Americans instead of people from outside the country. “For example, you probably haven't heard a Democrat say this, but when i",
+      "link": "https://thehill.com/business/6247697-scott-colom-presses-for-tech-jobs-to-go-to-americans/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 23:52:56 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "GOP rep calls for global AI guardrails",
+      "desc": "Rep. Brian Fitzpatrick (R-Pa.) on Sunday called for global cooperation in implementing guardrails on AI to avoid possible risks that the technology poses internationally. CBS News's chief White House ",
+      "link": "https://thehill.com/homenews/house/6247415-gop-rep-calls-for-global-ai-guardrails/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 22:27:28 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "This week on the Hill: Congress returns from break with shutdown deadline, Nvidia CEO in spotlight",
+      "desc": "Congress returns to Washington this week after the Thanksgiving break with a packed agenda and just a short window left to move major legislation before the end of the year. At the top of the list is ",
+      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 22:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Moreno calls on Khanna to sell stocks, bonds, equities, business interests &#8216;immediately&#8217;",
+      "desc": "Sen. Bernie Moreno (R-Ohio) on Sunday pressed Rep. Ro Khanna (D-Calif.) to sell financial holdings after he denied knowing about Nvidia CEO Jensen Huang’s extramarital affair with an alleged Chinese s",
+      "link": "https://thehill.com/homenews/6247354-moreno-khanna-nvidia-stock-controversy/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 21:28:01 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "College class finds that Khanna trades more stocks than anyone in Congress",
+      "desc": "An undergraduate college class at Georgetown University reported that Rep. Ro Khanna (D-Calif.) traded more stocks than any member of Congress, according to disclosed trading activity, amid backlash f",
+      "link": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 21:06:28 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "SpaceX labels report of Iran using Starlink to attack US &#039;patently false&#039;",
+      "desc": "Elon Musk’s SpaceX on Sunday denied a report that Iranian forces allegedly used its Starlink satellite internet service to support military operations against U.S. forces in the Middle East, calling f",
+      "link": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 20:28:46 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Van Hollen says voters are hungry for change, haven&#039;t fully &#039;hired&#039; Democrats",
+      "desc": "Sen. Chris Van Hollen (D-Md.), who is running for Senate majority leader, said Sunday that American voters desire change deeply but aren’t fully backing Democrats after casting their ballots for them ",
+      "link": "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
+      "date": "Nov 29, 2026",
+      "rawDate": "Sun, 29 Nov 2026 20:18:22 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "Nikki Haley says GOP does not &#039;want to go back to the days before Trump&#039;",
       "desc": "Nikki Haley, former U.S. ambassador to the United Nations, on Sunday said the Republican Party does not \"want to go back to the days before\" President Trump's MAGA movement following the party's sweep",
@@ -25,8 +106,8 @@
       "link": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
       "date": "Nov 29, 2026",
       "rawDate": "Sun, 29 Nov 2026 18:42:31 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
@@ -47,51 +128,6 @@
       "tag": "safety"
     },
     {
-      "title": "Auchincloss argues AI should lower medical costs, help fund trade schools",
-      "desc": "Rep. Jake Auchincloss (D-Mass.) argued Sunday that AI can help to lower medical costs following an election cycle where voters identified their top issue as the economy and cost of living. “I think th",
-      "link": "https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 18:18:48 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
-      "desc": "Rep. Ro Khanna (D-Calif.) on Sunday denied knowing about Nvidia CEO Jensen Huang's extramarital affair with an alleged Chinese spy before the lawmaker sold company stock. \"Meet the Press\" host Kristen",
-      "link": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 17:55:49 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Hassett says US can still &#8216;win the race&#8217; despite chips getting into &#8216;bad hands&#8217;",
-      "desc": "Kevin Hassett, the director of the National Economic Council (NEC), said Sunday that the U.S. can still win the AI race against China, downplaying concerns that some of Nvidia’s most advanced chips ma",
-      "link": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 17:28:42 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Affordability is a reproductive rights issue — Congress should act like it",
-      "desc": "People deserve the resources and support to raise the families they want, as well as the freedom to decide when to take on that responsibility.",
-      "link": "https://thehill.com/opinion/healthcare/6243401-congress-affordability-reproductive-rights/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 17:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "GOP senators should stop digging and stand up to Trump’s lawless attack on the GAO",
-      "desc": "Senate Republicans are accused of violating law and precedent by attempting to fast-track the nomination of Eric Ueland for comptroller general without a standalone hearing or public input.",
-      "link": "https://thehill.com/opinion/white-house/6245736-gop-trample-gao-law/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 17:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Khanna admits to using AI on photo after backlash",
       "desc": "Rep. Ro Khanna (D-Calif.) on Sunday admitted to using AI to alter a photo taken over the weekend after he was met with backlash online. \"Yes, we used AI to blur out one of the family pictures for priv",
       "link": "https://thehill.com/homenews/house/6246559-ro-khanna-admitted-ai-photo/",
@@ -101,7 +137,7 @@
       "tag": "technology"
     },
     {
-      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
       "desc": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
       "link": "https://www.wired.com/live/cyber-monday-live-2026/",
       "date": "Nov 29, 2026",
@@ -124,17 +160,8 @@
       "link": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
       "date": "Nov 29, 2026",
       "rawDate": "Sun, 29 Nov 2026 16:22:27 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Ricketts says Huang has &#8216;no credibility,&#8217; Nvidia reinstatement &#8216;doesn&#8217;t absolve&#8217; him",
-      "desc": "Sen. Pete Ricketts (R-Neb.) said Sunday that Nvidia CEO Jensen Huang has “no credibility” and his return “doesn’t absolve” him or the company ahead of the tech leader’s hearing before the Senate Banki",
-      "link": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 16:22:27 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
+      "source": "The Hill Tech",
+      "tag": "technology"
     },
     {
       "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
@@ -146,15 +173,6 @@
       "tag": "technology"
     },
     {
-      "title": "Democratic governor says he set up Trump Accounts for his children",
-      "desc": "Colorado Gov. Jared Polis (D) said he signed his children up for Trump Accounts, which were launched earlier this year and are growing steadily in popularity among Americans. “This weekend we set up T",
-      "link": "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 15:08:51 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Ann Arbor ice cream shop earns national award in non-dairy category",
       "desc": "The Ann Arbor business received recognition for its Non-Dairy Peanut Butter Cookie Dough flavor.",
       "link": "https://www.mlive.com/news/ann-arbor/2026/11/ann-arbor-ice-cream-shop-earns-second-place-national-award-in-non-dairy-category.html",
@@ -162,24 +180,6 @@
       "rawDate": "Sun, 29 Nov 2026 15:00:00 +0000",
       "source": "MLive Business",
       "tag": "associations"
-    },
-    {
-      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-      "desc": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 14:16:10 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "desc": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
-      "link": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 12:25:08 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Michigan-linked healthcare providers warned by FTC about deceptive pricing",
@@ -234,15 +234,6 @@
       "rawDate": "Sun, 29 Nov 2026 11:00:00 +0000",
       "source": "MLive Business",
       "tag": "associations"
-    },
-    {
-      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-      "desc": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-      "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-      "date": "Nov 29, 2026",
-      "rawDate": "Sun, 29 Nov 2026 10:25:05 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Trump says SEC&#039;s Atkins will make use of the term &#039;SI&#039; mandatory",
@@ -416,15 +407,6 @@
       "tag": "associations"
     },
     {
-      "title": "FIFA: &#039;Limited set of personal and business information&#039; stolen in cyber attack",
-      "desc": "FIFA, the international governing body for soccer, said Thursday that it had been subject to a cyberattack that resulted in a “limited set of personal and business information\" that was stolen.  “FIFA",
-      "link": "https://thehill.com/policy/technology/6244786-fifa-cyberattack-personal-data/",
-      "date": "Nov 26, 2026",
-      "rawDate": "Thu, 26 Nov 2026 18:10:00 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Michigan tribal leader says federal energy bill has ‘blindsided Indian country’",
       "desc": "Michigan tribal leaders traveled to Washington, D.C. to oppose a the piece of legislation, warning it weakens key environmental protections and could fast-track infrastructure projects on tribal lands",
       "link": "https://www.mlive.com/politics/2026/11/michigan-tribal-leader-says-federal-energy-bill-has-blindsided-indian-country.html",
@@ -441,15 +423,6 @@
       "rawDate": "Thu, 26 Nov 2026 15:35:00 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Denny’s celebrates Jensen Huang return to Nvidia: ‘Your booth is waiting’",
-      "desc": "Denny’s, the popular breakfast spot, celebrated Jensen Huang’s return as Nvidia CEO on Wednesday, highlighting its decades-long ties to the embattled tech executive. The diner chain said it restored a",
-      "link": "https://thehill.com/policy/technology/6244572-dennys-jensen-huang-nvidia-comeback-trump-administration/",
-      "date": "Nov 26, 2026",
-      "rawDate": "Thu, 26 Nov 2026 14:31:31 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "Saginaw’s Temple Theatre to host judicial documentary",
@@ -504,15 +477,6 @@
       "rawDate": "Wed, 25 Nov 2026 22:19:56 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Talarico, Cruz push for Space Academy to be in Texas",
-      "desc": "Sen. Ted Cruz (R) and Sen.-elect James Talarico (D), who are poised to hold Texas's two seats in the upper chamber for at least the next four years, are campaigning together in a rare bipartisan move ",
-      "link": "https://thehill.com/homenews/senate/6243899-cruz-talarico-bipartisan-trump-space-academy/",
-      "date": "Nov 25, 2026",
-      "rawDate": "Wed, 25 Nov 2026 22:16:03 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "Bill Clinton, Barack Obama disciple nearing decision on 2028 presidential campaign",

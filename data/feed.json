@@ -1,14 +1,50 @@
 {
-  "generated": "2026-12-05T23:39:04.253Z",
+  "generated": "2026-12-06T05:01:43.408Z",
   "news": [
+    {
+      "title": "Democratic governors pick Hobbs to lead their campaign arm",
+      "desc": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the D",
+      "link": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 03:31:33 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Fort Hood shooter&#039;s attorney calls execution a &#039;barbaric and politicized spectacle&#039;",
+      "desc": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. ",
+      "link": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 02:22:31 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "US military investigating if friendly fire downed F-16 near Iran",
+      "desc": "U.S. military officials are investigating whether friendly fire downed the U.S. military F-16 fighter jet which went down into the Strait of Hormuz on Friday, a source familiar with the matter, who sp",
+      "link": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 01:12:58 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Michigan Sen.-elect Abdul El-Sayed lands book deal before taking office",
+      "desc": "U.S. Sen.-elect Abdul El-Sayed, a Democrat, will write a book exploring his public service career and vision for the country.",
+      "link": "https://www.mlive.com/politics/2026/12/michigan-sen-elect-abdul-el-sayed-lands-book-deal-before-taking-office.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 01:05:26 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
     {
       "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
       "desc": "Nvidia CEO Jensen Huang was grilled by lawmakers on both sides of the aisle this week and is likely to face more tough questioning as he prepares to testify before the House Intelligence Committee on ",
       "link": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
       "date": "Dec 5, 2026",
       "rawDate": "Sat, 05 Dec 2026 23:08:37 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
+      "source": "The Hill Politics",
+      "tag": "government"
     },
     {
       "title": "Mumps case reported at Ottawa County school",
@@ -92,15 +128,6 @@
       "tag": "government"
     },
     {
-      "title": "All sides of the Iran War are finding incentives to escalate",
-      "desc": "The global economy is rapidly accelerating towards a horizon in which all three sides of this war are incentivized to escalate unilaterally.",
-      "link": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
-      "date": "Dec 5, 2026",
-      "rawDate": "Sat, 05 Dec 2026 18:00:00 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
       "title": "CDC releases measles alert as cases climb",
       "desc": "The Centers for Disease Control and Prevention (CDC) issued its first health alert on measles in over a year late Friday as total infections across the country near 7,000. In the notice, the CDC said ",
       "link": "https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/",
@@ -133,17 +160,8 @@
       "link": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
       "date": "Dec 5, 2026",
       "rawDate": "Sat, 05 Dec 2026 17:29:15 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "The Memo: Jensen Huang controversy exposes Trump’s weaker hold on GOP",
-      "desc": "The furor over Nvidia CEO Jensen Huang is revealing a post-midterms Republican Party that is more willing to go against President Trump’s marching orders – for now, at least. The questioning of Huang ",
-      "link": "https://thehill.com/homenews/analysis/6260720-senate-questions-jensen-huang-ai/",
-      "date": "Dec 5, 2026",
-      "rawDate": "Sat, 05 Dec 2026 17:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Tech",
+      "tag": "technology"
     },
     {
       "title": "Saginaw County credit union hires new senior VP",
@@ -533,15 +551,6 @@
       "tag": "education"
     },
     {
-      "title": "GOP senator compares Jensen Huang to a ‘flip-flopping’ catfish after heated hearing",
-      "desc": "John Kennedy (R-La.) continued to take swipes at Nvidia CEO Jensen Huang after a combative hearing before a Senate committee on Thursday.",
-      "link": "https://www.mlive.com/politics/2026/12/gop-senator-compares-jensen-huang-to-a-flip-flopping-catfish-after-heated-hearing.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 18:14:41 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Nashville Zoo celebrates after zoning board denies application for nearby data center",
       "desc": "During Thursday's hearing, Nashville Zoo representatives argued DC Blox does not have an issued permit or vested rights that would allow the project to move forward under the previous zoning classific",
       "link": "https://thehill.com/homenews/state-watch/6259845-nashville-zoo-zoning-board-data-center/",
@@ -889,15 +898,6 @@
       "link": "https://thehill.com/policy/defense/6255278-air-force-officer-released/",
       "date": "Dec 2, 2026",
       "rawDate": "Wed, 02 Dec 2026 22:26:29 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
-      "desc": "BRUSSELS (AP) — The United States on Wednesday warned against allowing Russia’s war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the",
-      "link": "https://thehill.com/policy/international/marco-rubio-ukraine-russia-war-europe-nato/",
-      "date": "Dec 2, 2026",
-      "rawDate": "Wed, 02 Dec 2026 17:11:46 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
     }

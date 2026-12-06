@@ -1,22 +1,193 @@
 {
-  "generated": "2026-12-06T14:56:16.362Z",
+  "generated": "2026-12-06T22:12:32.190Z",
   "news": [
     {
-      "title": "Run AOC PAC faces FEC inquiry over name legality",
-      "desc": "A political action committee (PAC) launched to encourage Rep. Alexandria Ocasio-Cortez (D-N.Y.) to run for president in 2028 is facing scrutiny from the Federal Election Commission (FEC) over its use ",
-      "link": "https://thehill.com/homenews/campaign/6261954-fec-scrutinizes-run-aoc-pac/",
+      "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
+      "desc": "Lawmakers have just a few days to reach an agreement on a stopgap spending measure to keep the government funded beyond Dec. 11 and avert a potential shutdown. But the question rattling both parties i",
+      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/",
       "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 14:46:04 +0000",
+      "rawDate": "Sun, 06 Dec 2026 22:00:00 +0000",
       "source": "The Hill Politics",
       "tag": "government"
     },
     {
-      "title": "Live updates: Schumer won&#039;t seek 2028 reelection; Government funding deadline looms",
-      "desc": "Sen. Chuck Schumer (D-N.Y.), who was just re-elected Senate majority leader, says he will not seek re-election in 2028, heeding colleagues’ calls for a generational change in leadership. Schumer, who ",
-      "link": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+      "title": "Scott wants to &#039;turn New York red&#039; after Schumer retirement",
+      "desc": "Sen. Tim Scott (R-S.C.), the chair of the Senate Republicans’ campaign arm, said he wants the GOP to flip Senate Democratic Leader Chuck Schumer’s (N.Y.) seat in 2028 after the longtime senator announ",
+      "link": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
       "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 14:18:48 +0000",
+      "rawDate": "Sun, 06 Dec 2026 21:59:17 +0000",
       "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Warner commends Schumer: &#039;I could no more want this job than a hole in the head&#039;",
+      "desc": "Sen. Mark Warner (D-Va.) on Sunday commended Senate Minority Leader Chuck Schumer (D-N.Y.) over his work leading Democrats in the upper chamber after the Empire State senator announced his upcoming re",
+      "link": "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Michigan parents are being mailed letters about students’ AP potential for 126,231 students",
+      "desc": "State officials say the mailing is designed to flag students likely to score a 3 or higher on Advanced Placement (AP) exams and may be ready for college-level work.",
+      "link": "https://www.mlive.com/news/2026/12/michigan-parents-are-being-mailed-letters-about-students-ap-potential-for-126231-students.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 20:57:08 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Huckabee Sanders declares state of emergency in Arkansas after tornado",
+      "desc": "Arkansas Gov. Sarah Huckabee Sanders (R) declared a state of emergency Sunday after a tornado tore through the Northwest section of her state, destroying homes and businesses in some towns.  “I’ve jus",
+      "link": "https://thehill.com/policy/energy-environment/6262295-sarah-huckabee-sanders-state-of-emergency-arkansas-tornado/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 20:55:44 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "5 hospitalized after head-on crash in Ottawa County",
+      "desc": "One driver suffered serious injuries after police said her car crossed the center line and collided with an oncoming SUV.",
+      "link": "https://www.mlive.com/news/grand-rapids/2026/12/5-hospitalized-after-head-on-crash-in-ottawa-county.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 20:51:19 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Hassett says low jobs numbers attributed to reductions in jobs of &#039;illegal immigrants,&#039; federal employees",
+      "desc": "National Economic Council director Kevin Hassett on Sunday attributed the low jobs numbers in November to a reduction in jobs worked by undocumented immigrants and federal employees. Data from the Bur",
+      "link": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 20:18:57 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Democrats reflect on Schumer&#039;s leadership",
+      "desc": "Democrats are reflecting on Senate Minority Leader Chuck Schumer’s (D-N.Y.) leadership in the wake of his announcement that he will retire at the end of his current term. “For nearly fifty years, Chuc",
+      "link": "https://thehill.com/homenews/senate/6262228-obama-aoc-mamdani-react-schumer/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 20:00:44 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Blanche: DOJ doesn&#039;t have evidence of Nvidia breaking laws",
+      "desc": "Attorney General Todd Blanche said the Department of Justice (DOJ) doesn’t have any evidence that Nvidia broke U.S. export controls amid growing calls from lawmakers to issue a criminal referral for t",
+      "link": "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 19:56:40 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Man killed, woman injured after gunfire strikes vehicle on Detroit freeway",
+      "desc": "The victims’ vehicle was struck multiple times by gunfire late Saturday, state police said.",
+      "link": "https://www.mlive.com/news/2026/12/man-killed-woman-injured-after-gunfire-strikes-vehicle-on-detroit-freeway.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 19:45:26 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "5 New York Democrats that could run to succeed Schumer in 2028",
+      "desc": "Senate Democratic Leader Chuck Schumer (N.Y.) announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the stage for a poten",
+      "link": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 19:42:07 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Billionaire and longtime Trump friend eyes Senate bid after Schumer retirement shocker",
+      "desc": "“I’ve gotten calls about it.”",
+      "link": "https://www.mlive.com/politics/2026/12/billionaire-and-longtime-trump-friend-eyes-senate-bid-after-schumer-retirement-shocker.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 19:00:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask",
+      "desc": "Sen. Joni Ernst (R-Iowa) and Rep. Jason Crow (D-Colo.), both veterans, expressed concerns with a defense spending request from the Trump administration. “The president hasn't made the case to the Amer",
+      "link": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 18:20:36 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Schumer in bombshell announcement will retire from Senate in 2028: ‘It’s time to pass the torch’",
+      "desc": "New York Democrat was just chosen to serve as Senate majority leader.",
+      "link": "https://www.mlive.com/politics/2026/12/schumer-in-bombshell-announcement-will-retire-from-senate-in-2028-its-time-to-pass-the-torch.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 18:01:45 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "To improve healthcare, unlock the power of nurse practitioners",
+      "desc": "Nurse practitioners in several states are challenging mandatory collaborative practice agreements in court, arguing that these laws create unnecessary financial burdens and restrict patient access to ",
+      "link": "https://thehill.com/opinion/healthcare/6260819-np-physician-shortage-laws/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Schumer says leadership challenge did not influence retirement decision",
+      "desc": "Senate Democratic Leader Chuck Schumer (D-N.Y.) dismissed suggestions that the recent challenge to his leadership influenced his decision not to seek reelection in 2028, saying he was leaving office o",
+      "link": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 17:32:15 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Van Hollen: Schumer&#039;s retirement is &#039;right decision&#039;",
+      "desc": "Sen. Chris Van Hollen (D-Md.), who just lost his bid for Senate majority leader, said his opponent Sen. Chuck Schumer’s (D-N.Y.) retirement announcement was the “right decision.” “Well, I'm not surpri",
+      "link": "https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 17:20:41 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "75-year-old man arrested after fatal stabbing at Pontiac apartment complex",
+      "desc": "A 33-year-old man was fatally stabbed in the lobby of a Pontiac apartment complex, police said.",
+      "link": "https://www.mlive.com/news/2026/12/75-year-old-man-arrested-after-fatal-stabbing-at-pontiac-apartment-complex.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 17:16:38 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Waltz: Idea that Trump hasn&#039;t been tough on Russia &#039;kind of ridiculous&#039;",
+      "desc": "Mike Waltz, the soon-to-be White House press secretary, pushed back against the idea that President Trump “hasn't been tough on Russia,” despite the president’s historic coziness with Moscow. “This no",
+      "link": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 16:44:45 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "The exhaustion of facing racism has a name. Michigan experts discuss its toll",
+      "desc": "A Michigan teacher, along with a clinical social worker and a clinical psychologist at Wayne State University, discuss racial battle fatigue.",
+      "link": "https://www.mlive.com/news/2026/12/the-exhaustion-of-facing-racism-has-a-name-michigan-experts-discuss-its-toll.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 15:30:25 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize",
+      "desc": "President doubles down after ouster of award committee chair.",
+      "link": "https://www.mlive.com/politics/2026/12/8-wars-won-trump-makes-outrageous-new-claim-about-nobel-peace-prize.html",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "source": "MLive Politics",
       "tag": "government"
     },
     {
@@ -27,42 +198,6 @@
       "rawDate": "Sun, 06 Dec 2026 14:17:33 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "America&#039;s public lands can&#039;t afford another congressional reset",
-      "desc": "As a new Congress approaches, lawmakers have a brief window to pass the bipartisan America the Beautiful Act and the Fix Our Forests Act to address public lands maintenance and wildfire risks.",
-      "link": "https://thehill.com/opinion/energy-environment/6261068-congress-public-lands-reform/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "El-Sayed agrees to book deal on public service career and vision for the country",
-      "desc": "Sen.-elect Abdul El-Sayed (D-Mich.) agreed to a new deal with Crown Publishing Group, a subsidiary of Penguin Random House, for a book concerning his public service career and his vision for the count",
-      "link": "https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 13:46:45 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Our bet for Time&#8217;s &#8216;Person of the Year&#8217;",
-      "desc": "By naming Kalshi “Person of the Year,” Time can shine a bright light on practices that threaten our economy, our society and our politics.",
-      "link": "https://thehill.com/opinion/technology/6259245-kalshi-time-person-year/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 13:00:00 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Schumer to retire in 2028: &#039;It’s time to pass the torch&#039;",
-      "desc": "Sen. Chuck Schumer (D-N.Y.), who just survived a bruising race to be re-elected leader, says he will not seek re-election in 2028, heeding colleagues’ calls for a generational change in leadership. Sc",
-      "link": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 12:25:27 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
@@ -92,58 +227,31 @@
       "tag": "technology"
     },
     {
+      "title": "These 4 hang-ups could derail defense spending talks",
+      "desc": "The annual, must-pass defense policy bill is facing unusually stiff headwinds, becoming entangled in an end-of-year spending fight.  With just nine days until a Dec. 11 shutdown deadline, lawmakers ar",
+      "link": "https://thehill.com/policy/defense/6260282-these-4-hangups-could-derail-defense-spending-talks/",
+      "date": "Dec 6, 2026",
+      "rawDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
       "title": "RFK Jr. to face Democratic probes on measles, donors, vaccine policy",
       "desc": "Democrats in Congress are gearing up to probe Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. to hold him accountable for what they view as a series of failures to lead the nation’s to",
       "link": "https://thehill.com/policy/healthcare/6260596-democrats-probe-rfk-hhs/",
       "date": "Dec 6, 2026",
       "rawDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "&#039;Potentially revolutionary&#039;: New permitting reform law could reshape US energy landscape",
-      "desc": "The permitting reform bill President Trump just signed into law is expected, over the next several years, to increase investment in the nation’s infrastructure, reduce electricity bills and lower U.S.",
-      "link": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "These 4 hangups could derail defense spending talks",
-      "desc": "The annual, must-pass defense policy bill is facing unusually stiff headwinds, becoming entangled in an end-of-year spending fight.  With just nine days until a Dec. 11 shutdown deadline, lawmakers ar",
-      "link": "https://thehill.com/policy/defense/6260282-these-4-hangups-could-derail-defense-spending-talks/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
-      "desc": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize��thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "desc": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
       "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
       "date": "Dec 6, 2026",
       "rawDate": "Sun, 06 Dec 2026 10:00:00 +0000",
       "source": "Wired",
       "tag": "technology"
-    },
-    {
-      "title": "Democratic governors pick Hobbs to lead their campaign arm",
-      "desc": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the D",
-      "link": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 03:31:33 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Fort Hood shooter&#039;s attorney calls execution a &#039;barbaric and politicized spectacle&#039;",
-      "desc": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. ",
-      "link": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
-      "date": "Dec 6, 2026",
-      "rawDate": "Sun, 06 Dec 2026 02:22:31 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "US military investigating if friendly fire downed F-16 near Iran",
@@ -169,8 +277,8 @@
       "link": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
       "date": "Dec 5, 2026",
       "rawDate": "Sat, 05 Dec 2026 23:08:37 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Mumps case reported at Ottawa County school",
@@ -180,15 +288,6 @@
       "rawDate": "Sat, 05 Dec 2026 22:54:40 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Shrinking US population projection linked to Trump policies sparks alarm",
-      "desc": "An analysis finding the U.S. population is projected to shrink for the first time ever, due in part to President Trump’s immigration policies has alarmed lawmakers on both sides of the aisle — even as",
-      "link": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
-      "date": "Dec 5, 2026",
-      "rawDate": "Sat, 05 Dec 2026 22:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
@@ -515,24 +614,6 @@
       "tag": "technology"
     },
     {
-      "title": "Ionia man accused of impregnating 12-year-old girl, charged with sex assault",
-      "desc": "Dominic Lee Tasker, 33, has been charged with first-degree criminal sexual conduct.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/ionia-man-accused-of-impregnating-12-year-old-girl-charged-with-sex-assault.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 21:11:22 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "‘Losing is hard:’ Elissa Slotkin jabs back after Haley Stevens’ criticism",
-      "desc": "The back and forth began with a 10-minute interview Haley Stevens gave to TMZ in the wake of Senate Democrats' leadership elections.",
-      "link": "https://www.mlive.com/politics/2026/12/losing-is-hard-elissa-slotkin-jabs-back-after-haley-stevens-criticism.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 20:35:39 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "DoorDash impacted by an AI cyberattack: Here&#039;s what to know",
       "desc": "Delivery giant DoorDash announced that it was hit by a cybersecurity attack last month.",
       "link": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
@@ -542,33 +623,6 @@
       "tag": "technology"
     },
     {
-      "title": "Flint mayor, police chief outline tougher enforcement plan for traffic, curfew",
-      "desc": "Flint's new mayor and interim police chief announced stricter traffic enforcement and a zero-tolerance policy on minor offenses.",
-      "link": "https://www.mlive.com/news/flint/2026/12/flint-mayor-police-chief-outline-tougher-enforcement-plan-for-traffic-curfew.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 19:59:01 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "The night the sheriff nearly became Saginaw’s mayor",
-      "desc": "The Saginaw City Council soon will pick its next mayor. It's a process with a deep history, including a close-call vote in 2007.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/the-night-the-sheriff-nearly-became-saginaws-mayor.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 19:55:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Incoming Republican congressman threatens 2 GOP senators with 72-hour deadline",
-      "desc": "He warned he would \"look for ways to harm their reputations.\"",
-      "link": "https://www.mlive.com/politics/2026/12/incoming-republican-congressman-threatens-2-gop-senators-with-72-hour-deadline.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 19:49:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Calvin University pays tribute to former teacher killed when car crashes into retirement home",
       "desc": "Helen Bonzelaar, 87, died Nov. 21 when a vehicle crashed into Clark Retirement at Keller Lake in Kentwood. A 28-year-old has been charged in the death.",
       "link": "https://www.mlive.com/news/grand-rapids/2026/12/calvin-university-pays-tribute-to-former-teacher-killed-when-car-crashes-into-retirement-home.html",
@@ -576,15 +630,6 @@
       "rawDate": "Fri, 04 Dec 2026 19:39:36 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "14-year-old pedestrian in critical condition after crash outside Ann Arbor",
-      "desc": "He was initially unresponsive when first responders arrived.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/14-year-old-pedestrian-in-critical-condition-after-crash-outside-ann-arbor.html",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 19:39:18 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
@@ -665,15 +710,6 @@
       "date": "Dec 4, 2026",
       "rawDate": "Fri, 04 Dec 2026 16:00:00 +0000",
       "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Senate Republican: Huang was &#039;compromised and naive&#039;",
-      "desc": "Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia’s top executive, Jensen Huang, for his testimony at a Senate hearing Thursday.  McCormick, who sits o",
-      "link": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-      "date": "Dec 4, 2026",
-      "rawDate": "Fri, 04 Dec 2026 15:15:54 +0000",
-      "source": "The Hill Tech",
       "tag": "technology"
     },
     {
@@ -857,33 +893,6 @@
       "tag": "safety"
     },
     {
-      "title": "Jackson schools boost police presence after swatting call, online threats",
-      "desc": "Jackson Public Schools increased police presence after a swatting call triggered a lockdown at Jackson High School, the district's third such incident since 2025.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/jackson-schools-boost-police-presence-after-swatting-call-online-threats.html",
-      "date": "Dec 3, 2026",
-      "rawDate": "Thu, 03 Dec 2026 12:46:40 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "School lunches in Michigan and across U.S. could change under Trump administration proposal",
-      "desc": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions and defining ultraprocessed food.",
-      "link": "https://www.mlive.com/politics/2026/12/school-lunches-in-michigan-and-across-us-could-change-under-trump-administration-proposal.html",
-      "date": "Dec 3, 2026",
-      "rawDate": "Thu, 03 Dec 2026 12:17:41 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Hung Cao advances, but confirmation hinges on Democratic support",
-      "desc": "President Trump’s nominee to lead the Navy cleared an important hurdle this week by advancing out of the Senate Armed Services Committee, but Hung Cao still faces a tough path to being confirmed as Na",
-      "link": "https://thehill.com/policy/defense/6255216-trump-nominee-faces-senate-hurdle/",
-      "date": "Dec 3, 2026",
-      "rawDate": "Thu, 03 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Watch: A Hidden Cause of Heart Failure — Policy Solutions for Early Detection",
       "desc": "Heart disease is the leading cause of death in the U.S., according to the Centers for Disease Control and Prevention (CDC). While millions of Americans are familiar with heart failure, fewer may reali",
       "link": "https://thehill.com/policy/healthcare/6249266-watch-live-hidden-cause-heart-failure-solutions-early-detection/",
@@ -900,15 +909,6 @@
       "rawDate": "Thu, 03 Dec 2026 00:33:26 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Appeals court lifts block on Fort Hood shooter&#039;s execution",
-      "desc": "A federal appeals ‌court will allow the U.S. military to move forward with its planned Thursday firing-squad execution of Fort Hood shooter Army Maj. Nidal Hasan, reversing a lower court decision from",
-      "link": "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/",
-      "date": "Dec 2, 2026",
-      "rawDate": "Wed, 02 Dec 2026 23:43:03 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     }
   ]
 }

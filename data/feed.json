@@ -1,23 +1,239 @@
 {
-  "generated": "2026-12-10T20:28:29.426Z",
+  "generated": "2026-12-11T10:44:08.666Z",
   "news": [
     {
-      "title": "Live updates: &#039;Skinny&#039; stopgap bill set for Senate vote; House downs college sports bill; Huang faces 3rd grilling",
-      "desc": "Congress is cruising toward a government shutdown as divisions between the House and Senate threaten to derail efforts to extend federal funding before Friday’s deadline. The House overwhelmingly appr",
-      "link": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 20:18:56 +0000",
+      "title": "A new Trader Joe's is coming to these cities, and one opens as soon as this summer",
+      "desc": "Bellaire, Texas, is set to welcome its first Trader Joe's in late spring or early summer after construction wraps in March 2027.",
+      "link": "https://www.mlive.com/business/2026/12/trader-joes-is-expanding-fast-and-these-lucky-cities-are-getting-new-stores-next-year.html",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 10:15:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+      "desc": "Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.",
+      "link": "https://www.wired.com/story/airdoctor-coupon-code/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Logitech Promo Codes and Deals: Up to $100 Off",
+      "desc": "Score up to $100 off refurbished premium products, free shipping on orders of $29+, and more at Logitech.",
+      "link": "https://www.wired.com/story/logitech-promo-code/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Western Digital Promo Code: 15% Off",
+      "desc": "Get 15% off your first order at Western Digital when you register your email.",
+      "link": "https://www.wired.com/story/western-digital-promo-code/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "GOP rep: &#039;Every American should be concerned&#039; Huang&#039;s Nvidia scandal",
+      "desc": "Rep. Pat Fallon (R-Texas) said that he only felt worse after hearing from Nvidia CEO Jensen Huang Thursday, warning that all Americans “should be concerned” by the executive’s chip scandal. “The naive",
+      "link": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 03:59:29 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Outgoing Rep. Scott Perry to lead Freedom Caucus&#039;s fundraising arm",
+      "desc": "Outgoing Rep. Scott Perry (R-Pa.) will be taking the lead role of the fundraising arm of the House Freedom Caucus ahead of the 2028 campaign cycle. Freedom Caucus Fund executive director Allison Weise",
+      "link": "https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 02:11:29 +0000",
       "source": "The Hill Politics",
       "tag": "government"
     },
     {
-      "title": "House kills college sports NIL bill, dealing blow to NCAA and Trump",
-      "desc": "House Republicans on Thursday blocked a procedural rule on the Protect College Sports Act (PCSA), effectively killing a landmark piece of legislation that would have reshaped the financial ecosystem u",
-      "link": "https://thehill.com/policy/sports-gaming/6270216-house-blocks-protect-college-sports-act/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 20:15:11 +0000",
+      "title": "Huang&#039;s closed-door testimony fails to win over lawmakers",
+      "desc": "Presented by Equinix {beacon} Technology Technology &#8202; The Big Story  Huang's tone change doesn't win over lawmakers  Nvidia CEO Jensen Huang took up an apologetic and proactive tone during his c",
+      "link": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 01:50:33 +0000",
       "source": "The Hill Politics",
       "tag": "government"
+    },
+    {
+      "title": "2027 governor&#039;s contests lean GOP in first ratings of cycle: Cook Political Report",
+      "desc": "The three gubernatorial contests up in 2027 all lean Republican in the Cook Political Report’s first ratings of the cycle, showing a modest GOP advantage in the red-state contests. The nonpartisan ele",
+      "link": "https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 01:34:06 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House unveils standalone health package, eyes vote next week",
+      "desc": "The House released Thursday evening the text of its standalone health package, which largely mirrors the provisions included in the Senate’s version released earlier this week. The bipartisan package ",
+      "link": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 01:19:19 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House Intel members left unsatisfied as Huang changes up briefing tone",
+      "desc": "Nvidia CEO Jensen Huang approached Thursday’s interview with the House Intelligence Committee with a more apologetic and proactive tone, but lawmakers suggested his approach and the classified setting",
+      "link": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
+      "date": "Dec 11, 2026",
+      "rawDate": "Fri, 11 Dec 2026 00:00:34 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Mike Johnson: &#039;We haven&#039;t made any decisions&#039; on serving full House term",
+      "desc": "Outgoing House Speaker Mike Johnson (R-La.) did not commit to serving out his full two-year term in the House, saying Thursday he is thinking about what could be next in his future. Asked by NewsNatio",
+      "link": "https://thehill.com/homenews/house/6273541-mike-johnson-house-future/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 23:43:29 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump signs bill to update federal boxing rules",
+      "desc": "President Trump signed the Muhammad Ali American Boxing Revival Act into law Thursday, updating federal boxing regulations and introducing new protections for fighters. The bill establishes the Unifie",
+      "link": "https://thehill.com/policy/sports-gaming/6273473-trump-signs-boxing-law/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 23:26:38 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House sends permitting bill changes to Trump&#039;s desk",
+      "desc": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  House sends permitting bill changes to Trump's desk The House has passed a bill that would tweak a major new biparti",
+      "link": "https://thehill.com/newsletters/energy-environment/6273477-house-sends-permitting-bill-changes-to-trumps-desk/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 23:23:30 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House passes Iran war powers resolution for fourth time",
+      "desc": "The House on Thursday passed a war powers resolution aimed at limiting President Trump’s military actions against Iran for the fourth time. The lower chamber passed the measure, championed by Reps. Th",
+      "link": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 23:20:38 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "3 Trump Cabinet officials broke the law in going after Mamdani, federal watchdog says",
+      "desc": "Violated Hatch Act during 2025 mayoral campaign.",
+      "link": "https://www.mlive.com/politics/2026/12/3-trump-cabinet-officials-broke-the-law-in-going-after-mamdani-federal-watchdog-says.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 23:04:27 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump administration seeks to seize land for contentious border construction in Texas&#039;s Big Bend region",
+      "desc": "The Trump administration has filed eminent domain lawsuits aiming to seize land from people living in Texas’s Big Bend region in order to facilitate border construction, a controversial topic in the a",
+      "link": "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 22:55:46 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Health insurance enrollment fell 21 percent year over year: KFF",
+      "desc": "Individual market health insurance enrollment fell more than 20 percent last year, a new report shows, a steep drop as Affordable Care Act (ACA) subsidies expired at the start of this year. A KFF stud",
+      "link": "https://thehill.com/policy/healthcare/6273406-aca-enrollment-plunges-subsidies-expire/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 22:50:29 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Former Michigan priest accused of sexually assaulting girl in church confessional",
+      "desc": "The priest, of Coloma, was arraigned Thursday, Attorney General Dana Nessel announced.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/former-michigan-priest-accused-of-sexually-assaulting-girl-in-church-confessional.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 22:36:20 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Former Clark Lake Beach and Boat Club president accused of embezzling $100K",
+      "desc": "A third-party audit of the Clark Lake Beach and Boat Club revealed financial irregularities leading to felony embezzlement charges against its former president, who faces up to 20 years in prison.",
+      "link": "https://www.mlive.com/news/jackson/2026/12/former-clark-lake-beach-and-boat-club-president-accused-of-embezzling-100k.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 22:01:42 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Stocks tank after Fed hikes rates again",
+      "desc": "Stocks nosedived on Thursday, as investors expressed persistent concerns about stubborn inflation and mounting AI-related debt. The Dow Jones Industrial Average dropped by 1,586.58 points, suffering i",
+      "link": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:52:01 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "AOC unfazed she hasn’t snagged this crucial endorsement yet: ‘It’s been 3 days’",
+      "desc": "Alexandria Ocasio-Cortez received a flurry of support for her U.S. Senate run. One name is conspicuously absent.",
+      "link": "https://www.mlive.com/politics/2026/12/aoc-unfazed-she-hasnt-snagged-this-crucial-endorsement-yet-its-been-3-days.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:44:33 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Lawmakers air concerns over AI, export controls heading into 2027: 4 takeaways",
+      "desc": "Lawmakers on both sides of the aisle Thursday signaled their concerns over data centers, chip export controls and Nvidia's national security scandal will persist in 2027 as they reflected on a year do",
+      "link": "https://thehill.com/policy/technology/6272863-ai-summit-export-controls-data-centers/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:26:09 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "GOP leader privately signaling major career decision",
+      "desc": "His post-congressional plans are up in the air, however.",
+      "link": "https://www.mlive.com/politics/2026/12/gop-leader-privately-signaling-major-career-decision.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:17:20 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Vance says US can safeguard chip technology without ‘destroying’ Nvidia",
+      "desc": "Vice President Vance said the U.S. can safeguard chip technology without “destroying” Nvidia, a company that has recently been at the center of scandal. “I actually think the president has struck exac",
+      "link": "https://thehill.com/policy/technology/6272930-vance-nvidia-chip-safety/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:15:41 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Paul releases more than 1,000 messages between Fauci, special assistant",
+      "desc": "Sen. Rand Paul (R-Ky.) on Wednesday released more than 1,000 messages between Anthony Fauci, the country’s top infectious disease doctor during the COVID-19 pandemic, and his special assistant Patrici",
+      "link": "https://thehill.com/homenews/senate/6273015-paul-releases-fauci-messages/",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 21:05:48 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "7 Brew expands with new Flint-area drive-thru beverage stand",
+      "desc": "The beverage business's newly opened Flint Township location is expected to bring more than 75 jobs to the area.",
+      "link": "https://www.mlive.com/news/flint/2026/12/7-brew-expands-with-new-flint-area-drive-thru-beverage-stand.html",
+      "date": "Dec 10, 2026",
+      "rawDate": "Thu, 10 Dec 2026 20:47:57 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
     },
     {
       "title": "Trump talks end of presidency, says he’ll run for this office next: ‘Polling at 99%’",
@@ -29,15 +245,6 @@
       "tag": "government"
     },
     {
-      "title": "Durbin blames potential shutdown on GOP: &#039;They have majorities in both bodies&#039;",
-      "desc": "Sen. Dick Durbin (D-Ill.) on Thursday blamed the potential of a government shutdown after Dec. 11 and the possible furloughing of federal employees through Christmas on Republicans, who still hold con",
-      "link": "https://thehill.com/homenews/senate/6272565-durbin-blames-gop-shutdown/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 20:07:25 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Jury finds U.P. man guilty of kidnapping child and five counts of criminal sexual conduct",
       "desc": "After a two-day trial, jurors convicted Thomas Sharp Sr., and prosecutors say the verdict honors the courage it took for a young victim to come forward.",
       "link": "https://www.mlive.com/crime/2026/12/jury-finds-up-man-guilty-of-kidnapping-child-and-five-counts-of-criminal-sexual-conduct.html",
@@ -45,15 +252,6 @@
       "rawDate": "Thu, 10 Dec 2026 20:00:45 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Is Nvidia Too Big to Fail?",
-      "desc": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 19:58:19 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Cash in on Kindness: Turtle Creek Casino’s check goes to Carter Oosterhouse nonprofit",
@@ -83,49 +281,13 @@
       "tag": "education"
     },
     {
-      "title": "House Ethics Committee clears Boebert of sexual misconduct allegations",
-      "desc": "The House Committee on Ethics on Thursday cleared Rep. Lauren Boebert (R-Colo.) of allegations of sexual misconduct in connection with one or more members of her congressional staff. \"The Committee ob",
-      "link": "https://thehill.com/homenews/house/6272471-boebert-ethics-cleared-misconduct/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 19:11:57 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Huang tells House Intelligence Committee he had &#039;poor judgment&#039; about security",
       "desc": "Nvidia CEO Jensen Huang told members of the House Intelligence Committee on Thursday that he takes responsibility for exercising \"poor judgment\" about security during his affair with former tech execu",
       "link": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/",
       "date": "Dec 10, 2026",
       "rawDate": "Thu, 10 Dec 2026 19:06:36 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Watch live: House Democrats address policy priorities amid spending fight",
-      "desc": "House Democratic leaders will speak with reporters Thursday afternoon as lawmakers face a Friday deadline to avert a government shutdown. The House on Wednesday passed its version of a stopgap measure",
-      "link": "https://thehill.com/homenews/house/6272420-watch-live-house-democrats-press-conference-spending-fight-policy-priorities/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 19:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 18:38:50 +0000",
-      "source": "Wired",
+      "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "An affordability agenda must empower working people",
-      "desc": "The midterm elections provided a unique opportunity to advance an affordability agenda through policies designed to increase working-class incomes, including strengthening union rights via the PRO Act",
-      "link": "https://thehill.com/opinion/congress-blog/labor/6270762-congress-fixing-labor-laws/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 18:30:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Mom accused in 4-year-old son’s bathtub death ordered to undergo competency exam",
@@ -135,33 +297,6 @@
       "rawDate": "Thu, 10 Dec 2026 18:28:52 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Trump Cabinet members violated Hatch Act with Mamdani criticism: Watchdog",
-      "desc": "A federal watchdog found three members of President Trump’s Cabinet violated the Hatch Act by using their government positions to oppose New York City Mayor Zohran Mamdani’s (D) candidacy in the city'",
-      "link": "https://thehill.com/homenews/administration/6272320-trump-cabinet-hatch-act-violations-mamdani/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 18:25:21 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump gives Ocasio-Cortez &#039;a lot of credit&#039; amid Senate run",
-      "desc": "President Trump on Thursday offered rare praise for Rep. Alexandria Ocasio-Cortez (D-N.Y.), giving her “a lot of credit” as she recently announced a Senate bid for 2028. “She came from a pretty differ",
-      "link": "https://thehill.com/homenews/campaign/6272341-trump-credits-ocasio-cortez-senate-bid/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 18:06:23 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "A presidential pardon doesn&#039;t guarantee a clean slate",
-      "desc": "Reginald Darby argues that Congress should pass the Clean Slate Act to allow individuals with nonviolent federal convictions to seal their records through an automated process, providing them with per",
-      "link": "https://thehill.com/opinion/criminal-justice/6270603-a-presidential-pardon-doesnt-guarantee-a-clean-slate-heres-why/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 18:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Republicans hit Vance with troubling new 2028 warning signs: ‘Disloyal’ to Trump",
@@ -182,24 +317,6 @@
       "tag": "safety"
     },
     {
-      "title": "Trump backs House funding bill",
-      "desc": "Plus: JD Vance weighs 2028 {beacon} &#8202; 12:30 REPORT 12:30 REPORT &#8202; Thursday, December 10 &#124; By Claire Leibowitz and Abigail Walker Today in DC: ⛅ 51°  View Online  &#124;  Sign up It’s ",
-      "link": "https://thehill.com/newsletters/1230-report/6272144-trump-government-shutdown-house-continuing-resolution-senate/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 17:30:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Did American technology assist Iran in attacking our troops?",
-      "desc": "Combat veteran Scott W. Patton called on Congress to investigate reports of Iranian forces using American technologies like SpaceX's Starlink and Nvidia chips against U.S. troops.",
-      "link": "https://thehill.com/opinion/6270380-iran-us-tech-threats/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 17:30:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "GOP lawmakers signal opposition to Hawley&#039;s data center moratorium bill",
       "desc": "Some congressional Republicans criticized Sen. Josh Hawley’s (R-Mo.) recently announced data center moratorium bill, warning that it would hurt U.S. industry. “I don't like the idea of a moratorium,” ",
       "link": "https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/",
@@ -207,15 +324,6 @@
       "rawDate": "Thu, 10 Dec 2026 17:18:05 +0000",
       "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "GOP lawmakers signal opposition to Hawley&#8217;s data center moratorium bill",
-      "desc": "Some congressional Republicans criticized Sen. Josh Hawley’s (R-Mo.) recently announced data center moratorium bill, warning that it would hurt U.S. industry. “I don&#8217;t like the idea of a morator",
-      "link": "https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 17:18:05 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
     },
     {
       "title": "Ernst laments &#039;hollowing out&#039; of top Pentagon leadership under Hegseth",
@@ -335,15 +443,6 @@
       "tag": "education"
     },
     {
-      "title": "2 Up North wineries host Holiday Market with gifts and sips",
-      "desc": "The two popular wineries, both owned by the Laing family, share a parking lot and the tasting rooms are just steps from each other.",
-      "link": "https://www.mlive.com/life/2026/12/2-up-north-wineries-host-holiday-market-with-gifts-and-sips.html",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 15:29:04 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
       "title": "Raskin demands Patel testify on FBI hack that exposed White House, congressional staff",
       "desc": "Incoming House Judiciary Chair Jamie Raskin demanded testimony from FBI Director Kash Patel, accusing him of covering up the extent a hack at the bureau allowed access to files on agents as well as st",
       "link": "https://thehill.com/national-security/6271464-jamie-raskin-kash-patel-fbi-hack-transparency/",
@@ -389,15 +488,6 @@
       "tag": "government"
     },
     {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "desc": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "No charges for driver in crash that injured 5-year-old girl",
       "desc": "The driver was unaware she had struck a child, police said.",
       "link": "https://www.mlive.com/news/jackson/2026/12/no-charges-for-driver-in-crash-that-injured-5-year-old-girl.html",
@@ -416,15 +506,6 @@
       "tag": "government"
     },
     {
-      "title": "Trump cuts gutted Great Lakes science despite steady funding",
-      "desc": "Nearly 1,800 federal positions were lost in 2025, disrupting research, monitoring and the government's ability to respond to emerging threats.",
-      "link": "https://www.mlive.com/environment/2026/12/trump-cuts-gutted-great-lakes-science-despite-steady-funding.html",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 12:00:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Man accused of illegally entering Coast Guard cutter later arrested for trespassing on Mackinac Bridge",
       "desc": "After he was found on the Mackinac Bridge on Tuesday, state police arrested him for trespassing on a key facility and he was lodged in the Cheboygan County Jail.",
       "link": "https://www.mlive.com/news/2026/12/man-accused-of-illegally-entering-coast-guard-cutter-later-arrested-for-trespassing-on-mackinac-bridge.html",
@@ -434,39 +515,12 @@
       "tag": "safety"
     },
     {
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "desc": "Because “as many reps as possible” is their love language.",
-      "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 11:35:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Watch: AI in America Summit 2026",
       "desc": "This event description was not written by AI, but it might be one of the few things you’ve read lately that wasn’t. Artificial intelligence is touching every industry from education and healthcare to ",
       "link": "https://thehill.com/policy/technology/6266122-watch-live-ai-in-america-summit-2026/",
       "date": "Dec 10, 2026",
       "rawDate": "Thu, 10 Dec 2026 11:00:00 +0000",
       "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "desc": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter info",
-      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 08:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "desc": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 08:00:00 +0000",
-      "source": "Wired",
       "tag": "technology"
     },
     {
@@ -497,15 +551,6 @@
       "tag": "safety"
     },
     {
-      "title": "Michigan moves to mandate disclosures when influencers are paid to post on politics",
-      "desc": "A bill passed by the Michigan Senate would require candidates and consultants to disclose when they pay influencers to post political content.",
-      "link": "https://www.mlive.com/politics/2026/12/michigan-moves-to-mandate-disclosures-when-influencers-are-paid-to-post-on-politics.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 22:45:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Flight instructor found guilty of secretly recording women in Flint bathroom",
       "desc": "A Genesee County jury convicted a former Flint aviation instructor of secretly recording women in a bathroom.",
       "link": "https://www.mlive.com/news/flint/2026/12/flight-instructor-found-guilty-of-secretly-recording-women-in-flint-bathroom.html",
@@ -513,24 +558,6 @@
       "rawDate": "Wed, 09 Dec 2026 22:44:00 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Warsh says Fed &#039;alert&#039; to risks of AI-linked attacks on financial system",
-      "desc": "Federal Reserve Chair Kevin Warsh said Wednesday the central bank is “alert” to the risk of artificial intelligence attacks on the financial system. After the Federal Open Market Committee raised inte",
-      "link": "https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 22:39:05 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Waters wins key recommendation for Financial Services chair",
-      "desc": "Rep. Maxine Waters (D-Calif.) on Wednesday secured backing from dozens of her colleagues to chair the House Financial Services Committee once Democrats take control of the lower chamber next month. Re",
-      "link": "https://thehill.com/homenews/house/6270124-waters-house-financial-services-chairmanship-support/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 22:16:04 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "Air Force chief says US will test space-based missile interceptor in 2027",
@@ -551,15 +578,6 @@
       "tag": "safety"
     },
     {
-      "title": "Democrat despised by party doesn’t rule out working for Trump",
-      "desc": "She burned bridges with Democratic Party leaders over a shocking endorsement.",
-      "link": "https://www.mlive.com/politics/2026/12/democrat-despised-by-party-doesnt-rule-out-working-for-white-house-as-trump-meeting-nears.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 21:57:39 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Ocasio-Cortez says she&#039;d pass healthcare for all under &#039;TrumpCare&#039;: &#039;So be it&#039;",
       "desc": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she’d be in favor of universal healthcare with the name “TrumpCare,” joining fellow progressive, Sen.-elect Abdul El-Sayed (D-Mich.), in support of such a p",
       "link": "https://thehill.com/policy/healthcare/6270069-ocasio-cortez-supports-trumpcare/",
@@ -578,24 +596,6 @@
       "tag": "safety"
     },
     {
-      "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
-      "desc": "Sen. Josh Hawley (R-Mo.) has introduced a bill to put a yearlong moratorium on the construction of artificial intelligence (AI) data centers. \"We have seen a massive buildout of AI data centers in com",
-      "link": "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 20:38:37 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Lansing man who ‘moved a lot of drugs’ gets 30 years in prison",
-      "desc": "Investigators seized large amounts of drugs and over $500,000 using search warrants at the defendant's Lansing home, stash house and storage units, federal prosecutors said.",
-      "link": "https://www.mlive.com/news/2026/12/lansing-man-who-moved-a-lot-of-drugs-gets-30-years-in-prison.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 20:31:51 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Intel agencies interfered with &#039;Havana syndrome&#039; medical findings: House panel",
       "desc": "Republican leaders in the House Intelligence Committee alleged in a newly unclassified report that U.S. intelligence agencies interfered with studies concerning an unexplained neurological condition, ",
       "link": "https://thehill.com/homenews/house/6269624-house-intel-havana-syndrome-report/",
@@ -603,15 +603,6 @@
       "rawDate": "Wed, 09 Dec 2026 19:54:26 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Ex-Army specialist from Kalamazoo accused of sex exploitation of hundreds, minors",
-      "desc": "Christian Thomas Rowe, a former Army specialist, faces federal charges.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/ex-army-specialist-from-kalamazoo-accused-of-sex-exploitation-of-hundreds-minors.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 19:46:27 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Rubio calls Zelensky &#039;ungrateful&#039; over critical remarks toward Trump",
@@ -812,15 +803,6 @@
       "tag": "education"
     },
     {
-      "title": "Trent Kelly picked as top Republican on House Armed Services panel",
-      "desc": "Rep. Trent Kelly (R-Miss.), a former combat engineer in the Mississippi Army National Guard, was selected on Tuesday as the top Republican on the House Armed Services Committee (HASC).  The Republican",
-      "link": "https://thehill.com/homenews/house/6266698-trent-kelly-republican-house-armed-services-committee/",
-      "date": "Dec 8, 2026",
-      "rawDate": "Tue, 08 Dec 2026 19:22:53 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Senate Finance Democratic staff&#039;s 2027 healthcare agenda targets coverage cuts, affordability",
       "desc": "Democratic staff on the Senate Finance Committee released their health policy priorities for next Congress with a focus on delivering healthcare affordability, starting with reversing policy changes e",
       "link": "https://thehill.com/policy/healthcare/6266290-wyden-plans-healthcare-agenda-2027/",
@@ -873,33 +855,6 @@
       "rawDate": "Tue, 08 Dec 2026 13:03:00 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Proposed MAHA school meal plan faces $13 billion price tag concerns",
-      "desc": "A new proposal for school meals aligned with the \"Make America Healthy Again\" (MAHA) agenda is causing a stir over its price tag. The plan, which aims for less added sugar and more protein in meals wh",
-      "link": "https://thehill.com/homenews/education/6260444-maha-school-meals-plan-hhs-usda-ultraprocessed-foods/",
-      "date": "Dec 8, 2026",
-      "rawDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "Conservative groups urge Trump admin to extend ACA open enrollment deadline",
-      "desc": "A coalition of conservative groups is calling for the Trump administration to extend the ObamaCare open enrollment period by two weeks, arguing new identity verification rules rolled out this year are",
-      "link": "https://thehill.com/policy/healthcare/6264422-conservative-groups-ask-obamacare-extension/",
-      "date": "Dec 7, 2026",
-      "rawDate": "Mon, 07 Dec 2026 21:59:40 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "Canned vegetables recalled nationwide over undeclared wheat",
-      "desc": "Consumers with wheat allergies or sensitivities should discard the product.",
-      "link": "https://thehill.com/business/6263570-canned-vegetables-recalled-nationwide-undeclared-wheat/",
-      "date": "Dec 7, 2026",
-      "rawDate": "Mon, 07 Dec 2026 19:03:56 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
     },
     {
       "title": "Fallen tree triggers transformer explosions, school closure in Kalamazoo",

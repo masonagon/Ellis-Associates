@@ -1,14 +1,509 @@
 {
-  "generated": "2026-12-14T15:03:55.760Z",
+  "generated": "2026-12-15T12:20:40.944Z",
   "news": [
     {
-      "title": "90 years after FDR’s failure, Democrats are flirting with court-packing again",
-      "desc": "In 1937, Democrats who supported much of Roosevelt’s agenda still refused to let him remake the court. Their restraint is a large part of why we still have nine justices, and why a Supreme Court rulin",
-      "link": "https://thehill.com/opinion/judiciary/6275392-supreme-court-expansion-norms/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 15:00:00 +0000",
+      "title": "Rubio leans into 2028 shadow race",
+      "desc": "In today's issue: ▪ Rubio's stock on the rise ▪ Farm bill advances ▪ G20 summit carries to second day ▪ Supreme Court declines Ten Commandments case Secretary of State Marco Rubio is generating renewe",
+      "link": "https://thehill.com/newsletters/morning-report/6280746-marco-rubio-2028-shadow-race-trump-administration-g20-summit-farm-bill/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 12:15:00 +0000",
       "source": "The Hill Politics",
       "tag": "government"
+    },
+    {
+      "title": "West Michigan school closings for Tuesday, Dec. 15",
+      "desc": "Some schools have closed or delayed classes Tuesday after the first significant snowfall of the school year.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/west-michigan-school-closings-for-tuesday-dec-15.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 12:01:13 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Ann Arbor-area school closings for  Tuesday, Dec. 15, after snowfall",
+      "desc": "Several schools and districts were expected to be closed as of early Tuesday.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/ann-arbor-area-school-closings-for-tuesday-dec-15-after-snowfall.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:03:27 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Trump faces ethics questions as world leaders gather at his Miami resort",
+      "desc": "President Trump is hosting the Group of 20 (G20) summit this year at his Miami resort, a setting that is raising ethical questions for the administration as it mixes the president’s personal business ",
+      "link": "https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:48 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "Thune plows ahead on farm bill despite some GOP grumbling",
+      "desc": "Senate Majority Leader John Thune (R-S.D.) is forging ahead with the House-passed farm bill despite divisions within the Senate Republican conference over a provision to allow year-round sales of high",
+      "link": "https://thehill.com/homenews/senate/6280300-senate-gop-split-judicial-nominees/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "3 things the GOP could have done with unified control of Washington",
+      "desc": "As the 119th Congress tumbles, tax over teakettle, to the end of its two years, there is much discussion about all the work left to do and how little time there is to do it. Can lawmakers pass a farm ",
+      "link": "https://thehill.com/homenews/analysis/6280245-gop-legislative-failure-immigration-ai/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump puts Mamdani in a bind with Jacky Liang pressure campaign",
+      "desc": "President Trump's calls for a tougher response to the deadly beating of a chef on a Brooklyn subway last month are putting New York City's leading liberals in a tough spot.  Due to a New York law, one",
+      "link": "https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "AOC, Whitmer exits raise questions about women in 2028 race",
+      "desc": "Top presidential prospects took themselves out of the 2028 talks in recent days, raising questions about how many women will be at the fore of the next White House field. Rep. Alexandria Ocasio-Cortez",
+      "link": "https://thehill.com/homenews/campaign/6276024-women-presidential-candidates-2028/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "The hidden upside for data centers in new permitting reform law",
+      "desc": "A series of provisions in a new permitting reform law are taking aim at Americans' frustrations with the data center buildout, but some forecasters are predicting the measure could ultimately drive mo",
+      "link": "https://thehill.com/policy/technology/6279324-baaja-permitting-reform-data-centers-upside/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+      "desc": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
+      "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
+      "desc": "Three Anker chargers are all you need to power your gadgets.",
+      "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 10:45:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+      "desc": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+      "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 10:15:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "desc": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 10:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "B&amp;H Photo Promo Codes and Deals This December 2026",
+      "desc": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "link": "https://www.wired.com/story/bh-photo-coupon/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "See Flint-area school closings, delays for Tuesday, Dec. 15",
+      "desc": "A steady snowfall on Monday, Dec. 14 has led some Flint-area schools to close or delay their start on Tuesday.",
+      "link": "https://www.mlive.com/news/flint/2026/12/see-flint-area-school-closings-delays-for-tuesday-dec-15.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 05:04:00 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’",
+      "desc": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she believed President Trump’s refusal to sign the second iteration of the Epstein Files Transparency Act (EFTA) was because he was “all over the Epstein fi",
+      "link": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 03:48:58 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Man accused of beheading dog, cat in Detroit jailed in Genesee County",
+      "desc": "Sheriff Christopher Swanson sent two commanders to bring back Quason Porter, 28, saying deputies had been looking for him for over a year amid outrage over bond set in the animal torture case.",
+      "link": "https://www.mlive.com/news/flint/2026/12/man-accused-of-beheading-dog-cat-in-detroit-jailed-in-genesee-county.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 03:12:05 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
+      "desc": "Commerce Secretary Howard Lutnick reportedly will not share his private conversations with President Trump during his upcoming Senate Banking Committee hearing next week, according to a new report.  L",
+      "link": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 02:57:13 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Ottawa County event on sharia law ‘dangers’ stirs controversy, planned protest",
+      "desc": "A group known as the Western Michigan Patriots is co-sponsoring an event Tuesday,",
+      "link": "https://www.mlive.com/news/grand-rapids/2026/12/ottawa-county-event-on-sharia-law-dangers-stirs-controversy-planned-protest.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 02:17:28 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "School closings for Jackson, Hillsdale area on Tuesday, Dec. 15, amid snowfall",
+      "desc": "Some schools and districts have already called closures for Tuesday.",
+      "link": "https://www.mlive.com/news/jackson/2026/12/school-closings-for-jackson-hillsdale-area-on-tuesday-dec-15-amid-snowfall.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 01:51:37 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Beloved discount retailer has opened 422 stores this year, aims for 450 more in 2027",
+      "desc": "The company has also completed 1,965 full remodels and 2,089 renovations to existing locations so far in 2026.",
+      "link": "https://www.mlive.com/business/2026/12/beloved-discount-retailer-has-opened-422-stores-this-year-aims-for-450-more-in-2027.html",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 01:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "US and India announce trade deal at G20",
+      "desc": "Leaders from the United States and India announced they struck a trade deal during this year’s Group of 20 (G20) summit in Doral, Fla. “We’ve had a great relationship from the beginning,” President Tr",
+      "link": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 00:17:12 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "House passes healthcare package, sending it to Senate",
+      "desc": "The House overwhelmingly passed a bipartisan healthcare package Monday, sending it to the Senate for consideration. The lower chamber passed the package by a vote of 358-6. The package, dubbed the Hea",
+      "link": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
+      "date": "Dec 15, 2026",
+      "rawDate": "Tue, 15 Dec 2026 00:14:49 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Congress weighing public land sales commission",
+      "desc": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Congress weighing public land sales commission Proposals to sell and swap federal lands are gaining momentum both un",
+      "link": "https://thehill.com/newsletters/energy-environment/6280341-congress-weighing-public-land-sales/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 23:58:02 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA",
+      "desc": "President Trump welcomed world leaders to his Trump National Doral Miami resort for the annual Group of 20 (G20) summit, which kicks off Monday. The leaders will head this evening to Mar-a-Lago, about",
+      "link": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 23:43:59 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "More than 80 government agencies targeted by hackers exploiting Microsoft flaw: Report",
+      "desc": "More than 80 federal, state and local government agencies were targeted by hackers using a serious Microsoft system flaw, according to a new report. Politico reported that two cyber intelligence firms",
+      "link": "https://thehill.com/policy/technology/6280248-hackers-target-government-microsoft-flaw/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 23:22:25 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Trump says Turkey agreed to remove S-400s in exchange for F-35 jets",
+      "desc": "President Trump said Monday that Turkey has agreed to offload a Russian air defense system, the S-400, in order to purchase American-made F-35 fighter jets.  Trump made the remarks on the sidelines of",
+      "link": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 22:46:14 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Should Democrats impeach Trump? Here’s what Americans think in new poll.",
+      "desc": "A slim majority of voters are opposed to Democrats impeaching President Donald Trump, a new poll found.",
+      "link": "https://www.mlive.com/politics/2026/12/should-democrats-impeach-trump-heres-what-americans-think-in-new-poll.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 22:21:46 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Bipartisan senators press Lutnick to crack down on Nvidia chip exports",
+      "desc": "A bipartisan group of lawmakers on the Senate Banking Committee is pressing Commerce Secretary Howard Lutnick to take several new steps to prevent the diversion of American AI chips ahead of the Cabin",
+      "link": "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 22:06:40 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Jeffries, Dems have new Trump White House impeachment target",
+      "desc": "Could join Defense Secretary Pete Hegseth in the dock.",
+      "link": "https://www.mlive.com/politics/2026/12/jeffries-dems-have-new-trump-white-house-impeachment-target.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 21:26:13 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Democratic rep asks why FBI wasn&#039;t on Huang&#039;s case",
+      "desc": "Rep. Sam Liccardo (D-Calif.) questioned why federal authorities, mainly the FBI, weren’t doing more to investigate Nvidia CEO Jensen Huang’s ties to an accused Chinese intelligence asset. “Well, there",
+      "link": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 21:08:50 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Ohio reports first measles death in more than 4 decades",
+      "desc": "An unvaccinated 17-year-old in Ohio died of measles, state officials said Monday, marking the state’s first measles-associated death in decades and expanding the national number of fatalities to at le",
+      "link": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 20:33:27 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Ann Arbor will get new county commissioner to fill Rabhi’s seat",
+      "desc": "The seat on the Washtenaw County Board of Commissioners has been vacant since Democrat Yousef Rabhi was sworn in as Ann Arbor’s new mayor on Dec. 1.",
+      "link": "https://www.mlive.com/politics/2026/12/ann-arbor-will-get-new-county-commissioner-to-fill-rabhis-seat.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 20:29:35 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Man accepts plea deal in death of 3-year-old girl struck by truck",
+      "desc": "The 34-year-old man accepted a plea deal ahead of his scheduled trial and awaits sentencing.",
+      "link": "https://www.mlive.com/news/grand-rapids/2026/12/man-accepts-plea-deal-in-death-of-3-year-old-girl-struck-by-truck.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 20:05:13 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+      "desc": "Sen. Josh Hawley (R-Mo.) is introducing legislation Monday blocking China’s access to U.S. AI technology as bipartisan concerns mount over allegations of advanced computer chip smuggling into China. I",
+      "link": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 20:03:56 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Watch: Jeffries speaks as lawmakers face year-end NDAA crunch",
+      "desc": "House Minority Leader Hakeem Jeffries (D-N.Y.) will speak with reporters Monday afternoon as lawmakers face a year-end standoff over the annual Defense policy bill and other priorities. Jeffries has w",
+      "link": "https://thehill.com/homenews/house/6279451-watch-live-hakeem-jeffries-democrats-year-end-priorities-iran-war-ndaa-fisa-college-sports-presser/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 20:00:00 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Man who ejected from plane before Thunder Over Michigan crash ordered to pay $1.7M",
+      "desc": "The plane crashed in 2023 during the Thunder Over Michigan airshow.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/man-who-ejected-from-plane-before-thunder-over-michigan-crash-ordered-to-pay-17m.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:58:57 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Flint Mayor Tonya Burns to deliver first State of the City Address",
+      "desc": "Burns is expected to discuss her administration’s top priorities and strategic direction during the address Tuesday at FIM Capitol Theatre.",
+      "link": "https://www.mlive.com/news/flint/2026/12/flint-mayor-tonya-burns-to-deliver-first-state-of-the-city-address.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:55:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Natural food dyes linked to higher blood pressure risk, study finds",
+      "desc": "The study found that adults who consumed the most synthetic or natural food coloring had a 39% greater chance of developing high blood pressure.",
+      "link": "https://thehill.com/policy/healthcare/6279487-natural-food-dyes-high-blood-pressure-study/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:32:21 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Food spitting incident escalates into multiple felonies against 33-year-old man, police say",
+      "desc": "A Traverse City man faces multiple felonies after spitting food at a woman, brandishing a knife, breaking a window, and damaging a patrol car.",
+      "link": "https://www.mlive.com/news/2026/12/food-spitting-incident-escalates-into-multiple-felonies-against-33-year-old-man-police-say.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:29:57 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "New Democratic governors start to pull National Guard troops from DC",
+      "desc": "Incoming Democratic governors who ousted Republicans in November have begun pulling their National Guard troops from the streets of Washington, D.C. Following devastating midterm election losses for t",
+      "link": "https://thehill.com/policy/defense/6279542-democratic-governors-recall-national-guard/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:27:39 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "‘She was my baby’: Mother mourns daughter as Flint shooter receives lengthy prison term",
+      "desc": "Jermaine Robinson, 19, was sentenced to a minimum of 42 years in prison for the 2025 murder of 14-year-old Amiyah Franklin.",
+      "link": "https://www.mlive.com/news/flint/2026/12/she-was-my-baby-mother-mourns-daughter-as-flint-shooter-receives-lengthy-prison-term.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:13:57 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Saudi crown prince calls for securing freedom of navigation in Strait of Hormuz",
+      "desc": "Saudi Crown Prince Mohammed bin Salman called on world leaders Monday to secure the freedom of navigation for commercial vessels in the Strait of Hormuz amid the backdrop of the Iran war. Known colloq",
+      "link": "https://thehill.com/policy/international/6279336-saudi-mohammad-bin-salman-strait-of-hormuz-iran-war-freedom/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:09:49 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Trump admin awarded 2026 ‘Lie of the Year’ by fact-checking org",
+      "desc": "Editors chose statements related to the surge of federal immigration enforcement in Minnesota earlier this year.",
+      "link": "https://www.mlive.com/politics/2026/12/trump-admin-awarded-2026-lie-of-the-year-by-fact-checking-org.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:04:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "New car dealership opens, BBQ joint updates menu and more Flint-area business news",
+      "desc": "Learn more about these stories and other local business news with these recent headlines.",
+      "link": "https://www.mlive.com/news/flint/2026/12/new-car-dealership-opens-bbq-joint-updates-menu-and-more-flint-area-business-news.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 19:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "Police identify woman found dead in Kalamazoo River",
+      "desc": "Police have identified a woman found dead in the Kalamazoo River on Friday as a 41-year-old Kalamazoo resident.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/police-identify-woman-found-dead-in-kalamazoo-river.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 18:50:41 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Yo-Yo Ma kicks off 3-year University of Michigan collaboration on the Diag",
+      "desc": "Yo-Yo Ma has committed to come to Ann Arbor's University Musical Society a number of times between now and 2029. He gave a brief, free concert on the University of Michigan campus on Dec 11.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/yo-yo-ma-kicks-off-3-year-university-of-michigan-collaboration-on-the-diag.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 18:47:35 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+      "desc": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced a bill Monday that would strengthen the Commerce Department's oversight of new AI models, including by giving the agency the power to temporar",
+      "link": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 18:45:53 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Mother and son found guilty in shooting on Crapo Street in Flint",
+      "desc": "A 35-year-old man was convicted of manslaughter after fatally shooting Mya Hunter, while his mother was convicted of concealing the weapon and lying to police.",
+      "link": "https://www.mlive.com/news/flint/2026/12/mother-and-son-found-guilty-in-shooting-on-crapo-street-in-flint.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 17:39:01 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Duckworth: I don&#039;t take Rubio seriously at all",
+      "desc": "Sen. Tammy Duckworth (D-Ill.) brushed off Secretary of State Marco Rubio’s opposition to congressional restrictions on President Trump's conflict with Iran, as lawmakers race to pass the annual Defens",
+      "link": "https://thehill.com/homenews/senate/6279039-tammy-duckworth-marco-rubio-iran-war-restrictions/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 17:08:58 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Kalamazoo police detain 3 boys in separate attempted car break-ins",
+      "desc": "One incident included an attempted car theft at the Radisson Plaza Hotel parking structure.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/kalamazoo-police-detain-3-boys-in-separate-attempted-car-break-ins.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 16:55:11 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "MSP offers free cybersecurity help across Upper Peninsula",
+      "desc": "The Michigan State Police has created a new cybersecurity position in Sault Ste. Marie to offer free education, training, and resources across the Upper Peninsula.",
+      "link": "https://www.mlive.com/news/2026/12/msp-offers-free-cybersecurity-help-across-upper-peninsula.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 16:19:07 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Metro Detroit police ramp up security at mosques after deadly Milwaukee shooting",
+      "desc": "Detroit, Dearborn and Dearborn Heights are increasing police patrols at places of worship following a deadly mosque shooting in Milwaukee.",
+      "link": "https://www.mlive.com/news/detroit/2026/12/metro-detroit-police-ramp-up-security-at-mosques-after-deadly-milwaukee-shooting.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 15:54:30 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Meta apps, Microsoft experience overnight outage",
+      "desc": "Microsoft and Meta's platforms were back online Monday following a brief overnight outage impacting the popular social media sites Instagram and Facebook and Microsoft's Azure platform. According to D",
+      "link": "https://thehill.com/policy/technology/6278382-meta-apps-microsoft-experience-overnight-outage/",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 15:30:46 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "A Midland man shot his brother 9 times through a closed door. Now he'll spend life in prison.",
+      "desc": "The 30-year-old defendant faced a mandatory term of life imprisonment for killing his older brother.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/midland-man-sentenced-to-life-without-parole-for-killing-brother-in-2024.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 15:30:00 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "1860s photo of Michigan Medicine faculty found in Oregon thrift store",
+      "desc": "A Reddit user recently found a photo collection of the University of Michigan's 1860s-era medical faculty. Here's the deeper story.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/1860s-photo-of-michigan-medicine-faculty-found-in-oregon-thrift-store.html",
+      "date": "Dec 14, 2026",
+      "rawDate": "Mon, 14 Dec 2026 15:09:12 +0000",
+      "source": "MLive Education",
+      "tag": "education"
     },
     {
       "title": "Iran claims attack on Kuwait base used by US forces",
@@ -20,33 +515,6 @@
       "tag": "safety"
     },
     {
-      "title": "119th Congress faces down final week: Join the live discussion",
-      "desc": "The House and Senate have just one week left on the legislative calendar — and a lot of unfinished business.  Join The Hill's editors and congressional team for an inside look at the GOP's final push ",
-      "link": "https://thehill.com/homenews/editors-call/6278395-119th-congress-final-week-live-discussion/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:50:39 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "GOP senator: Rubio, Bessent may be asked for Nvidia testimony",
-      "desc": "Sen. John Kennedy (R-La.), a member of the Senate Banking Committee, says that Secretary of Treasury Scott Bessent and Secretary of State Marco Rubio may be asked to testify before Congress about the ",
-      "link": "https://thehill.com/homenews/senate/6278472-john-kennedy-bessent-rubio-nvidia-testimon/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:48:24 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Watch live: Trump convenes G20 session with global leaders",
-      "desc": "President Trump on Monday will convene a plenary session of the Group of 20 (G20) leaders at his Doral resort in Miami. The two-day gathering of leaders is expected to focus on trade, economic growth ",
-      "link": "https://thehill.com/homenews/administration/6278319-watch-live-donald-trump-g20-plenary-session-miami/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:40:05 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
       "title": "Saginaw man gets probation for robbing people he lured via Facebook Marketplace",
       "desc": "The defendant received a two-year probationary sentence for robbing two people a month apart in the parking lot of a former elementary school.",
       "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-man-gets-probation-for-robbing-people-he-lured-via-facebook-marketplace.html",
@@ -54,42 +522,6 @@
       "rawDate": "Mon, 14 Dec 2026 14:33:18 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "The rising crisis of well-being inequality",
-      "desc": "A report by the State of the Nation Project indicates that Americans are profoundly unhappy due to economic inequality, social isolation, and political division as the country prepares for the 2027 ci",
-      "link": "https://thehill.com/opinion/campaign/6277153-americans-unhappy-state-nation/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:30:00 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Democratic socialist Nithya Raman sworn in as Los Angeles&#039;s 44th mayor",
-      "desc": "Democratic socialist Nithya Raman was sworn-in Sunday as Los Angeles's 44th mayor, more than a month after her surprise victory over incumbent Mayor Karen Bass. Raman, 45, who took the oath of office ",
-      "link": "https://thehill.com/homenews/state-watch/6278212-democratic-socialist-nithya-raman-sworn-in-los-angeles-mayor/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:07:51 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "House Republicans race to salvage college sports bill before losing power",
-      "desc": "Republicans in the House are making a final attempt in the dying days of the lame-duck session to pass legislation regulating the booming business of college sports despite bipartisan opposition and a",
-      "link": "https://thehill.com/newsletters/keeping-score/6278287-gop-house-college-sports-bill/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:05:57 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "The 2026 midterm mandate: Go big and abolish the filibuster",
-      "desc": "when the new Congress takes office in January, Democrats should consign the filibuster to the dustbin of history.",
-      "link": "https://thehill.com/opinion/campaign/6275675-democrats-must-abolish-filibuster/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 14:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "East Side home struck by gunfire; no injuries reported",
@@ -101,15 +533,6 @@
       "tag": "safety"
     },
     {
-      "title": "Alexandria Ocasio-Cortez read the polls right",
-      "desc": "She made the right choice — polling points to a stronger opportunity in New York and a much less certain path to the White House.",
-      "link": "https://thehill.com/opinion/campaign/6275802-ocasio-cortez-schumer-senate-run/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 13:30:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Merriam-Webster declares &#039;agency&#039; word of the year",
       "desc": "It was a year of AI doomsday scenarios, prompting some people to stockpile food, water and generators. Merriam-Webster chose a word of the year aligned with those fears.",
       "link": "https://thehill.com/blogs/in-the-know/6278147-merriam-webster-agency-word-of-year-2026/",
@@ -119,53 +542,17 @@
       "tag": "technology"
     },
     {
-      "title": "Trump says he may veto any defense spending bill with Iran restrictions",
-      "desc": "President Trump signaled Sunday that he may veto the annual defense spending bill if Congress moves to restrict U.S. military operations against Iran after the House passed its fourth war powers resol",
+      "title": "Trump says he may veto any defense bill with Iran restrictions",
+      "desc": "President Trump signaled Sunday that he may veto the annual defense authorization bill if Congress moves to restrict U.S. military operations against Iran after the House passed its fourth war powers ",
       "link": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
       "date": "Dec 14, 2026",
       "rawDate": "Mon, 14 Dec 2026 13:14:29 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Midland event to introduce girls to construction careers",
-      "desc": "Participants will explore the skilled trades through interactive exhibits, demonstrations and conversations with women working in construction.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/midland-event-to-introduce-girls-to-construction-careers.html",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 12:48:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "desc": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 11:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
-      "desc": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
-      "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 10:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-      "desc": "President Trump said Sunday he would be meeting with the Saudi defense minister that night amid continued turmoil in the Middle East. When asked Sunday evening by a reporter about if he was set to hav",
+      "desc": "President Trump said Sunday he would be meeting with the Saudi defense minister that night amid continued turmoil in the Middle East. When asked Sunday evening by a reporter about whether he was set t",
       "link": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
       "date": "Dec 14, 2026",
       "rawDate": "Mon, 14 Dec 2026 03:59:11 +0000",
@@ -219,30 +606,12 @@
     },
     {
       "title": "As NDAA hits roadblocks, Democrats eye punting to January​‌",
-      "desc": "The annual traditionally bipartisan $1.15 trillion defense policy bill faces quickly declining chances of passing by the end of the year — as it has for each of the past 65 years.  With only a week le",
+      "desc": "The annual traditionally bipartisan $1.15 trillion defense policy bill faces quickly declining chances of passing by the end of the year — as it has for each of the past 65 years.  With only a week le",
       "link": "https://thehill.com/policy/defense/6276230-ndaa-passing-chances-decline-democrats-january/",
       "date": "Dec 13, 2026",
       "rawDate": "Sun, 13 Dec 2026 16:58:16 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "New poll reveals dramatic 32-point shift in Republican support for Trump",
-      "desc": "Trump saw a 32-point drop in strong support from Republicans, a new poll found.",
-      "link": "https://www.mlive.com/politics/2026/12/new-poll-reveals-dramatic-32-point-shift-in-republican-support-for-trump.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump offers fresh proof that he’s given up on a third term in White House",
-      "desc": "President talking more and more about impending Oval Office exit.",
-      "link": "https://www.mlive.com/politics/2026/12/trump-offers-fresh-proof-that-hes-given-up-on-a-third-term-in-white-house.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
     },
     {
       "title": "4 seriously injured when car strikes fallen tree blocking road",
@@ -254,33 +623,6 @@
       "tag": "safety"
     },
     {
-      "title": "Motorcyclist killed after being struck by vehicle in Walker",
-      "desc": "The 21-year-old rider was pronounced dead at the scene, according to police.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/motorcyclist-killed-after-being-struck-by-vehicle-in-walker.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 14:10:30 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Muskegon Heights drug case: 2 more men indicted on federal charges",
-      "desc": "Investigators say the two men conspired with the business partner of the former Muskegon Heights fire chief and city manager to distribute controlled substances.",
-      "link": "https://www.mlive.com/news/muskegon/2026/12/muskegon-heights-drug-case-2-more-men-indicted-on-federal-charges.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 13:55:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "desc": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "link": "https://www.wired.com/review/rocco-essential-fridge/",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 12:04:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Eastern Michigan offering support system for formerly incarcerated students",
       "desc": "The Opportunity Exchange program from Eastern Michigan University helps former convicts who have participated in the program say it is also a pathway back into becoming a normal part of society. \n\n“It",
       "link": "https://www.mlive.com/news/ann-arbor/2026/12/eastern-michigan-offering-support-system-for-formerly-incarcerated-students.html",
@@ -290,78 +632,6 @@
       "tag": "education"
     },
     {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 11:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Major southeast grocer in the Kroger family of supermarkets opening 6 stores in 4 states",
-      "desc": "A major southeast grocer in the Kroger family of supermarkets is opening six stores in four states",
-      "link": "https://www.mlive.com/business/2026/12/major-southeast-grocer-in-the-kroger-family-of-supermarkets-opening-6-stores-in-4-states.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 11:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "desc": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 10:45:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "desc": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-      "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 10:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "The Trader Joe's tote bag craze is real — foot traffic data proves it",
-      "desc": "The copycat canvas bags signal how much influence Trader Joe's limited-edition drops have over the grocery industry.",
-      "link": "https://www.mlive.com/business/2026/12/why-safeway-and-costco-are-suddenly-selling-tote-bags-that-look-just-like-trader-joes.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 10:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Police respond to fatal crash outside Grand Rapids",
-      "desc": "A nearby freeeway exit ramp was also closed.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/police-respond-to-fatal-crash-outside-grand-rapids.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 02:02:38 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Drunken driver hits, seriously injures child on bike",
-      "desc": "The driver had been attempting to pass another vehicle, police said.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/drunken-driver-hits-seriously-injures-child-on-bike.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 01:43:03 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "2nd body found in Kalamazoo River identified as man missing since November",
-      "desc": "Police do not suspect foul play.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/2nd-body-found-in-kalamazoo-river-identified-as-man-missing-since-november.html",
-      "date": "Dec 13, 2026",
-      "rawDate": "Sun, 13 Dec 2026 01:38:20 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Bill Gates predicts &#039;heightened level&#039; of cyberattacks within the next year",
       "desc": "Microsoft cofounder Bill Gates offered a potential “nightmare scenario” Friday in which there could be weekly AI-fueled cyberattacks within the next year. “In the next year, the amount of cyberattack ",
       "link": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/",
@@ -369,15 +639,6 @@
       "rawDate": "Sat, 12 Dec 2026 22:10:47 +0000",
       "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "Man in critical condition after being struck by car while walking on freeway",
-      "desc": "The driver was uninjured.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/man-in-critical-condition-after-being-struck-by-car-while-walking-on-freeway.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 19:45:59 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths",
@@ -407,42 +668,6 @@
       "tag": "technology"
     },
     {
-      "title": "Police seize 1.5 pounds of cocaine in I-94 traffic stop in Calhoun County",
-      "desc": "A 39-year-old Kalamazoo man was arrested after a traffic stop on I-94 in Calhoun County yielded more than 1.5 pounds of cocaine, leading to a charge carrying up to 30 years in prison.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/police-seize-15-pounds-of-cocaine-in-i-94-traffic-stop-in-calhoun-county.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 16:01:20 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Slotkin calls court ruling against Hegseth a ‘great validation’ in military video dispute",
-      "desc": "A federal appeals court blocked Defense Secretary Hegseth from punishing Sen. Mark Kelly over a video featuring Michigan Sen. Elissa Slotkin that urged troops to reject illegal orders.",
-      "link": "https://www.mlive.com/politics/2026/12/slotkin-calls-court-ruling-against-hegseth-a-great-validation-in-military-video-dispute.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 15:55:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "With Trump not on ballot in 2028, here are 20 Republicans who could run for president",
-      "desc": "It's shaping up to be the most wide-open GOP field in years.",
-      "link": "https://www.mlive.com/politics/2026/12/with-trump-not-on-ballot-in-2028-here-are-20-republicans-who-could-run-for-president.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "‘I had a feeling’: How trusting your gut could save a child’s life",
-      "desc": "How can severe child abuse and neglect go unnoticed? The death of 7-year-old Casper O’Brien raises difficult questions about what happens when children become disconnected from doctors, schools and ot",
-      "link": "https://www.mlive.com/news/flint/2026/12/i-had-a-feeling-how-trusting-your-gut-could-save-a-childs-life.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Detroit startup General Orbit selected for NATO accelerator program",
       "desc": "General Orbit is a Detroit-based startup developing an alternative to GPS for NATO. The technology was pioneered at the University of Michigan, according to the company.",
       "link": "https://www.mlive.com/news/ann-arbor/2026/12/detroit-startup-general-orbit-selected-for-nato-accelerator-program.html",
@@ -459,15 +684,6 @@
       "rawDate": "Sat, 12 Dec 2026 14:30:00 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Firefighters escape collapse in Mayfield Township house fire",
-      "desc": "A Mayfield Township home was destroyed by fire, causing a floor collapse that forced firefighters to evacuate while searching for a resident who was later found safe at a friend's house.",
-      "link": "https://www.mlive.com/news/flint/2026/12/firefighters-escape-collapse-in-mayfield-township-house-fire.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 14:29:50 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Immaculate Heart of Mary opens new $3.8M preschool building",
@@ -488,69 +704,6 @@
       "tag": "technology"
     },
     {
-      "title": "5 Democrats have advantage over Vance, Rubio in hypothetical 2028 matchup: New poll",
-      "desc": "A new poll showed five potential Democratic candidates all leading both Vice President JD Vance and Secretary of State Marco Rubio in a hypothetical 2028 matchup.",
-      "link": "https://www.mlive.com/politics/2026/12/5-democrats-have-advantage-over-vance-rubio-in-hypothetical-2028-matchup-new-poll.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Attorney for Navy veteran killed by deputies criticizes new report",
-      "desc": "Washtenaw County deputies fatally shot an unarmed man following a police chase. Then, detectives from the same sheriff's office searched his home, downloaded his text messages and read his journal.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/attorney-for-navy-veteran-killed-by-deputies-criticizes-new-report.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "‘I feel terrible:’ Grand Rapids therapist ashamed, road-rage video goes viral",
-      "desc": "A video of a road-rage confrontation involving an angry driver has generated 260,000 views on Facebook.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/i-feel-terrible-grand-rapids-therapist-apologizes-for-road-rage.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 13:55:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 13:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Jackson business helps others as they build unique pergolas",
-      "desc": "The business makes and then installs aluminum louvered roof system pergolas across Michigan and the United States.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/jackson-business-helps-others-as-they-build-unique-pergolas.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 13:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Say goodbye: $400M women’s retailer closing down for good by mid-2027",
-      "desc": "The retailer operates a few brick-and-mortar locations, but is mostly known for its direct-to-consumer lingerie sales. Victoria's Secret bought the brand in 2022, but has decided to close the company.",
-      "link": "https://www.mlive.com/news/2026/12/say-goodbye-400m-womens-retailer-closing-down-for-good-by-mid-2027.html",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 13:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "The Arctic Gets a Failing Report Card for 2026",
-      "desc": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-      "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 11:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Outside health groups step in as federal measles response draws scrutiny",
       "desc": "Outside groups are seeking to fill a void by offering their own guidance and recommendations for combatting measles outbreaks as the U.S. nears the end of a year marked by the loss of its elimination ",
       "link": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/",
@@ -558,15 +711,6 @@
       "rawDate": "Sat, 12 Dec 2026 11:00:00 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "date": "Dec 12, 2026",
-      "rawDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Lawmakers scramble for tenuous healthcare package",
@@ -605,15 +749,6 @@
       "tag": "education"
     },
     {
-      "title": "Republican says he'll run for president if GOP field contains 'a bunch of goobers'",
-      "desc": "He had two other conditions for a prospective run for president.",
-      "link": "https://www.mlive.com/politics/2026/12/republican-known-for-zingers-says-hell-be-in-2028-race-if-field-contains-a-bunch-of-goobers.html",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 22:10:11 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "CDC updates measles death count to 17, matches state reporting",
       "desc": "The Centers for Disease Control and Prevention (CDC) updated Friday its tally of U.S. measles deaths to 17, officially recognizing state health departments' counts and backing down from a political fi",
       "link": "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/",
@@ -623,15 +758,6 @@
       "tag": "health"
     },
     {
-      "title": "Unions, progressive groups press Democrats on AI moratorium",
-      "desc": "A coalition of labor and progressive groups is calling on the soon-to-be leaders of the next Congress to enact a freeze on artificial intelligence development until lawmakers pass safety guardrails. I",
-      "link": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 21:28:49 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "30 states plus DC push back federal Medicaid work requirements to July",
       "desc": "A majority of Medicaid expansion states along with Washington, D.C., have decided to delay until July the removal of people removing from Medicaid if they fail to meet federal Medicaid work requiremen",
       "link": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
@@ -639,78 +765,6 @@
       "rawDate": "Fri, 11 Dec 2026 21:26:47 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "This Trump-backed controversial idea threatens to derail government shutdown deal",
-      "desc": "Funding for the federal government runs out at midnight Saturday.",
-      "link": "https://www.mlive.com/politics/2026/12/this-trump-backed-controversial-idea-threatens-to-derail-government-shutdown-deal.html",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 20:58:28 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Musk to build 64-foot wall around Mississippi data center to block out noise",
-      "desc": "Elon Musk is reportedly having a 64-foot wall built around one of his companies' data centers in an attempt to mitigate noise following complaints from locals. A six-story wall set to surround Musk's ",
-      "link": "https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 20:39:53 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Anthropic co-founder Tom Brown donates shares to nearly 20 million Trump Accounts",
-      "desc": "Anthropic co-founder Tom Brown and his wife will gift some of their personal shares of the AI firm to nearly 20 million Trump Accounts, the executive announced Friday. Brown said he and his wife belie",
-      "link": "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 19:55:55 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Republican ready to rip his own party on these 3 issues if he runs in 2028",
-      "desc": "He says there needs to be a candidate with this platform in the GOP presidential primary race.",
-      "link": "https://www.mlive.com/politics/2026/12/republican-ready-to-rip-his-own-party-on-these-3-issues-if-he-runs-in-2028.html",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 19:43:33 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
-      "desc": "House Minority Leader Hakeem Jeffries (D-N.Y.) said Friday that Democrats will move swiftly next year to address public safety concerns surrounding artificial intelligence, vowing aggressive action on",
-      "link": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 19:27:32 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "See details of Gov. Whitmer’s newly unveiled portrait, painted by Detroit artist Mario Moore",
-      "desc": "Moore, whose work is displayed in the Detroit Institute of Arts, will become the first Black artist with a gubernatorial portrait hanging in the state’s capitol.",
-      "link": "https://www.mlive.com/politics/2026/12/see-details-of-gov-whitmers-newly-unveiled-portrait-painted-by-detroit-artist-mario-moore.html",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 19:05:46 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Anthropic raises assessment of catastrophic AI risk",
-      "desc": "Anthropic has raised its assessment of the potential for catastrophic risks from automated AI research after internally deploying a new model, the company said Thursday. The AI firm shifted its risk r",
-      "link": "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 17:18:13 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "House Democrat: Nvidia hearing reveals &#039;massive counterintelligence failure&#039;",
-      "desc": "Rep. Ami Bera (D-Calif.) blasted Nvidia CEO Jensen Huang’s performance at a closed-door House Intelligence Committee briefing Thursday, saying the hearing again showed bipartisan outrage over what he ",
-      "link": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
-      "date": "Dec 11, 2026",
-      "rawDate": "Fri, 11 Dec 2026 17:15:39 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "Appeals court rules Hegseth cannot penalize Kelly for speaking out against illegal Pentagon orders",
@@ -767,15 +821,6 @@
       "tag": "health"
     },
     {
-      "title": "House passes Iran war powers resolution for fourth time",
-      "desc": "The House on Thursday passed a war powers resolution aimed at limiting President Trump’s military actions against Iran for the fourth time. The lower chamber passed the measure, championed by Reps. Th",
-      "link": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 23:20:38 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Health insurance enrollment fell 21 percent year over year: KFF",
       "desc": "Individual market health insurance enrollment fell more than 20 percent last year, a new report shows, a steep drop as Affordable Care Act (ACA) subsidies expired at the start of this year. A KFF stud",
       "link": "https://thehill.com/policy/healthcare/6273406-aca-enrollment-plunges-subsidies-expire/",
@@ -812,15 +857,6 @@
       "tag": "education"
     },
     {
-      "title": "Ernst laments &#039;hollowing out&#039; of top Pentagon leadership under Hegseth",
-      "desc": "Sen. Joni Ernst (R-Iowa), a longtime member of the Senate Armed Services Committee, says that the Defense Department’s senior leadership has become hollowed out under Secretary Pete Hegseth, leaving a",
-      "link": "https://thehill.com/homenews/senate/6272107-ernst-laments-hegseth-pentagon-leadership/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 17:08:19 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "House GOP planning a vote on stand-alone health package",
       "desc": "House Republicans are developing plans to vote on a stand-alone health package next week, after the stopgap funding bill left many bipartisan health priorities on the cutting room floor. House Majorit",
       "link": "https://thehill.com/policy/healthcare/6272005-house-plans-health-package/",
@@ -830,42 +866,6 @@
       "tag": "health"
     },
     {
-      "title": "Preventing government shutdown ahead of holiday travel &#039;critical&#039;: Southwest CEO",
-      "desc": "Bob Jordan, the CEO of Southwest Airlines, outlined the importance of avoiding a government shutdown for the air travel industry on Wednesday. “We've been through this many times. I think everyone und",
-      "link": "https://thehill.com/policy/transportation/6271622-southwest-ceo-bob-jordan-government-shutdown-holidays/",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 15:51:37 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "MyMichigan accepting applications for Bailey health care scholarships",
-      "desc": "Students in Bay, Clare, Gladwin, Gratiot, Isabella and Midland counties can apply online through April 1, 2027, for aid funded by a $3.3 million bequest.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/mymichigan-accepting-applications-for-bailey-health-care-scholarships.html",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 15:30:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "GVSU, Jackson College sign agreement creating business degree pathway",
-      "desc": "Jackson College and GVSU have partnered to allow students to seamlessly transfer credits toward a bachelor's degree in business administration at Seidman College of Business starting this fall.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/gvsu-jackson-college-sign-agreement-creating-business-degree-pathway.html",
-      "date": "Dec 10, 2026",
-      "rawDate": "Thu, 10 Dec 2026 14:51:54 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Air Force chief says US will test space-based missile interceptor in 2027",
-      "desc": "The U.S. plans to test a space-based missile interceptor as soon as next year, Air Force Secretary Troy Meink said Wednesday, so long as the program receives adequate funding, which is currently pendi",
-      "link": "https://thehill.com/policy/defense/6270080-us-plans-space-missile-interceptor/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 22:09:17 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Ocasio-Cortez says she&#039;d pass healthcare for all under &#039;TrumpCare&#039;: &#039;So be it&#039;",
       "desc": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she’d be in favor of universal healthcare with the name “TrumpCare,” joining fellow progressive, Sen.-elect Abdul El-Sayed (D-Mich.), in support of such a p",
       "link": "https://thehill.com/policy/healthcare/6270069-ocasio-cortez-supports-trumpcare/",
@@ -873,69 +873,6 @@
       "rawDate": "Wed, 09 Dec 2026 21:55:17 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Iran orders nationwide shutdown amid energy shortage, flu spike",
-      "desc": "Iran ordered a temporary nationwide shutdown Wednesday, with health officials seeking to curb an ongoing influenza outbreak and widespread energy shortages. During a press conference Tuesday, Tehran s",
-      "link": "https://thehill.com/policy/international/6269894-iran-war-shutdown-flu-energy/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 21:30:46 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Intel agencies interfered with &#039;Havana syndrome&#039; medical findings: House panel",
-      "desc": "Republican leaders in the House Intelligence Committee alleged in a newly unclassified report that U.S. intelligence agencies interfered with studies concerning an unexplained neurological condition, ",
-      "link": "https://thehill.com/homenews/house/6269624-house-intel-havana-syndrome-report/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 19:54:26 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "NIH director says he&#039;ll &#039;step down&#039; if he can&#039;t keep political pressures out of research",
-      "desc": "National Institutes of Health (NIH) Director Jay Bhattacharya said Wednesday that he would resign if he fails to facilitate scientific research free from political pressures, though the Trump administ",
-      "link": "https://thehill.com/policy/healthcare/6269437-bhattacharya-nih-resignation-threat/",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 19:14:02 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "Downsized Ann Arbor college launches streamlined elementary degree pathway",
-      "desc": "Concordia University Ann Arbor is creating two new programs for future elementary school teachers at $450 per credit hour.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/downsized-ann-arbor-college-launches-streamlined-elementary-degree-pathway.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 17:27:15 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Northwood University opens global hub in Sri Lanka",
-      "desc": "The Colombo hub grows Northwood's 20-year partnership with ANC Education and extends its American business degrees to students across South Asia.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/northwood-university-opens-global-hub-in-sri-lanka.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 16:57:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Genesee Intermediate School District to break ground on $11M GCI Health Science Wing",
-      "desc": "The Genesee Career Institute served 408 Health Science students from 31 participating districts and schools in the 2025-26 school year alone.",
-      "link": "https://www.mlive.com/news/flint/2026/12/genesee-intermediate-school-district-to-break-ground-on-11m-gci-health-science-wing.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 12:30:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "District to lay off educators after winter break, increasing some class sizes",
-      "desc": "The district informed the community last month it would need to make reductions in staffing, programs and services due to a $1.2 million revenue shortfall caused by declining enrollment.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/district-to-lay-off-educators-after-winter-break-increasing-some-class-sizes.html",
-      "date": "Dec 9, 2026",
-      "rawDate": "Wed, 09 Dec 2026 11:30:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
     }
   ]
 }

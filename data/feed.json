@@ -1,30 +1,129 @@
 {
-  "generated": "2026-12-16T23:39:30.474Z",
+  "generated": "2026-12-17T04:01:17.020Z",
   "news": [
     {
+      "title": "Kamala Harris ‘actively thinking’ about 2028 run",
+      "desc": "Former Vice President Harris said she is weighing another bid for the White House but has yet to make a final decision, as Democrats look to take their midterm momentum into the presidential election.",
+      "link": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 03:51:31 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
+      "desc": "The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. T",
+      "link": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 03:44:04 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
+      "desc": "The House on Wednesday rejected the massive $1.15 trillion National Defense Authorization Act (NDAA) for a third time, marking the bill’s near-certain death in the lower chamber. The bill failed in a ",
+      "link": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 03:41:09 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House votes to extend FISA 702 after Democrats strike deal",
+      "desc": "The House voted to extend the nation’s warrantless spy powers after Democrats struck a deal with the White House to disclose how it's been using Justice Department funds to make settlement payments to",
+      "link": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 03:36:41 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+      "desc": "House leadership struck a deal to extend the nation’s warrantless spy powers for six months after securing a deal with Democrats for the White House to reveal more about its political payouts to allie",
+      "link": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 02:52:12 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "NRCC chair Hudson on his reelection loss: &#039;Didn&#039;t see it coming&#039;",
+      "desc": "Rep. Richard Hudson (R-N.C.), the head of the House Republicans’ campaign arm, said he was blindsided when he lost his reelection bid last month, blaming the GOP’s failure to communicate effectively w",
+      "link": "https://thehill.com/homenews/house/6286604-richard-hudson-nrcc-loss/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 02:32:33 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Suspects’ canoe getaway fails after 40-minute mid-Michigan chase, police say",
+      "desc": "The vehicle fled authorities and ran over three sets of spike strips before one duo were taken into custody in chest-deep water, according to the Gladwin County Sheriff's Office.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/suspects-canoe-getaway-fails-after-40-minute-mid-michigan-chase-police-say.html",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 02:02:09 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+      "desc": "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner sw",
+      "link": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 01:57:39 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "22-year-old Mecosta County driver hospitalized with significant head injury after crash",
+      "desc": "Police say a possible medical emergency contributed to the single-vehicle collision.",
+      "link": "https://www.mlive.com/news/grand-rapids/2026/12/22-year-old-mecosta-county-driver-hospitalized-with-significant-head-injury-after-crash.html",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 00:59:57 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "A last-ditch attempt for the NDAA in the House",
+      "desc": "{beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story  A long-shot attempt for the NDAA in the House House lawmakers are planning a hail mary to pass the annua",
+      "link": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 00:27:10 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Kelly floats Sullivan, Ernst as potential replacements for Hegseth",
+      "desc": "Sen. Mark Kelly (D-Ariz.) called on President Trump again to fire Defense Secretary Pete Hegseth and floated two of his Republican colleagues as potential replacements.  Kelly, a vocal Hegseth foe, su",
+      "link": "https://thehill.com/policy/defense/6286515-mark-kelly-proposes-gop-replacements-hegseth/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 00:19:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Tafoya claims she rejected Trump&#039;s offer to campaign with her during midterms",
+      "desc": "Former Minnesota Senate candidate Michele Tafoya (R) said she turned down offers from President Trump and Vice President Vance to campaign alongside her ahead of the midterm elections, wanting to dist",
+      "link": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 00:00:52 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Lutnick plays defense in preparation for Senate hearing",
+      "desc": "{beacon} Technology Technology &#8202; The Big Story  Lutnick plays defense as he prepares to face Senate Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s ",
+      "link": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/",
+      "date": "Dec 16, 2026",
+      "rawDate": "Wed, 16 Dec 2026 23:34:15 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
       "title": "Top Oversight Democrat claims Trump &#039;is profiting&#039; from G20 summit",
-      "desc": "Rep. Robert Garcia (D‑Calif.) claimed that President Trump is profiting from the Group of 20 (G20) summit, which was held at the president’s luxury resort in Florida. “The president is profiting off t",
+      "desc": "Rep. Robert Garcia (D‑Calif.) claimed President Trump is profiting from the Group of 20 (G20) summit, which was held at the president’s luxury resort in Florida. “The president is profiting off the su",
       "link": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 23:30:56 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Lutnick takes defiant tone as he prepares to face Senate",
-      "desc": "Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s — and his own — record on enforcing chip export controls as the Trump official braces for tough questions ",
-      "link": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 23:05:55 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "What’s next for insulin legislation?",
-      "desc": "{beacon} Healthcare Healthcare The Big Story  What’s next for insulin legislation?  GOP leaders blocked a bill that would cap the price of insulin from being included in a year-end health package, tho",
-      "link": "https://thehill.com/newsletters/healthcare/6286366-whats-next-for-insulin-legislation/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 23:02:08 +0000",
       "source": "The Hill Politics",
       "tag": "government"
     },
@@ -34,44 +133,8 @@
       "link": "https://thehill.com/policy/energy-environment/6286311-epa-zeldin-pesticide-reviews-farm-bill/",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 22:50:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Meta rolls out new safety features as part of state settlement",
-      "desc": "Meta rolled out a series of new online safety features Wednesday, the first shift since the Facebook and Instagram parent company reached a landmark settlement deal with nearly every U.S. state last s",
-      "link": "https://thehill.com/policy/technology/6286173-meta-rolls-out-safety-features/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:33:57 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Ossoff, DeSantis trade fire over &#8216;Alligator Alcatraz&#8217; report",
-      "desc": "Sen. Jon Ossoff (D-Ga.) demanded answers from Florida Gov. Ron DeSantis (R) over allegations of human rights abuses at the state’s now-shuttered immigration detention facility known as “Alligator Alca",
-      "link": "https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:25:37 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Democrats attempting to prevent future Trump cuts",
-      "desc": "{beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Democrats attempting to prevent future Trump cuts A pair of Democratic senators on Wednesday introduced legislation to b",
-      "link": "https://thehill.com/newsletters/business-economy/6286194-democrats-attempting-to-prevent-future-trump-cuts/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:25:11 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump approval drops to all-time low in new poll",
-      "desc": "President Trump's approval rating has again dropped to a political career low, a recent Marquette University Law School poll found. The survey, published Tuesday, put Trump's approval rating at 32 per",
-      "link": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:23:10 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "This Genesee County educator overseeing career programs just earned a prestigious statewide honor",
@@ -83,30 +146,12 @@
       "tag": "education"
     },
     {
-      "title": "Markey sends letters to companies asking for details on tariff refunds",
-      "desc": "Democratic Sen. Ed Markey (Mass.) sent letters to the CEOs of 11 corporations Tuesday, in which he asked for details on their plans for tariff refunds. In letters to the chief executives of Amazon, Ap",
-      "link": "https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:19:54 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Congresswoman repeatedly deadnames trans colleague in scathing farewell speech",
       "desc": "Rep. Nancy Mace, R-S.C., said the Democratic congresswoman \"will never know the struggle of real women in this country.\"",
       "link": "https://www.mlive.com/politics/2026/12/congresswoman-repeatedly-deadnames-dem-trans-colleague-in-scathing-farewell-speech.html",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 22:02:54 +0000",
       "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "House GOP surprise provision puts college sports bill in Senate jeopardy",
-      "desc": "The House shocked Capitol Hill this week by approving a controversial bill to grant the NCAA antitrust protection. But in doing so, it complicated the measure’s passage through the Senate by adding an",
-      "link": "https://thehill.com/policy/sports-gaming/6286165-roster-international-student-cap/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 22:02:40 +0000",
-      "source": "The Hill Politics",
       "tag": "government"
     },
     {
@@ -119,22 +164,13 @@
       "tag": "safety"
     },
     {
-      "title": "Kimmel, ABC agree to 1-year extension to continue late-night show",
-      "desc": "Disney, ABC’s parent company, struck a deal with comedian Jimmy Kimmel for a one-year extension of his late-night television show, now set to end in May 2028.  Kimmel, whose contract with ABC was set ",
-      "link": "https://thehill.com/media/6286095-kimmel-abc-agree-to-1-year-extension-to-continue-late-night-show/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 21:40:22 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
       "title": "Dozens of House lawmakers push for joint AI committee with Senate",
       "desc": "Dozens of House Democrats are pushing Speaker-designate Hakeem Jeffries (D-N.Y.) to support a Joint Select Committee on AI, a proposal that is floating between the House and Senate and dividing some l",
       "link": "https://thehill.com/policy/technology/6285363-house-democrats-push-ai-committee/",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 21:19:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Tech",
+      "tag": "technology"
     },
     {
       "title": "Shock poll finds voters taking these extreme precautions after tech outages",
@@ -162,15 +198,6 @@
       "rawDate": "Wed, 16 Dec 2026 21:02:00 +0000",
       "source": "MLive Politics",
       "tag": "government"
-    },
-    {
-      "title": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
-      "desc": "The House Ethics Committee announced Wednesday that Rep. Henry Cuellar (D-Texas) violated House rules for his role in accepting foreign payments to his wife’s business ventures. The bipartisan committ",
-      "link": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 20:54:41 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
     },
     {
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
@@ -466,8 +493,8 @@
       "link": "https://www.mlive.com/news/ann-arbor/2026/12/3-ex-eastern-michigan-basketball-players-plead-guilty-in-game-fixing-scheme.html",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
+      "source": "MLive Education",
+      "tag": "education"
     },
     {
       "title": "States sue to stop advanced AI development",
@@ -477,15 +504,6 @@
       "rawDate": "Wed, 16 Dec 2026 15:49:39 +0000",
       "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "Man sentenced for using stolen truck, chains to pull ATM off pedestal",
-      "desc": "A Texas man was sentenced to up to 25 years in prison after pleading guilty using a stolen truck and chains to gain access to an ATM in Northern Michigan.",
-      "link": "https://www.mlive.com/news/2026/12/man-sentenced-for-using-stolen-truck-chains-to-pull-atm-off-pedestal.html",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 15:26:48 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Dow drop wipes out gains for year",
@@ -803,24 +821,6 @@
       "tag": "education"
     },
     {
-      "title": "Trump administration cites drone threat in request for arch work resumption",
-      "desc": "The Trump administration appealed a ruling blocking construction of the president’s triumphal arch, citing national security concerns and “dramatic risks of harm and death” to the public. Attorneys fo",
-      "link": "https://thehill.com/homenews/administration/6281093-trump-administration-drone-threat-triumphal-arch/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 15:00:34 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "GOP rep promises to &#039;have more discipline&#039; after telling reporter to &#039;drop dead&#039;",
-      "desc": "Rep. Dan Meuser (R-Pa.) says he regrets telling a reporter who confronted him about the war in Iran to \"drop dead\" during an interview on Capitol Hill. Meuser, as he was leaving the Capitol after a re",
-      "link": "https://thehill.com/homenews/media/6280880-gop-rep-dan-meuser-iran-war-media-criticism/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 14:12:58 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Michigan sues Meta over scam ads, including child sexual abuse material",
       "desc": "Michigan Attorney General Dana Nessel sued Meta and Instagram on Monday, alleging they knowingly profited from billions of dollars in scam ads.",
       "link": "https://www.mlive.com/politics/2026/12/michigan-sues-meta-over-scam-ads-including-child-sexual-abuse-material.html",
@@ -855,15 +855,6 @@
       "rawDate": "Tue, 15 Dec 2026 05:04:00 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Trump says Turkey agreed to remove S-400s in exchange for F-35 jets",
-      "desc": "President Trump said Monday that Turkey has agreed to offload a Russian air defense system, the S-400, in order to purchase American-made F-35 fighter jets.  Trump made the remarks on the sidelines of",
-      "link": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
-      "date": "Dec 14, 2026",
-      "rawDate": "Mon, 14 Dec 2026 22:46:14 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "Ohio reports first measles death in more than 4 decades",

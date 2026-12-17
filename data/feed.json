@@ -1,6 +1,114 @@
 {
-  "generated": "2026-12-17T04:01:17.020Z",
+  "generated": "2026-12-17T11:21:44.154Z",
   "news": [
+    {
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "desc": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 11:15:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Trump faces GOP revolt over fighter jet deal with Turkey",
+      "desc": "President Trump’s declaration that Turkey is welcomed back into an advanced fighter jet program in exchange for giving up a controversial Russian missile system is facing deep skepticism on Capitol Hi",
+      "link": "https://thehill.com/policy/defense/6286184-congress-opposes-turkey-f35-sale/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "A messy end to a messy Congress",
+      "desc": "For GOP leaders on Capitol Hill, December has proven a fitting end to a messy Congress. Following a midterm rout, Republicans engineered an ambitious lame-duck sprint designed to move a host of 11th-h",
+      "link": "https://thehill.com/homenews/house/6286490-messy-end-messy-congress/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "GOP senators raise warnings with Trump over freezing of Minnesota aid",
+      "desc": "Senate Republicans are raising red flags about a decision to halt federal disaster relief and grants to Minnesota amid escalating tensions over the state’s prosecution of a Border Patrol agent who sho",
+      "link": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "AI fears fuel market volatility, with outlook uncertain as 2027 nears",
+      "desc": "Recent volatility has upended the stock market, threatening to send all three indices into the red for the year amid investors’ concerns about the artificial intelligence industry. The Dow Jones Indus",
+      "link": "https://thehill.com/business/6285681-ai-concerns-fuel-market-selloff/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "desc": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Your city might be getting a Trader Joe's in 2027 — here's the full list",
+      "desc": "New store locations, a new cheese spread flavor and the return of a fan-favorite candle set are all confirmed for next year.",
+      "link": "https://www.mlive.com/business/2026/12/trader-joes-just-announced-3-exciting-changes-coming-in-2027-and-fans-are-already-buzzing.html",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "Raskin launches probe into FBI handling of Huang affair",
+      "desc": "House Judiciary Democrats are launching a probe into the FBI’s handling of the Jensen Huang scandal, accusing the bureau of doing little to inform Nvidia’s CEO about his interactions with a suspected ",
+      "link": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 09:45:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Dermstore Coupons: 25% Off for December 2026",
+      "desc": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+      "link": "https://www.wired.com/story/dermstore-promo-code/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+      "desc": "The House will immediately turn to an override of Trump’s veto Thursday morning when members come into session.",
+      "link": "https://www.mlive.com/news/2026/12/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency.html",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 05:52:16 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill at the last minute",
+      "desc": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, setting up a clash with Congress over the fate of the legislation. The bill passed the House with overwhelming bipartisan sup",
+      "link": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 04:42:32 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House passes veteran benefit bill that previously divided veterans groups",
+      "desc": "The House on Wednesday passed a massive compromise bill designed to extend benefits and compensation for veterans, families and caregivers, legislation that divided veterans groups earlier this year. ",
+      "link": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
+      "date": "Dec 17, 2026",
+      "rawDate": "Thu, 17 Dec 2026 04:29:26 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "Kamala Harris ‘actively thinking’ about 2028 run",
       "desc": "Former Vice President Harris said she is weighing another bid for the White House but has yet to make a final decision, as Democrats look to take their midterm momentum into the presidential election.",
@@ -11,7 +119,7 @@
       "tag": "government"
     },
     {
-      "title": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
+      "title": "House OKs aviation bill prompted by fatal DC midair crash, sending it to Trump",
       "desc": "The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. T",
       "link": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
       "date": "Dec 17, 2026",
@@ -97,35 +205,8 @@
       "link": "https://thehill.com/policy/defense/6286515-mark-kelly-proposes-gop-replacements-hegseth/",
       "date": "Dec 17, 2026",
       "rawDate": "Thu, 17 Dec 2026 00:19:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Tafoya claims she rejected Trump&#039;s offer to campaign with her during midterms",
-      "desc": "Former Minnesota Senate candidate Michele Tafoya (R) said she turned down offers from President Trump and Vice President Vance to campaign alongside her ahead of the midterm elections, wanting to dist",
-      "link": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
-      "date": "Dec 17, 2026",
-      "rawDate": "Thu, 17 Dec 2026 00:00:52 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Lutnick plays defense in preparation for Senate hearing",
-      "desc": "{beacon} Technology Technology &#8202; The Big Story  Lutnick plays defense as he prepares to face Senate Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s ",
-      "link": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 23:34:15 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Top Oversight Democrat claims Trump &#039;is profiting&#039; from G20 summit",
-      "desc": "Rep. Robert Garcia (D‑Calif.) claimed President Trump is profiting from the Group of 20 (G20) summit, which was held at the president’s luxury resort in Florida. “The president is profiting off the su",
-      "link": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 23:30:56 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Zeldin pledges to work on pesticide reviews &#039;expeditiously&#039; as EPA could get more time in the farm bill",
@@ -324,15 +405,6 @@
       "rawDate": "Wed, 16 Dec 2026 19:20:05 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "New poll finds 2 Republicans ‘essentially tied’ over 2028. Here’s why",
-      "desc": "There is a statistically insignificant edge in the survey.",
-      "link": "https://www.mlive.com/politics/2026/12/new-poll-finds-2-republicans-essentially-tied-over-2028-heres-why.html",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 19:11:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
     },
     {
       "title": "Abortion provider group breaks with allies over Democratic legislation",
@@ -614,15 +686,6 @@
       "tag": "health"
     },
     {
-      "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
-      "desc": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
-      "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 10:45:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "House to bring NDAA, FISA for fast-track votes after GOP rebellions",
       "desc": "House Republican leaders will make a long-shot attempt to pass the annual $1.15 trillion defense policy bill and a bill to reauthorize the nation’s foreign spy powers on Wednesday, using a fast-track ",
       "link": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
@@ -630,24 +693,6 @@
       "rawDate": "Wed, 16 Dec 2026 10:30:12 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
-      "desc": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
-      "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 10:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-      "desc": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-      "link": "https://www.wired.com/story/ulta-coupon/",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 06:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Tyshon Gray to serve remainder of Derek Dobies’ Jackson school board term",
@@ -731,15 +776,6 @@
       "tag": "education"
     },
     {
-      "title": "Florida attorney general subpoenas Meta over AI agent’s alleged privacy violations",
-      "desc": "Florida Attorney General James Uthmeier said Monday that his office has issued a subpoena to Meta over its artificial intelligence agent after reports of privacy violations. “My office issued a subpoe",
-      "link": "https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 21:14:19 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Soldier accused of making bets on Maduro capture testifies he thought it was legal",
       "desc": "The U.S. soldier accused of using secret military planning to make more than $400,000 off prediction market Polymarket over the capture of former Venezuelan President Nicolás Maduro testified Tuesday ",
       "link": "https://thehill.com/policy/defense/6283013-us-soldier-polymarket-maduro-bets/",
@@ -758,15 +794,6 @@
       "tag": "safety"
     },
     {
-      "title": "OpenAI pitches Congress on federal, international AI panel",
-      "desc": "OpenAI co-founders Sam Altman and Greg Brockman traveled to Washington on Tuesday to pitch a new federal agency focused on preventing harms from artificial intelligence. In a blog post ahead of their ",
-      "link": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 20:44:25 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
       "desc": "The Food and Drug Administration (FDA) on Tuesday announced it has approved a first-of-its-kind blood test that can detect dozens of different cancers, including those for which there are no recommend",
       "link": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
@@ -774,24 +801,6 @@
       "rawDate": "Tue, 15 Dec 2026 20:37:09 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Democrats praised for &#039;illegal orders&#039; video at Broadway&#039;s &#039;A Few Good Men&#039;: &#039;Donald Trump can&#039;t handle the truth&#039;",
-      "desc": "Rep. Jason Crow (Colo.) — who received a standing ovation alongside some of his Democratic colleagues at Broadway’s “A Few Good Men” for taking part in a video telling service members that they can re",
-      "link": "https://thehill.com/blogs/in-the-know/6282287-jason-crow-illegal-orders-video-broadway-few-good-men/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 20:25:01 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Senate to abandon nomination for Hegseth’s Army chief of staff pick",
-      "desc": "The GOP-controlled Senate is giving up on advancing President Trump’s pick for Army chief of staff in this Congress. And he’ll face a much tougher path to confirmation when Democrats take control of b",
-      "link": "https://thehill.com/policy/defense/6282548-senate-drops-laneve-army-nomination/",
-      "date": "Dec 15, 2026",
-      "rawDate": "Tue, 15 Dec 2026 20:08:30 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "Kearsley superintendent Paul Gaudard announces retirement after six years",

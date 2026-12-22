@@ -1,6 +1,33 @@
 {
-  "generated": "2026-12-22T01:07:39.697Z",
+  "generated": "2026-12-22T08:16:00.961Z",
   "news": [
+    {
+      "title": "Appeals court tosses Trump administration lawsuit challenging Peltola victory",
+      "desc": "A federal appeals court has tossed out a lawsuit from the Trump administration challenging Alaska Sen.-elect Mary Peltola’s (D) victory. In a Monday court filing, a three-judge panel on the 9th U.S. C",
+      "link": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 04:03:14 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump shares photo of White House ballroom column construction",
+      "desc": "President Trump on Monday posted a photo of column construction for his controversial White House ballroom. The photo, which was shared to his Truth Social platform, showed a crane lifting the top of ",
+      "link": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 03:33:36 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump administration moves to sell Red Cross headquarters to president&#039;s library foundation: Report",
+      "desc": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block — that includes the American Red Cross headquarters — by President Trump's library foundation, according ",
+      "link": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 02:48:35 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
     {
       "title": "Midland County man guilty of 14 child sex crimes in abuse of 6-year-old",
       "desc": "Zackery Allen Prince, 32, was convicted of repeatedly sexually abusing a young girl up to 100 times over the course of a year. He faces a mandatory minimum of 25 years in prison up to a period of life",
@@ -79,8 +106,8 @@
       "link": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 21:59:48 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Economy",
+      "tag": "associations"
     },
     {
       "title": "Federal judge blocks Trump administration changes to family planning grants",
@@ -88,17 +115,8 @@
       "link": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 21:55:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "House passes chip export bills, sending to Trump’s desk",
-      "desc": "The House unanimously passed a package of bills Monday cracking down on advanced chip sales to China, sending the measures to President Trump’s desk. Lawmakers approved the export control measures und",
-      "link": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 21:53:47 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -506,24 +524,6 @@
       "tag": "technology"
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Rich People Can’t Buy Elections Like They Used To",
       "desc": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
       "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
@@ -536,6 +536,24 @@
       "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
       "desc": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
       "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "date": "Dec 21, 2026",
+      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "Dec 21, 2026",
+      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
       "source": "Wired",
@@ -781,15 +799,6 @@
       "link": "https://thehill.com/policy/healthcare/6291809-cdc-reinstates-laid-off-staff/",
       "date": "Dec 18, 2026",
       "rawDate": "Fri, 18 Dec 2026 21:22:51 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "US life expectancy surpasses 79, hitting record high: CDC",
-      "desc": "The average American born in 2025 is now expected to live to 79.3 years old at current rates, new data from the Centers for Disease Control and Prevention (CDC) show, the highest U.S. life expectancy ",
-      "link": "https://thehill.com/policy/healthcare/6291695-cdc-us-life-expectancy-record/",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 20:56:12 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
     },

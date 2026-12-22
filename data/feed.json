@@ -1,27 +1,288 @@
 {
-  "generated": "2026-12-22T08:16:00.961Z",
+  "generated": "2026-12-22T16:22:19.965Z",
   "news": [
     {
-      "title": "Appeals court tosses Trump administration lawsuit challenging Peltola victory",
-      "desc": "A federal appeals court has tossed out a lawsuit from the Trump administration challenging Alaska Sen.-elect Mary Peltola’s (D) victory. In a Monday court filing, a three-judge panel on the 9th U.S. C",
-      "link": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/",
+      "title": "Sheinbaum warns Trump on Cuba: ‘Interventions never lead to anything good’",
+      "desc": "Mexican President Claudia Sheinbaum on Monday warned against U.S. intervention in Cuba, as the Trump administration ramps up pressure on the island's regime and signals it is weighing possible militar",
+      "link": "https://thehill.com/policy/international/6297062-claudia-sheinbaum-mexico-us-cuba-internvention-trump-administration/",
       "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 04:03:14 +0000",
+      "rawDate": "Tue, 22 Dec 2026 16:19:45 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Fundraisers top $144K for Bay County deputies hospitalized after shootout",
+      "desc": "Deputies Chris VanHorn and Jacob Richardson remain hospitalized in intensive care in Genesee County.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/fundraisers-top-144k-for-bay-county-deputies-hospitalized-after-shootout.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 16:17:44 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
+      "desc": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration’s reported use of funds paid out in a settlement with TikTok ",
+      "link": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 16:17:21 +0000",
       "source": "The Hill Politics",
       "tag": "government"
     },
     {
-      "title": "Trump shares photo of White House ballroom column construction",
-      "desc": "President Trump on Monday posted a photo of column construction for his controversial White House ballroom. The photo, which was shared to his Truth Social platform, showed a crane lifting the top of ",
-      "link": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
+      "title": "Scaramucci calls Rubio &#039;Republican to watch,&#039; says Vance has &#039;voted himself off the island&#039;",
+      "desc": "Former White House communications director Anthony Scaramucci said Secretary of State Marco Rubio could be the Republican presidential candidate in 2028 but called him “ruthless” and “power-hungry.” “",
+      "link": "https://thehill.com/homenews/campaign/6297086-scaramucci-rubio-2028-gop/",
       "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 03:33:36 +0000",
+      "rawDate": "Tue, 22 Dec 2026 16:04:29 +0000",
       "source": "The Hill Politics",
       "tag": "government"
+    },
+    {
+      "title": "First things first: A plan to deliver for American families",
+      "desc": "Following a historic 2026 midterm election victory, Sen. Lisa Blunt Rochester outlined four legislative priorities for the incoming Democratic-led 120th Congress: economic affordability, healthcare ac",
+      "link": "https://thehill.com/opinion/congress-blog/6295850-democratic-congressional-priorities-2026/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Reed summons Hegseth, Centcom commander for Iran war hearings",
+      "desc": "Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has requested Defense Secretary Pete Hegseth, U.S. Central Command (Centcom) Adm. Brad Cooper and other top Pentagon",
+      "link": "https://thehill.com/policy/defense/6297076-reed-calls-pentagon-iran-hearings/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:57:48 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "White House exodus picks up steam under lame duck, hugely unpopular Trump",
+      "desc": "New Chief of Staff Stephen Miller puts his mark on administration.",
+      "link": "https://www.mlive.com/politics/2026/12/white-house-exodus-picks-up-steam-under-lame-duck-hugely-unpopular-trump.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:38:49 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Woman, 89, dies after SUV strikes tree during suspected medical emergency",
+      "desc": "Mary Ellen Hinton, 89, died after her SUV veered off Sharon Valley Road and struck a tree, with investigators suspecting a medical emergency caused the crash.",
+      "link": "https://www.mlive.com/news/jackson/2026/12/woman-89-dies-after-suv-strikes-tree-during-suspected-medical-emergency.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:28:34 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Former Trump aide: Vance has &#039;no shot at the presidency&#039;",
+      "desc": "Former Trump White House deputy press secretary Sarah Matthews predicted Monday that Vice President Vance has “no shot” at winning the White House. “That JD Vance sold his soul, and for what? Because ",
+      "link": "https://thehill.com/homenews/campaign/6296925-sarah-matthews-vance-white-house/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:20:59 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Xbox outage leaves players locked out of GTA 6, other games",
+      "desc": "Video game company Xbox said Tuesday it was working to resolve a major outage for users attempting to sign into their account, leaving many unable to play popular games on the online platform. “Our te",
+      "link": "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:14:18 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Red Cross says it will meet with White House over reported headquarters sale plan",
+      "desc": "American Red Cross President Cliff Holtz announced that leaders from his organization would be meeting with White House officials and the General Services Administration (GSA) over a report alleging t",
+      "link": "https://thehill.com/homenews/administration/6296838-gsa-white-house-meeting-scheduled/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:01:48 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
+      "desc": "A review of court rulings reveals ICE officers at all levels made false statements to cover up unlawful enforcement actions.",
+      "link": "https://www.mlive.com/news/us-world/2026/12/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "What the Milken case can teach a Congress impatient to investigate",
+      "desc": "I have seen this movie before. The process is the punishment.",
+      "link": "https://thehill.com/opinion/congress-blog/6286687-trump-investigations-risk/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Judge orders ICE to release woman after Seattle airport jet bridge arrest",
+      "desc": "A federal judge in Washington ordered the release of a woman detained by Immigration and Customs Enforcement (ICE) on a Seattle airport jet bridge last month, finding that the agency did not comply wi",
+      "link": "https://thehill.com/homenews/administration/6296635-judge-orders-ice-woman-released/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:24:49 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "China, EU push back on new US chip export legislation",
+      "desc": "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignme",
+      "link": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:23:53 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Remains found in Kalamazoo County identified as missing woman",
+      "desc": "Kalamazoo County sheriff's deputies found the missing woman's remains in late November after a hunter found her belongings.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/remains-found-in-kalamazoo-county-identified-as-missing-woman.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:22:42 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Vance gets booed: Can he unify MAGA? Join the live discussion",
+      "desc": "Vice President Vance's unruly reception at a weekend Turning Point USA event is renewing questions about his ability to unify Republicans and MAGA behind a White House bid. While the hecklers who disr",
+      "link": "https://thehill.com/homenews/campaign/fight-for-2028/6296553-vance-tpusa-hecklers-2028-chances-gop-live-discussion/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:17:20 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "This MAGA Republican just resigned from Congress. Here’s why.",
+      "desc": "As of Tuesday, Lauren Boebert is charging at least $333 for personalized video messages, according to her Cameo profile.",
+      "link": "https://www.mlive.com/politics/2026/12/this-maga-republican-just-resigned-from-congress-heres-why.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:15:03 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Muskegon woman arrested after two dogs attack boy, two women",
+      "desc": "Muskegon police said a 41-year-old Muskegon woman was arrested Monday, Dec. 21, on felony charges.",
+      "link": "https://www.mlive.com/news/muskegon/2026/12/muskegon-woman-arrested-after-two-dogs-attack-boy-two-women.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:08:15 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Vehicle fire shuts down portion of southbound US-23",
+      "desc": "A vehicle fire has shut down a portion of southbound US-23 on Tuesday morning.",
+      "link": "https://www.mlive.com/news/flint/2026/12/vehicle-fire-shuts-down-portion-of-southbound-us-23.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:03:20 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Congress exposes climate activists&#039; effort to manipulate the judiciary",
+      "desc": "The House Judiciary Committee has done a real public service by exposing this insidious scheme.",
+      "link": "https://thehill.com/opinion/judiciary/6286715-climate-litigation-targets-key-judges/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 14:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Muslim civil rights group calls for Dearborn Heights officer’s firing over leaked texts",
+      "desc": "Police unions defended the lieutenant, saying screenshots of a group chat containing racist language were missing critical context.",
+      "link": "https://www.mlive.com/news/detroit/2026/12/muslim-civil-rights-group-calls-for-dearborn-heights-officers-firing-over-leaked-texts.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Boebert launches Cameo account after House resignation",
+      "desc": "Former Rep. Lauren Boebert (R-Colo.) announced Monday she would begin collecting payments for personalized videos on the platform Cameo just hours after resigning from Congress. The Colorado Republica",
+      "link": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 12:47:26 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "desc": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+      "link": "https://www.wired.com/story/the-best-android-tablets/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 12:30:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Cooking linked to decreased dementia risk: Study",
+      "desc": "Researchers examined data from nearly 11,000 people aged 65 and over in Japan across six years.",
+      "link": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 11:51:28 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "desc": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 11:15:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "desc": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "desc": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+      "link": "https://www.wired.com/review/amflow-tl-carbon/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 10:45:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+      "desc": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
+      "link": "https://www.wired.com/story/best-multi-use-air-purifier/",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 10:35:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "You may still have this recalled Trader Joe's meatloaf in your freezer — here's what to do",
+      "desc": "The meatloaf was sold in 8 states and may still be in shoppers' refrigerators and freezers at home.",
+      "link": "https://www.mlive.com/life/2026/12/heres-why-trader-joes-shoppers-in-these-8-states-need-to-check-their-fridges-and-freezers-immediately.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 10:30:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "People are obsessed with this Trader Joe's fish bottle — here's what they're doing with it",
+      "desc": "The decorative Opici Vino Bianco bottle has gone viral twice for its clever second life as an olive oil or soy sauce dispenser.",
+      "link": "https://www.mlive.com/life/2026/12/the-genius-trader-joes-wine-bottle-hack-thats-taking-over-social-media-just-before-christmas.html",
+      "date": "Dec 22, 2026",
+      "rawDate": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
     },
     {
       "title": "Trump administration moves to sell Red Cross headquarters to president&#039;s library foundation: Report",
-      "desc": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block — that includes the American Red Cross headquarters — by President Trump's library foundation, according ",
+      "desc": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block, which includes the American Red Cross headquarters, by President Trump's library foundation, according t",
       "link": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
       "date": "Dec 22, 2026",
       "rawDate": "Tue, 22 Dec 2026 02:48:35 +0000",
@@ -38,15 +299,6 @@
       "tag": "safety"
     },
     {
-      "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
-      "desc": "{beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story  GOP worried Trump will keep Hegseth in place with Dem Senate Republicans are worried President Trump’s C",
-      "link": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 00:13:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Millions of men to be automatically added to draft registry: 5 questions",
       "desc": "Questions are lingering over how automatic registration for the draft will take place, even after some 4 million young men were set to be automatically registered into the pool. Overseen by the Select",
       "link": "https://thehill.com/policy/defense/6295971-automatic-sss-draft-registration/",
@@ -54,60 +306,6 @@
       "rawDate": "Mon, 21 Dec 2026 23:17:39 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Boebert resigns immediately from Congress",
-      "desc": "Rep. Lauren Boebert (R-Colo.), who lost her reelection bid last month, announced on Monday that she’s resigning immediately from Congress so she could pivot to the private sector.   “The purpose of my",
-      "link": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 22:52:04 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Bipartisan health package goes to Trump",
-      "desc": "{beacon} Healthcare Healthcare &#8202; The Big Story  Sweeping year-end health package heads to Trump The Senate in the early hours of Sunday morning sent a bipartisan package of health reforms and pr",
-      "link": "https://thehill.com/newsletters/healthcare/6295846-bipartisan-health-package-goes-to-trump/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 22:45:26 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent",
-      "desc": "President Trump’s Trump Accounts have had $13 billion deposited in them since July, the administration said Monday. The total reached that level after shares of Elon Musk’s SpaceX hit the accounts. “M",
-      "link": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 22:25:50 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Chip bills head to Trump&#039;s desk",
-      "desc": "{beacon} Technology Technology &#8202; The Big Story  Chip export control package cruises through House The House unanimously passed on Monday a package of bills cracking down on advanced chip sales t",
-      "link": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 22:24:01 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Andrews keeps some Graham staffers on her Senate payroll",
-      "desc": "Sen.-elect Annie Andrews (D-S.C.) announced Monday she would be keeping some staff members who served under late Sen. Lindsey Graham (R-S.C.) and outgoing Sen. Darline Graham (R-S.C.) for her new Sena",
-      "link": "https://thehill.com/homenews/senate/6295708-annie-andrews-graham-senate-staff/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 22:14:14 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
-      "desc": "House lawmakers returned to Capitol Hill on Monday to finish up business in the 119th Congress before adjourning for the holidays and relinquishing control of both chambers to Democrats in January. Th",
-      "link": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 21:59:48 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
     },
     {
       "title": "Federal judge blocks Trump administration changes to family planning grants",
@@ -290,15 +488,6 @@
       "tag": "health"
     },
     {
-      "title": "Is Christmas Eve a federal holiday? What Trump’s executive order really means",
-      "desc": "Christmas Eve is just days away, but whether you're entitled to the day off isn't as straightforward as you might think. Here's what federal law says.",
-      "link": "https://www.mlive.com/news/2026/12/is-christmas-eve-a-federal-holiday-what-trumps-executive-order-really-means.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 18:31:54 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Dozens of new body cameras approved for Grand Blanc Township police",
       "desc": "The contract also includes unlimited data storage.",
       "link": "https://www.mlive.com/news/flint/2026/12/dozens-of-new-body-cameras-approved-for-grand-blanc-township-police.html",
@@ -335,51 +524,6 @@
       "tag": "safety"
     },
     {
-      "title": "Family of MSU student shot by East Lansing police ‘devastated’ after officers cleared",
-      "desc": "Isaiah Kirby, 21, was shot and killed by East Lansing police on April 15 after police said he stabbed a person.",
-      "link": "https://www.mlive.com/news/2026/12/family-of-msu-student-shot-by-east-lansing-police-devastated-after-officers-cleared.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 17:27:45 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Essexville teen charged with shooting, robbing teen in Buena Vista Township",
-      "desc": "Emilio G. Flores Jr., 16, is accused of shooting a teen in the face during an alleged robbery. He's already on probation for a similar incident in 2024 and his father is facing federal drug and stolen",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/essexville-teen-charged-with-shooting-robbing-teen-in-buena-vista-township.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 17:15:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "JD Vance appears to get 2028 boost from inside the White House",
-      "desc": "The other official reportedly doesn't plan on running himself.",
-      "link": "https://www.mlive.com/politics/2026/12/jd-vance-appears-to-get-2028-boost-from-inside-the-white-house.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 17:02:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Shooting near Jackson leaves man with gunshot wound to the leg",
-      "desc": "A 29-year-old man was shot in the leg outside a Blackman Township 7-Eleven, with two suspects fleeing south on Airport Road in a blue Chevy Silverado.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/shooting-near-jackson-leaves-man-with-gunshot-wound-to-the-leg.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 16:58:38 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Rubio in bleak 2028 White House prediction for GOP",
-      "desc": "Secretary of state seen as alternative to Vice President JD Vance.",
-      "link": "https://www.mlive.com/politics/2026/12/rubio-in-bleak-2028-white-house-prediction-for-gop.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 16:56:20 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
       "desc": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
       "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
@@ -398,48 +542,12 @@
       "tag": "technology"
     },
     {
-      "title": "Cause unclear for fire that damaged home in Jackson area",
-      "desc": "No one was injured.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/cause-unclear-for-fire-that-damaged-home-in-jackson-area.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 15:51:58 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Body found in basement of home where 2 deputies were shot",
-      "desc": "Autopsies are scheduled for the bodies of Jordan D. Lavictoire, who allegedly shot two Bay County Sheriff's deputies, and homeowner Joseph L. Hickmott.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/police-find-homeowners-body-in-basement-of-house-where-2-bay-county-deputies-were-shot.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 15:40:27 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Trump: Democrats gave Iran &#039;hope certificate&#039; by blocking NDAA",
       "desc": "President Trump said Monday morning that Democrats gave Iran a “hope certificate” by blocking the $1.15 trillion National Defense Authorization Act (NDAA), the annual defense policy bill that failed i",
       "link": "https://thehill.com/homenews/administration/6294746-trump-criticizes-senate-ndaa-failure/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 15:34:21 +0000",
       "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Grand opening: Viral drive-thru beverage chain opened over 500 stands in 2026",
-      "desc": "Roughly four years ago, 7 Brew operated less than 40 stands. The company will end 2026 with more than 1,100 locations, with stands in 40 states.",
-      "link": "https://www.mlive.com/business/2026/12/grand-opening-viral-drive-thru-beverage-chain-opened-over-500-stores-in-2026.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 15:13:15 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "MSP seeks tips in case against Up North undersheriff accused of relationship with student",
-      "desc": "Matthew McKinley is charged with two felonies related to abuse of power while he was a school resource officer.",
-      "link": "https://www.mlive.com/news/2026/12/msp-seeks-tips-in-case-against-up-north-undersheriff-accused-of-relationship-with-student.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 15:12:51 +0000",
-      "source": "MLive Crime",
       "tag": "safety"
     },
     {
@@ -470,15 +578,6 @@
       "tag": "safety"
     },
     {
-      "title": "Woman dies after being hit by vehicle on Dort Highway",
-      "desc": "The driver of the vehicle stayed on scene and is cooperating with investigators, police said.",
-      "link": "https://www.mlive.com/news/flint/2026/12/woman-dies-after-being-hit-by-vehicle-on-dort-highway.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 13:44:17 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Top Democrat insists Trump needs approval ahead of any Cuba operation",
       "desc": "Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, says President Trump will need to get approval from Congress before launching any military operations against Cuba, ",
       "link": "https://thehill.com/homenews/senate/6294168-democrat-jack-reed-donald-trump-cuba-operation-pushback/",
@@ -488,29 +587,11 @@
       "tag": "safety"
     },
     {
-      "title": "Detroit businesses hit by road construction can get up to $5,000 in relief",
-      "desc": "Detroit has set aside $500,000 to help small businesses affected by construction, and owners won’t have to prove they’ve lost revenue to receive a grant.",
-      "link": "https://www.mlive.com/news/detroit/2026/12/detroit-businesses-hit-by-road-construction-can-get-up-to-5000-in-relief.html",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 13:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "desc": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
       "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-      "desc": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
-      "link": "https://www.wired.com/story/winter-solstice/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:30:00 +0000",
       "source": "Wired",
       "tag": "technology"
     },
@@ -524,42 +605,6 @@
       "tag": "technology"
     },
     {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "desc": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-      "desc": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-      "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Millions face losing health coverage in 2027. Can Democrats stop it?",
       "desc": "More people are expected to go without health insurance in 2027 as new requirements, lost subsidies and disenrollments pile up. Democrats have made combating coverage losses a top issue for when they ",
       "link": "https://thehill.com/policy/healthcare/6292144-health-insurance-coverage-losses-2027-democrats-congress/",
@@ -567,15 +612,6 @@
       "rawDate": "Mon, 21 Dec 2026 11:00:00 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "desc": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
     },
     {
       "title": "Senate confirms Trump&#039;s pick as surgeon general after nearly 2-year vacancy",
@@ -695,15 +731,6 @@
       "tag": "health"
     },
     {
-      "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-      "desc": "Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all records related to Nvidia amid mounting scrutiny over a",
-      "link": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
-      "date": "Dec 19, 2026",
-      "rawDate": "Sat, 19 Dec 2026 16:41:35 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "CDC reports sharp increase in 2026 measles-related cases, deaths",
       "desc": "An ongoing measles outbreak is driving up cases and deaths across the country tied to the highly contagious virus, according to new data shared by the Centers for Disease Control and Prevention (CDC) ",
       "link": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/",
@@ -731,15 +758,6 @@
       "tag": "safety"
     },
     {
-      "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-      "desc": "The Trump administration added dozens of foreign firms to its trade blacklist Friday, including an Indonesian unit of Megaspeed — the Singaporean cloud computing company at the center of the Nvidia sc",
-      "link": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
-      "date": "Dec 19, 2026",
-      "rawDate": "Sat, 19 Dec 2026 01:07:31 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "&#039;Skinny NDAA&#039; gains traction, but key senators demand vote on full $1.15T defense bill",
       "desc": "A more slimmed-down version of the National Defense Authorization Act (NDAA) is gaining some traction in the Senate, but key defense hawks are demanding a floor vote on the annual full $1.15 trillion ",
       "link": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
@@ -758,15 +776,6 @@
       "tag": "health"
     },
     {
-      "title": "Hegseth pushes &#039;Bibles, babies, borders and bullets&#039; in Turning Point USA speech",
-      "desc": "Defense Secretary Pete Hegseth used an appearance at Turning Point USA’s annual conference Friday to preach his vision for the country, summed up as “Bibles, babies, borders and bullets.”  In a nearly",
-      "link": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 23:24:10 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Rand Paul blocks bipartisan effort to cap insulin at $35",
       "desc": "Sen. Rand Paul (R-Ky.) blocked an effort Friday evening from two outgoing lawmakers to pass bipartisan legislation aimed at lowering the cost of insulin.  Paul objected to a unanimous consent request ",
       "link": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/",
@@ -783,24 +792,6 @@
       "rawDate": "Fri, 18 Dec 2026 21:53:08 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Military pay on the line with NDAA fight. How much could troops lose?",
-      "desc": "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act (NDAA), which included a 5 to 6 percent increase in base pay for troops. And the stall could impact service member",
-      "link": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 21:31:11 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "CDC to reinstate about 250 previously laid-off employees",
-      "desc": "The Centers for Disease Control and Prevention (CDC) is reinstating about 250 workers who have been on paid leave as part of a court battle over government layoffs.  The employees are being reinstated",
-      "link": "https://thehill.com/policy/healthcare/6291809-cdc-reinstates-laid-off-staff/",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 21:22:51 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
     },
     {
       "title": "Ann Arbor school principal resigns amid turmoil over leadership concerns",
@@ -898,15 +889,6 @@
       "link": "https://www.mlive.com/news/jackson/2026/12/former-administrator-suing-jackson-college-claiming-racial-discrimination-retaliation.html",
       "date": "Dec 16, 2026",
       "rawDate": "Wed, 16 Dec 2026 19:50:12 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "3 ex-Eastern Michigan basketball players plead guilty in game-fixing scheme",
-      "desc": "The players face up to five years in prison for their roles in a multimillion-dollar gambling operation.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/3-ex-eastern-michigan-basketball-players-plead-guilty-in-game-fixing-scheme.html",
-      "date": "Dec 16, 2026",
-      "rawDate": "Wed, 16 Dec 2026 16:00:00 +0000",
       "source": "MLive Education",
       "tag": "education"
     }

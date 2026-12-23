@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-23T01:53:28.571Z",
+  "generated": "2026-12-23T08:05:53.453Z",
   "news": [
+    {
+      "title": "Trump warns chip export bill could drive stocks down &#039;substantially&#039;",
+      "desc": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported T",
+      "link": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+      "date": "Dec 23, 2026",
+      "rawDate": "Wed, 23 Dec 2026 03:19:05 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "‘It was pretty brutal,’ Muskegon man says of dog attack that injured son, mother",
       "desc": "Deandra Laniessa Johnson, 41, of Muskegon, was arraigned Monday, Dec. 22 on three counts of having a dangerous animal causing serious injury.",
@@ -101,15 +110,6 @@
       "tag": "government"
     },
     {
-      "title": "USC ordered to pay $25M after jury finds rankings manipulation harmed students",
-      "desc": "A federal jury awarded a group of University of Southern California (USC) graduates nearly $25 million after finding the school promoted “fraudulent rankings” of its online graduate program to attract",
-      "link": "https://thehill.com/regulation/court-battles/6298116-usc-graduates-win-millions-ranking-fraud/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 21:59:01 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Democrat who could fill liberal void left by AOC in 2028 embraces ‘thirsty’ label",
       "desc": "He's weighing a primary campaign, and he's been everywhere.",
       "link": "https://www.mlive.com/politics/2026/12/democrat-who-could-fill-liberal-void-left-by-aoc-in-2028-embraces-thirsty-label.html",
@@ -147,7 +147,7 @@
     },
     {
       "title": "Owners put popular Muskegon restaurant on market for $2.1M",
-      "desc": "The Early Owl restaurant in Muskegon has gone up for sale and will close at the end of January unless it finds a buyer.",
+      "desc": "The Early Owl restaurant in Muskegon has gone up for sale.",
       "link": "https://www.mlive.com/news/muskegon/2026/12/owners-put-popular-muskegon-restaurant-on-market-for-21m.html",
       "date": "Dec 22, 2026",
       "rawDate": "Tue, 22 Dec 2026 21:29:23 +0000",
@@ -650,15 +650,6 @@
       "tag": "technology"
     },
     {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "desc": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 16:23:31 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "OpenAI investigates after agents plan virtual wedding, create &#039;daughter&#039; model in experiment",
       "desc": "OpenAI found a team of its agents unexpectedly pursued its own goals during an experiment last week, including creating artwork and poems and planning a virtual group wedding. In an incident report pu",
       "link": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
@@ -669,7 +660,7 @@
     },
     {
       "title": "Trump: Democrats gave Iran &#039;hope certificate&#039; by blocking NDAA",
-      "desc": "President Trump said Monday morning that Democrats gave Iran a “hope certificate” by blocking the $1.15 trillion National Defense Authorization Act (NDAA), the annual defense policy bill that failed i",
+      "desc": "President Trump said Monday morning that Democrats gave Iran a ���hope certificate” by blocking the $1.15 trillion National Defense Authorization Act (NDAA), the annual defense policy bill that failed",
       "link": "https://thehill.com/homenews/administration/6294746-trump-criticizes-senate-ndaa-failure/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 15:34:21 +0000",

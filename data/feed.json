@@ -1,14 +1,203 @@
 {
-  "generated": "2026-12-24T09:40:55.253Z",
+  "generated": "2026-12-24T16:56:59.038Z",
   "news": [
     {
-      "title": "Trump calls the Fed the ‘Biggest Problem&#039;",
-      "desc": "President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China, it’s the Fed, and their",
-      "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+      "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
+      "desc": "“A real existential threat.”",
+      "link": "https://www.mlive.com/politics/2026/12/fearing-cyberattack-congressman-admits-his-family-is-stocking-up-on-this-item.html",
       "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 02:56:22 +0000",
+      "rawDate": "Thu, 24 Dec 2026 16:50:11 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "UAE official ditches stake in Trump family crypto company: Report",
+      "desc": "A top government official in the United Arab Emirates (UAE) donated its sizable stake in World Liberty Financial, the Trump family’s cryptocurrency venture, pulling back from the company as Democrats ",
+      "link": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 15:30:19 +0000",
       "source": "The Hill Politics",
       "tag": "government"
+    },
+    {
+      "title": "Ramaswamy loaned himself $65.4 million in Ohio governor&#039;s race",
+      "desc": "Republican Vivek Ramaswamy loaned himself more money than he raised to campaign for Ohio governor, and more than Democrat Amy Acton raised to win the race.",
+      "link": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 15:21:30 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump orders EPA to finish 4 pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
+      "desc": "President Trump has ordered the Environmental Protection Agency (EPA) to take on four particularly controversial substances at a more rapid pace after signing a farm bill that gave the EPA five extra ",
+      "link": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 15:18:37 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Ratcliffe, Pulte clashed in heated Mar-a-Lago encounter over security clearance: Report",
+      "desc": "CIA Director John Ratcliffe and Federal Housing Finance Agency (FHFA) Director Bill Pulte got into a heated confrontation at President Trump’s Mar-a-Lago club, according to a Politico report. The inci",
+      "link": "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 15:15:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "AI is already fueling human trafficking — Congress must act",
+      "desc": "Some of the harms of AI are already unfolding.",
+      "link": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Bay County man killed by roommate remembered as 'gentle soul'",
+      "desc": "Joseph L. Hickmott, 63, was a kidney transplant recipient, animal lover, and retired hotel manager. His roommate killed him, then shot two deputies who came to check on Hickmott's well-being.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/obituary-details-life-of-bay-county-man-killed-by-roommate-who-then-shot-2-deputies.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 14:40:29 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Singapore to bring criminal charges against Megaspeed",
+      "desc": "Singapore is looking to bring criminal charges against Megaspeed, a cloud compute company based in the country that is accused of smuggling Nvidia chips into China. Megaspeed has been at the center of",
+      "link": "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 14:27:24 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Judge dismisses challenge to planned Trump library in Miami",
+      "desc": "A federal judge on Wednesday dismissed a lawsuit brought by Miami residents and a local nonprofit over a Florida state land donation for President Trump’s future presidential library and museum, rulin",
+      "link": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 14:25:12 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Hillary Clinton: &#039;I think they&#039;re going to move on Cuba&#039;",
+      "desc": "Former Secretary of State Hillary Clinton warned that the U.S. could move forward with military action in Cuba in “the next two to four weeks,” as the Trump administration signals intent to oust the i",
+      "link": "https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 14:12:18 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Plan to turn former Grand Rapids school into affordable housing gets financial boost",
+      "desc": "The state has awarded $1.65 million in federal low-income housing tax credits to a project that would turn the former Stocking Elementary School property into 48 affordable apartments.",
+      "link": "https://www.mlive.com/news/grand-rapids/2026/12/plan-to-turn-former-grand-rapids-school-into-affordable-housing-gets-financial-boost.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 13:55:00 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "Bill headed to Trump would bring $475M yearly to Great Lakes",
+      "desc": "A bipartisan bill reauthorizing $475 million annually for the Great Lakes is headed to President Donald Trump’s desk.",
+      "link": "https://www.mlive.com/politics/2026/12/bill-headed-to-trump-would-bring-475m-yearly-to-great-lakes.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 13:53:37 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Panetta on idea of Cuba strikes: It &#039;doesn&#039;t make a hell of a lot of sense&#039;",
+      "desc": "Former Defense Secretary and CIA Director Leon Panetta blasted reports that the Trump administration is considering military strikes against Cuba, warning that an operation on the island would not be ",
+      "link": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 13:35:16 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Live updates: Blanche faces Epstein records deadline",
+      "desc": "Attorney General Todd Blanche faces a Thursday deadline for the Department of Justice (DOJ) to respond to the request for Epstein records under the new Epstein Files Transparency Act. The bill — that ",
+      "link": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 13:27:04 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "On the Ballot: The 3 gubernatorial races that could deliver a Republican first",
+      "desc": "Republicans are looking to mark a first next year and win all three gubernatorial races in Kentucky, Louisiana and Mississippi at once, a feat that has eluded the GOP despite the conservative bend in ",
+      "link": "https://thehill.com/newsletters/on-the-ballot/6300490-gop-seeks-southern-sweep/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump ally furious over claim he won’t run for president in 2028",
+      "desc": "He also maintained he has never said that a Republican can't win in 2028.",
+      "link": "https://www.mlive.com/politics/2026/12/trump-ally-furious-over-claim-he-wont-run-for-president-in-2028.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 12:55:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "How a Saginaw teen’s talents — and the mentors who believed in him — helped him reach his dream college",
+      "desc": "Joseph Hale is the first in his family to attend college, and he says he knows others are watching his example.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/how-a-saginaw-teens-talents-and-the-mentors-who-believed-in-him-helped-him-reach-his-dream-college.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 12:40:00 +0000",
+      "source": "MLive Education",
+      "tag": "education"
+    },
+    {
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "desc": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 11:30:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "desc": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "desc": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Public health officials warn RFK Jr. could undermine CDC&#039;s measles plan",
+      "desc": "Public health officials are welcoming a federal framework strategy to address rising measles cases across the country while waiting patiently for key implementation details.  On Tuesday, the Centers f",
+      "link": "https://thehill.com/policy/healthcare/6299836-public-health-officials-support-framework/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Wendy's is taking over 163 Meritage locations and plans to put its own stamp on them",
+      "desc": "The acquisition is a centerpiece of the chain's Dave's Way strategy to boost traffic and restaurant profitability.",
+      "link": "https://www.mlive.com/life/2026/12/wendys-to-take-over-163-meritage-locations-in-court-approved-deal.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
     },
     {
       "title": "Northern Michigan undersheriff fired after being accused of having relationship with student",
@@ -38,15 +227,6 @@
       "tag": "education"
     },
     {
-      "title": "DOJ to request Texas voter rolls, citing state&#039;s &#039;severely expedited&#039; registrations",
-      "desc": "The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New Year’s Eve over alleged concerns about registrations being ",
-      "link": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 00:39:11 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "2 drivers hospitalized after crash involving 3 vehicles in Ottawa County",
       "desc": "A Wyoming man crossed the median on Adams Street, triggering a chain-reaction crash that seriously injured himself and a Dorr woman, while a third driver escaped unharmed.",
       "link": "https://www.mlive.com/news/grand-rapids/2026/12/2-drivers-hospitalized-after-crash-involving-3-vehicles-in-ottawa-county.html",
@@ -56,31 +236,13 @@
       "tag": "safety"
     },
     {
-      "title": "Moskowitz says Trump &#039;trying to draw&#039; Democrats into early impeachment to unite GOP",
-      "desc": "Democratic Rep. Jared Moskowitz (Fla.) said President Trump is trying to draw Congress into impeaching him, which the Florida lawmaker said is an attempt to unite the Republican Party. “I think he’s g",
-      "link": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 23:35:18 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Pentagon deliberates Cuba military options as signs of action multiply",
-      "desc": "The Pentagon is deliberating several military options against Cuba as the Trump administration ramps up its pressure campaign against the communist regime on the island.  The Joint Staff is working wi",
+      "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+      "desc": "The Pentagon is deliberating several military options against Cuba as the Trump administration ramps up its pressure campaign against the communist regime on the island.  The Joint Staff is working wi",
       "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 23:21:05 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Trump signs farm bill into law",
-      "desc": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauth",
-      "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 23:09:19 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Business groups challenge voter-approved ‘money out of politics’ law",
@@ -97,35 +259,8 @@
       "link": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 22:55:33 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Elevated inflation persists amid holiday season",
-      "desc": "{beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Elevated inflation persists amid holiday season  Inflation stayed at 3.8 percent in November, new federal data showed We",
-      "link": "https://thehill.com/newsletters/business-economy/6300650-elevated-inflation-persists-amid-holiday-season/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:53:04 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "SpaceX responsible for Ukraine Starlink restrictions",
-      "desc": "{beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story&#160; SpaceX admits it limited Ukraine&#8217;s Starlink Elon Musk&#8217;s company SpaceX has made&#160;a ",
-      "link": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:49:15 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Manfred tells Congress MLB is losing money, defends proposed salary cap",
-      "desc": "MLB Commissioner Rob Manfred defended league owners’ push to institute a player salary cap on Wednesday, writing to Capitol Hill lawmakers the league has been losing money for several years. In a 25-p",
-      "link": "https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:22:18 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "Village president once accused of sex crime blames ‘dirty politics’ for outrage",
@@ -137,49 +272,13 @@
       "tag": "safety"
     },
     {
-      "title": "Trump signs farm bill, food stamp fraud executive order",
-      "desc": "President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years.  The law also delays the implementation of cuts to the Supp",
-      "link": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:17:29 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump caught in chip fight",
-      "desc": "{beacon} Technology Technology &#8202; The Big Story  Trump caught between Congress, China in chip fight  President Trump’s decision on whether to sign a package of bills cracking down on the export o",
-      "link": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:13:56 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "US ambassador to Belgium threatens country: &#039;Do not test me and President Trump&#039;",
       "desc": "Bill White, the U.S. ambassador to Belgium, warned the European country “not to test” the Trump administration over claims of a broken promise to buy 11 F-35 jets from the U.S., which Belgium said it ",
       "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 22:12:29 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
-      "desc": "President Trump held a ceremony Wednesday afternoon at Mar-a-Lago to sign the $1.4 trillion farm bill, touting the benefits to farmers and ranchers. The farm bill, a five-year reauthorization of farm ",
-      "link": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 22:00:15 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Bessent announces extension of US-China trade deal",
-      "desc": "The trade truce between the U.S. and China has been extended by six months, the Trump administration announced Wednesday. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer,",
-      "link": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 21:55:20 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "New York surpasses 500 measles cases as outbreak grows",
@@ -353,15 +452,6 @@
       "tag": "government"
     },
     {
-      "title": "How podcasts and Paris Hilton helped a Republican lawmaker get bills passed",
-      "desc": "State Rep. Cam Cavitt’s bill to eliminate fees for kids’ lemonade stands passed after a podcast spotlighted the stalled legislation.",
-      "link": "https://www.mlive.com/politics/2026/12/how-podcasts-and-paris-hilton-helped-a-republican-lawmaker-get-bills-passed.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 17:01:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Impaired driver rear-ends MSP patrol car, injuring trooper and 17-year-old, police say",
       "desc": "An intoxicated driver struck a parked MSP patrol vehicle in Cheboygan, sending a trooper and 17-year-old to the hospital with minor injuries.",
       "link": "https://www.mlive.com/news/2026/12/impaired-driver-rear-ends-msp-patrol-car-injuring-trooper-and-17-year-old-police-say.html",
@@ -443,29 +533,11 @@
       "tag": "safety"
     },
     {
-      "title": "Trump unleashes 2 a.m. warning over popular bill: ‘That will all end!’",
-      "desc": "The president texted a news outlet overnight.",
-      "link": "https://www.mlive.com/politics/2026/12/trump-takes-issue-with-popular-bill-in-congress-that-will-all-end.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 14:55:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Pedestrian killed in Eaton County hit-and-run crash",
       "desc": "Eaton County sheriff's deputies said a driver who fatally struck a pedestrian fled the scene after the crash on Tuesday, Dec. 22.",
       "link": "https://www.mlive.com/news/2026/12/pedestrian-killed-in-eaton-county-hit-and-run-crash.html",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 14:29:22 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Routine welfare check ends with 2 critically injured deputies and a body in the basement",
-      "desc": "State police believe the 28-year-old who shot two deputies also killed his roommate, Joseph Hickmott, whose body was found in the basement of their Portsmouth Township home.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/routine-welfare-check-ends-with-2-critically-injured-deputies-and-a-body-in-the-basement.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 14:27:00 +0000",
       "source": "MLive Crime",
       "tag": "safety"
     },
@@ -477,15 +549,6 @@
       "rawDate": "Wed, 23 Dec 2026 13:41:05 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Hamtramck’s move to free parking drives $750K drop in revenue",
-      "desc": "Hamtramck’s decision to ditch parking meters has taken a toll on city revenue, while some residents are still frustrated with parking restrictions and a $300 annual permit fee.",
-      "link": "https://www.mlive.com/news/detroit/2026/12/hamtramcks-move-to-free-parking-drives-750k-drop-in-revenue.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 13:00:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
     },
     {
       "title": "How many Michigan students were expelled last year? See your school’s total.",
@@ -560,15 +623,6 @@
       "tag": "technology"
     },
     {
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "desc": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-      "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Alongside Israel&#039;s Eisenkot, Trump says &#039;no immediate plans&#039; to renew strikes on Iran",
       "desc": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed",
       "link": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
@@ -576,15 +630,6 @@
       "rawDate": "Wed, 23 Dec 2026 01:22:47 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Whitmer to sign bills to expand FOIA, safeguard cannabis, move primaries to May",
-      "desc": "Michigan Gov. Gretchen Whitmer announced plans Tuesday to sign 73 bipartisan bills, including expanding FOIA access to the governor's office and legislature, and eliminating fees for domestic violence",
-      "link": "https://www.mlive.com/politics/2026/12/whitmer-to-sign-bills-to-expand-foia-safeguard-cannabis-move-primaries-to-may.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 00:16:38 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
     },
     {
       "title": "US disables commercial cargo vessel in Gulf of Oman",
@@ -659,15 +704,6 @@
       "tag": "technology"
     },
     {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "desc": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 18:00:43 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "CDC unveils 5-part plan to stop measles outbreak",
       "desc": "The Centers for Disease Control and Prevention (CDC) on Tuesday laid out a long-term, five-part framework strategy to regain the U.S.’s measles elimination status, after it lost this long-held distinc",
       "link": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/",
@@ -713,24 +749,6 @@
       "tag": "safety"
     },
     {
-      "title": "Growing bloc of House Republicans urges Congress to return to pass NDAA",
-      "desc": "A growing number of Republicans are calling for Congress to return to Washington, D.C., after the Christmas holiday to pass the annual defense policy bill, legislation that has been voted into law for",
-      "link": "https://thehill.com/policy/defense/6297228-house-republicans-congress-recess-ndaa/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 16:42:16 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Sheinbaum warns Trump on Cuba: &#039;Interventions never lead to anything good&#039;",
-      "desc": "Mexican President Claudia Sheinbaum on Monday warned against U.S. intervention in Cuba, as the Trump administration ramps up pressure on the island's regime and signals it is weighing possible militar",
-      "link": "https://thehill.com/policy/international/6297062-claudia-sheinbaum-mexico-us-cuba-internvention-trump-administration/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 16:19:45 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
       "desc": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration’s reported use of funds paid out in a settlement with TikTok ",
       "link": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
@@ -758,15 +776,6 @@
       "tag": "technology"
     },
     {
-      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
-      "desc": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
-      "link": "https://www.wired.com/story/the-best-android-tablets/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 12:30:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
       "title": "Cooking linked to decreased dementia risk: Study",
       "desc": "Researchers examined data from nearly 11,000 people aged 65 and over in Japan across six years.",
       "link": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/",
@@ -790,15 +799,6 @@
       "link": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
       "date": "Dec 21, 2026",
       "rawDate": "Mon, 21 Dec 2026 21:55:22 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
-      "desc": "A new proposed rule from the Labor Department would allow small businesses to pool for health insurance, a policy that the White House praised Monday. Under the proposal from Labor’s Employee Benefits",
-      "link": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
-      "date": "Dec 21, 2026",
-      "rawDate": "Mon, 21 Dec 2026 21:13:03 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
     },
@@ -880,24 +880,6 @@
       "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/renowned-historian-gleaves-whitney-to-address-svsu-graduates-at-december-commencement.html",
       "date": "Dec 17, 2026",
       "rawDate": "Thu, 17 Dec 2026 21:04:07 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Kids can enjoy free crafts, skating and films during Grand Rapids winter break",
-      "desc": "Grand Rapids parents are looking for fun, indoor places to drop off their kids during the few weeks off.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/kids-can-enjoy-free-crafts-skating-and-films-during-grand-rapids-winter-break.html",
-      "date": "Dec 17, 2026",
-      "rawDate": "Thu, 17 Dec 2026 20:59:16 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Western superintendent Mike Smajda to retire, successor named",
-      "desc": "Mike Smajda will serve through his final year while Ryan Tripp, the district’s Director of Programs, prepares to take the top job.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/western-superintendent-mike-smajda-to-retire-successor-named.html",
-      "date": "Dec 17, 2026",
-      "rawDate": "Thu, 17 Dec 2026 17:42:45 +0000",
       "source": "MLive Education",
       "tag": "education"
     }

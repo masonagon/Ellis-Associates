@@ -1,6 +1,114 @@
 {
-  "generated": "2026-12-25T09:43:12.860Z",
+  "generated": "2026-12-25T16:57:03.587Z",
   "news": [
+    {
+      "title": "Gen Z&#039;s love affair with AI is hitting a wall",
+      "desc": "New research suggests that artificial intelligence is alienating some of the youngest members of the workforce, despite Gen Z’s reputation as technologically savvy.  A global survey from UKG and Workp",
+      "link": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 16:43:36 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+      "desc": "In obstructive sleep apnea, the throat muscles relax and block the airway",
+      "link": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 16:40:00 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Suspect arrested in killing of Michigan Medicine prosthetist",
+      "desc": "The 47-year-old Michigan Medicine prosthetist was visiting family when she was fatally shot in Georgia.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/suspect-arrested-in-killing-of-michigan-medicine-prosthetist-in-georgia.html",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 15:50:20 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "See which businesses opened in the Flint area in 2026",
+      "desc": "Here are more than 30 new businesses that opened their doors this year.",
+      "link": "https://www.mlive.com/news/flint/2026/12/see-which-businesses-opened-in-the-flint-area-in-2026.html",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "Saginaw man, 24, fatally shot on Christmas Eve",
+      "desc": "Saginaw police and Michigan State Police are investigating the homicide.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-man-24-fatally-shot-on-christmas-eve.html",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 14:30:13 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Virginia’s former governor struck deal to have Confederate statues displayed again: Report",
+      "desc": "Former Virginia Gov. Glenn Youngkin (R) struck a deal on his last day in office to preserve two confederate statues which were previously removed so that they can be displayed again. On Jan. 16, Young",
+      "link": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 14:14:25 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Congress can shut down the persecutor lobby",
+      "desc": "The U.S. continues to let Nigeria and other countries that practice or allow widespread religious persecution hire Washington lobbyists, both to influence governmental policies and to shape public opi",
+      "link": "https://thehill.com/opinion/international/6287148-ban-foreign-persecutor-lobbyists/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "2026 in review: Iran, Trump and the midterm elections",
+      "desc": "In a special Christmas Day edition of \"Whole Hog Politics,\" The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, look back at the biggest politica",
+      "link": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6291410-2026-review-iran-trump-administration-2026-midterms-live-discussion/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Merry Federal Holiday!",
+      "desc": "A Pew Research Center study reveals that while many Americans continue to celebrate Christmas through religious services and traditions, there is a growing trend toward secularization and commercialis",
+      "link": "https://thehill.com/opinion/congress-blog/religious-rights/6300339-christmas-secularization-pew-study/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "desc": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 11:15:00 +0000",
+      "source": "Wired",
+      "tag": "technology"
+    },
+    {
+      "title": "Ranking the Top 8 potential Democratic candidates for president",
+      "desc": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) is out of the Democratic race for the White House, and the race to be the Democratic nominee in 2028 is wide open. If anything, Ocasio-Cortez’s decision to run f",
+      "link": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
+      "desc": "Sen. Tom Cotton (R-Ark.) has emerged as an important independent conservative voice in the Senate, seeking to create some political distance from President Trump as GOP lawmakers start to think more s",
+      "link": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "Trump on Cuba&#039;s leadership: &#039;If they don&#039;t behave, they&#039;re not going to be around too long&#039;",
       "desc": "President Trump issued a warning Thursday to Cuba and its leaders, telling reporters that if they didn’t “behave, they’re not going to be around too long,” amid reports that the Pentagon is weighing m",
@@ -16,8 +124,8 @@
       "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
       "date": "Dec 25, 2026",
       "rawDate": "Fri, 25 Dec 2026 00:16:06 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Trump says he&#039;ll sign chip export bill, but &#039;details&#039; are up to him",
@@ -25,8 +133,8 @@
       "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
       "date": "Dec 24, 2026",
       "rawDate": "Thu, 24 Dec 2026 23:41:23 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Tech",
+      "tag": "technology"
     },
     {
       "title": "Driver dies after being ejected from truck during high-speed chase in Southwest Michigan",
@@ -54,33 +162,6 @@
       "rawDate": "Thu, 24 Dec 2026 22:30:17 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Rove dismisses McEntee&#039;s TPUSA appearance, 2028 buzz as &#039;performance politics&#039;",
-      "desc": "Republican strategist Karl Rove dismissed the 2028 presidential buzz surrounding former White House aide John McEntee as “performance politics” as many look to McEntee as a potential GOP dark-horse ca",
-      "link": "https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 22:01:17 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Kansas City mayor says he&#039;ll decide on Missouri statewide run in next few months",
-      "desc": "Kansas City, Mo., Mayor Quinton Lucas (D) said he will decide in the coming months on whether to seek higher office, eyeing the chance to take one of the state's Republican-held Senate seats or govern",
-      "link": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 21:18:41 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "McEntee says support from Fuentes is &#039;welcome&#039;",
-      "desc": "Former Trump White House aide John McEntee said he would “welcome” support from far-right influencer Nick Fuentes but acknowledged they have not been in communication. During a recent interview, CNN’s",
-      "link": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 21:11:32 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Michigan corn grower hails ‘historic day’ as Trump signs farm bill with year-round E15",
@@ -389,15 +470,6 @@
       "tag": "health"
     },
     {
-      "title": "Trump once joked this world leader was his ‘girlfriend,’ new report says",
-      "desc": "The White House pushed back on the account of the encounter.",
-      "link": "https://www.mlive.com/politics/2026/12/trump-once-joked-that-world-leader-was-his-girlfriend-new-report-reveals.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 21:02:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "CDC warns of rise of new mpox strain",
       "desc": "The Centers for Disease Control and Prevention (CDC) warned this week that a new strain of mpox is on the rise in several states. The CDC issued a health advisory on Monday to announce that clade Ib w",
       "link": "https://thehill.com/policy/healthcare/6300239-cdc-warns-mpox-clade-ib-rise/",
@@ -414,15 +486,6 @@
       "rawDate": "Wed, 23 Dec 2026 20:35:48 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Trump ambassador threatens NATO ally in 522-word rant",
-      "desc": "Bill White urged a political leader \"to pay your damn respects to the US soldiers who are buried there who fought and died for your freedom.\"",
-      "link": "https://www.mlive.com/politics/2026/12/do-not-test-me-and-president-trump-us-ambassador-threatens-nato-ally-in-522-word-rant.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 20:30:08 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
     },
     {
       "title": "Muskegon house fire displaces 5 residents",
@@ -542,15 +605,6 @@
       "tag": "safety"
     },
     {
-      "title": "3 arrested as investigation into 19-year-old’s death continues",
-      "desc": "The arrests followed searches across Lake, Muskegon and Kent counties.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/3-arrested-as-investigation-into-19-year-olds-death-continues.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 16:03:59 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Kenya declared Ebola-free after 42 days with no new infections",
       "desc": "NAIROBI, Kenya (AP) — Kenya's government declared the country Ebola-free Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak has been concentra",
       "link": "https://thehill.com/policy/international/kenya-declared-ebola-free/",
@@ -558,24 +612,6 @@
       "rawDate": "Wed, 23 Dec 2026 15:59:01 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Man charged with attacking woman viewing Saginaw hospital nativity scene",
-      "desc": "The 49-year-old suspect allegedly attacked a 57-year-old woman after she finished taking a photo of the display in front of Covenant HealthCare.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/man-charged-with-attacking-woman-viewing-saginaw-hospital-nativity-scene.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 15:59:00 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "US forces strike alleged drug boat in Caribbean, killing 2",
-      "desc": "The U.S. military struck another alleged drug-trafficking boat in the Caribbean on Tuesday, killing two people amid an end-of-year surge in attacks on alleged drug-trafficking vessels. The Joint Task ",
-      "link": "https://thehill.com/policy/defense/6299082-us-forces-caribbean-drug-boat-2-dead/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 15:06:59 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "How many Michigan students were expelled last year? See your school’s total.",
@@ -611,33 +647,6 @@
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 11:00:00 +0000",
       "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "The Waymo Wars Are Just Beginning",
-      "desc": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "desc": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "tag": "technology"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "desc": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 10:30:00 +0000",
-      "source": "Wired",
       "tag": "technology"
     },
     {
@@ -722,29 +731,11 @@
       "tag": "technology"
     },
     {
-      "title": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-      "desc": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration’s reported use of funds paid out in a settlement with TikTok ",
-      "link": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 16:17:21 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Cooking linked to decreased dementia risk: Study",
       "desc": "Researchers examined data from nearly 11,000 people aged 65 and over in Japan across six years.",
       "link": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/",
       "date": "Dec 22, 2026",
       "rawDate": "Tue, 22 Dec 2026 11:51:28 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "Trump administration moves to sell Red Cross headquarters to president&#039;s library foundation",
-      "desc": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block, which includes the American Red Cross headquarters, by President Trump's library foundation. The General",
-      "link": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 02:48:35 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
     },
@@ -790,24 +781,6 @@
       "link": "https://www.mlive.com/news/ann-arbor/2026/12/ann-arbor-school-principal-resigns-amid-turmoil-over-leadership-concerns.html",
       "date": "Dec 18, 2026",
       "rawDate": "Fri, 18 Dec 2026 17:14:37 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "This Eastern Michigan grad’s 4th master’s degree will be handed to him by his wife",
-      "desc": "Everett Whitfield won't be getting his first master's degree on Dec. 19. It won't even be his first degree from Eastern Michigan University. Whitfield will be accepting his fourth master's degree.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/this-eastern-michigan-grads-4th-masters-degree-will-be-handed-to-him-by-his-wife.html",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 15:46:20 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Will Whitmer opt Michigan into Trump’s education freedom tax credit?",
-      "desc": "Starting in 2027, residents of participating states can receive up to $1,700 in federal tax credits for donations funding private school scholarships and public school education expenses.",
-      "link": "https://www.mlive.com/politics/2026/12/will-whitmer-opt-michigan-into-trumps-education-freedom-tax-credit.html",
-      "date": "Dec 18, 2026",
-      "rawDate": "Fri, 18 Dec 2026 13:50:00 +0000",
       "source": "MLive Education",
       "tag": "education"
     }

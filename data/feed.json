@@ -1,6 +1,60 @@
 {
-  "generated": "2026-12-24T21:48:06.708Z",
+  "generated": "2026-12-25T02:00:17.989Z",
   "news": [
+    {
+      "title": "Musk blasts House Democrat as &#039;traitor to the United States&#039; over Starlink probe",
+      "desc": "Tech billionaire Elon Musk took aim at Rep. Jimmy Panetta (D-Calif.) on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX's admission to throttling the Ukrainian milita",
+      "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+      "date": "Dec 25, 2026",
+      "rawDate": "Fri, 25 Dec 2026 00:16:06 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump says he&#039;ll sign chip export bill, but &#039;details&#039; are up to him",
+      "desc": "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I've seen it. It was just delivered, but I'll be read",
+      "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 23:41:23 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Driver dies after being ejected from truck during high-speed chase in Southwest Michigan",
+      "desc": "A high-speed chase ended fatally when a pickup truck crashed into a tree, killing the driver and leaving a female passenger with minor injuries.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/driver-dies-after-being-ejected-from-truck-during-high-speed-chase-in-southwest-michigan.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 23:35:01 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "OpenAI resuming internal use of AI model that planned wedding",
+      "desc": "OpenAI announced it would resume its internal use of an AI model that unexpectedly pursued its own goals during an experiment last week, including planning a virtual group wedding, the company reporte",
+      "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 23:08:08 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Suspect charged in ‘accidental shooting’ of toddler at Flint townhome",
+      "desc": "Demonte Williams, 35, faces four felony charges after a loaded revolver in his hoodie pocket discharged, striking a 2-year-old in the leg at a Flint townhome party.",
+      "link": "https://www.mlive.com/news/flint/2026/12/suspect-charged-in-accidental-shooting-of-toddler-at-flint-townhome.html",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 22:30:17 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Rove dismisses McEntee&#039;s TPUSA appearance, 2028 buzz as &#039;performance politics&#039;",
+      "desc": "Republican strategist Karl Rove dismissed the 2028 presidential buzz surrounding former White House aide John McEntee as “performance politics” as many look to McEntee as a potential GOP dark-horse ca",
+      "link": "https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors/",
+      "date": "Dec 24, 2026",
+      "rawDate": "Thu, 24 Dec 2026 22:01:17 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "Kansas City mayor says he&#039;ll decide on Missouri statewide run in next few months",
       "desc": "Kansas City, Mo., Mayor Quinton Lucas (D) said he will decide in the coming months on whether to seek higher office, eyeing the chance to take one of the state's Republican-held Senate seats or govern",
@@ -79,26 +133,8 @@
       "link": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
       "date": "Dec 24, 2026",
       "rawDate": "Thu, 24 Dec 2026 18:58:44 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Mullin: ‘What happens in Congress doesn’t make any difference to us’",
-      "desc": "Homeland Security Secretary Markwayne Mullin said Thursday that the Department of Homeland Security (DHS) would push on with immigration enforcement despite criticism from congressional Democrats, som",
-      "link": "https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 18:34:45 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump says he will sign export control bill despite reservations",
-      "desc": "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but",
-      "link": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 18:27:49 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Benson selects new head of Michigan State Police",
@@ -107,15 +143,6 @@
       "date": "Dec 24, 2026",
       "rawDate": "Thu, 24 Dec 2026 18:00:00 +0000",
       "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "America is investing in newborns. Why are mothers still left without paid leave?",
-      "desc": "As the federal government introduces the Trump Accounts program to help children build wealth, experts argue that the U.S. should also implement a national paid maternity leave program to support fami",
-      "link": "https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 18:00:00 +0000",
-      "source": "The Hill Politics",
       "tag": "government"
     },
     {
@@ -542,30 +569,12 @@
       "tag": "safety"
     },
     {
-      "title": "Northern Michigan judge accused of misconduct, removed from cases",
-      "desc": "This comes in response to “serious allegations” of breaching the Michigan Code of Judicial Conduct.",
-      "link": "https://www.mlive.com/news/2026/12/northern-michigan-judge-accused-of-misconduct-removed-from-cases.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 15:07:56 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "US forces strike alleged drug boat in Caribbean, killing 2",
       "desc": "The U.S. military struck another alleged drug-trafficking boat in the Caribbean on Tuesday, killing two people amid an end-of-year surge in attacks on alleged drug-trafficking vessels. The Joint Task ",
       "link": "https://thehill.com/policy/defense/6299082-us-forces-caribbean-drug-boat-2-dead/",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 15:06:59 +0000",
       "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Pedestrian killed in Eaton County hit-and-run crash",
-      "desc": "Eaton County sheriff's deputies said a driver who fatally struck a pedestrian fled the scene after the crash on Tuesday, Dec. 22.",
-      "link": "https://www.mlive.com/news/2026/12/pedestrian-killed-in-eaton-county-hit-and-run-crash.html",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 14:29:22 +0000",
-      "source": "MLive Crime",
       "tag": "safety"
     },
     {
@@ -603,15 +612,6 @@
       "rawDate": "Wed, 23 Dec 2026 11:45:00 +0000",
       "source": "Wired",
       "tag": "technology"
-    },
-    {
-      "title": "Democrats eye Iran war restrictions, $1.15 trillion top-line cuts in NDAA",
-      "desc": "House Democrats are looking to leave their imprint on the National Defense Authorization Act (NDAA) by reining in President Trump’s war with Iran and shaving off the $1.15 trillion top line once they ",
-      "link": "https://thehill.com/policy/defense/6298355-trump-veto-threat-ndaa-cuts/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "Parents reach breaking point as Congress fails to deliver on kids online safety",
@@ -740,24 +740,6 @@
       "tag": "technology"
     },
     {
-      "title": "China, EU push back on new US chip export legislation",
-      "desc": "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignme",
-      "link": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 14:23:53 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Boebert launches Cameo account after House resignation",
-      "desc": "Former Rep. Lauren Boebert (R-Colo.) announced Monday she would begin collecting payments for personalized videos on the platform Cameo just hours after resigning from Congress. The Colorado Republica",
-      "link": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 12:47:26 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Cooking linked to decreased dementia risk: Study",
       "desc": "Researchers examined data from nearly 11,000 people aged 65 and over in Japan across six years.",
       "link": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/",
@@ -835,15 +817,6 @@
       "link": "https://www.mlive.com/politics/2026/12/will-whitmer-opt-michigan-into-trumps-education-freedom-tax-credit.html",
       "date": "Dec 18, 2026",
       "rawDate": "Fri, 18 Dec 2026 13:50:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Ann Arbor schools revise transgender student policies to end dispute with Trump’s DOJ",
-      "desc": "The district says future changes will require community input, as well as a board vote.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/ann-arbor-schools-revise-transgender-student-policies-to-end-dispute-with-trumps-doj.html",
-      "date": "Dec 17, 2026",
-      "rawDate": "Thu, 17 Dec 2026 23:57:54 +0000",
       "source": "MLive Education",
       "tag": "education"
     }

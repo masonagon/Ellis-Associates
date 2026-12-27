@@ -1,6 +1,24 @@
 {
-  "generated": "2026-12-26T23:15:23.344Z",
+  "generated": "2026-12-27T03:40:20.584Z",
   "news": [
+    {
+      "title": "US raises pressure on Cuba amid signs of possible military action",
+      "desc": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days",
+      "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+      "date": "Dec 27, 2026",
+      "rawDate": "Sun, 27 Dec 2026 03:34:16 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Texas state Rep. wins reelection by 5 votes after recount",
+      "desc": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to fur",
+      "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
+      "date": "Dec 26, 2026",
+      "rawDate": "Sat, 26 Dec 2026 23:14:56 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "Cornyn launches a Substack as he prepares to exit Senate",
       "desc": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Sen",
@@ -63,24 +81,6 @@
       "rawDate": "Sat, 26 Dec 2026 18:16:13 +0000",
       "source": "The Hill Politics",
       "tag": "government"
-    },
-    {
-      "title": "Gov. Sanders advocates for GOP to return to &#039;conservative roots&#039; ahead of 2028",
-      "desc": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 202",
-      "link": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
-      "date": "Dec 26, 2026",
-      "rawDate": "Sat, 26 Dec 2026 16:01:09 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "End the economic war on Iran too",
-      "desc": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. po",
-      "link": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-      "date": "Dec 26, 2026",
-      "rawDate": "Sat, 26 Dec 2026 16:00:00 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
     },
     {
       "title": "Federal judge blocks Trump conditions threatening $7M in Michigan family planning funds",
@@ -218,18 +218,18 @@
       "tag": "technology"
     },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "desc": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
       "date": "Dec 26, 2026",
       "rawDate": "Sat, 26 Dec 2026 10:30:00 +0000",
       "source": "Wired",
       "tag": "technology"
     },
     {
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "desc": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "date": "Dec 26, 2026",
       "rawDate": "Sat, 26 Dec 2026 10:30:00 +0000",
       "source": "Wired",
@@ -522,15 +522,6 @@
       "rawDate": "Thu, 24 Dec 2026 14:27:24 +0000",
       "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "Hillary Clinton: &#039;I think they&#039;re going to move on Cuba&#039;",
-      "desc": "Former Secretary of State Hillary Clinton warned that the U.S. could move forward with military action in Cuba in “the next two to four weeks,” as the Trump administration signals intent to oust the i",
-      "link": "https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 14:12:18 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "Plan to turn former Grand Rapids school into affordable housing gets financial boost",

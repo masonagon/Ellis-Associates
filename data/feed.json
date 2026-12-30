@@ -1,9 +1,297 @@
 {
-  "generated": "2026-12-29T19:27:19.109Z",
+  "generated": "2026-12-30T01:02:43.874Z",
   "news": [
     {
+      "title": "State troopers on scene of barricaded suspect in Calhoun County",
+      "desc": "State police have asked nearby residents to remain indoors if possible.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/michigan-state-police-respond-to-barricaded-suspect-in-calhoun-county.html",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 00:01:05 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Bomb threat on Frontier flight from Detroit not credible",
+      "desc": "The plane landed safely at LaGuardia on Tuesday, and passengers were evacuated while law enforcement swept the aircraft, the airline said.",
+      "link": "https://www.mlive.com/news/2026/12/bomb-threat-on-frontier-flight-from-detroit-deemed-not-credible.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 23:42:22 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
+      "desc": "Actor Rosario Dawson is urging lawmakers to pass a ban on paraquat, a commonly used herbicide linked to Parkinson’s disease, after President Trump ordered the Environmental Protection Agency (EPA) to ",
+      "link": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 23:12:25 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump holds Shield of the Americas meeting: What to know",
+      "desc": "President Trump is set to meet Tuesday evening with 14 leaders of the Shield of the Americas, the group established in March to counter drug trafficking and cartels. Also known as the Americas Counter",
+      "link": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 23:07:39 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+      "desc": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First Amendment and Fifth Amendment r",
+      "link": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 23:05:16 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Schumer unveils new HELP members",
+      "desc": "{beacon} Healthcare Healthcare &#8202; The Big Story  Schumer unveils new HELP members Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) on Tuesday announced the lawmakers who will sit on the Sen",
+      "link": "https://thehill.com/newsletters/healthcare/6307021-schumer-unveils-new-help-members/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 23:00:18 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Cuba strikes raise questions for possible Rubio White House bid",
+      "desc": "The Trump administration’s decision to strike Cuba this week threatens to become a political liability for Secretary of State Marco Rubio amid speculation he could mount a 2028 bid. The prominent defe",
+      "link": "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:49:58 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "FAA loosens flight restrictions over Cuba following US military strikes",
+      "desc": "The Federal Aviation Administration (FAA) eased some restrictions Tuesday after it prohibited American commercial flights from flying in Cuban airspace Monday following the U.S. strikes on the island ",
+      "link": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:48:51 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "El-Sayed, other incoming Democrats pose for Vanity Fair spread",
+      "desc": "Sen.-elect Abdul El-Sayed (D-Mich.) posed for a recent Vanity Fair spread alongside other incoming Democratic lawmakers emblematic of this year’s historic election cycle.  El-Sayed was photographed by",
+      "link": "https://thehill.com/media/6306893-vanity-fair-historic-lawmakers-spread/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:45:24 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Mayor, police urge revelers to not fire guns to ring in New Year’s in Flint",
+      "desc": "“Remember, what goes up must come down. A single bullet can injure or kill an innocent person,” said Flint Assistant Police Chief Kevin Smith.",
+      "link": "https://www.mlive.com/news/flint/2026/12/mayor-police-urge-revelers-to-not-fire-guns-to-ring-in-new-years-in-flint.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:44:31 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Fresh group of Dems to sit on Senate Banking Committee",
+      "desc": "{beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Fresh group of Dems to sit on Senate Banking Committee New blood is coming to the Senate Banking Committee, as six fresh",
+      "link": "https://thehill.com/newsletters/business-economy/6306951-fresh-group-of-dems-to-sit-on-senate-banking-committee/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:41:19 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Congress calls in AI CEOs",
+      "desc": "{beacon} Technology Technology &#8202; The Big Story  Congress wants to hear from AI leaders Both the House and Senate are calling in CEOs from major AI companies to testify in the new year amid growi",
+      "link": "https://thehill.com/newsletters/technology/6306918-congress-calls-in-ai-ceos/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:26:46 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump signs sweeping bipartisan health package into law",
+      "desc": "President Trump signed into law the bipartisan healthcare package that Congress passed just before leaving Washington for the year, a White House spokesperson said Tuesday.  The Health Care Extenders ",
+      "link": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:09:15 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "House Judiciary Democrat: Trump &#039;trying to provoke&#039; impeachment over Cuba strikes",
+      "desc": "Rep. Hank Johnson (D-Ga.) said he thought President Trump’s decision to strike weapons facilities in Havana was meant to provoke Democrats into impeaching him for a third time — an idea which Johnson,",
+      "link": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:04:16 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Ypsilanti pizzeria to close amid slow business, economic uncertainty",
+      "desc": "Owner Omar Sowe is closing his halal pizzeria after struggling with slow sales and unpaid rent.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/ypsilanti-pizzeria-to-close-amid-slow-business-economic-uncertainty.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 22:02:35 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "Which committee assignments did new Senate Democrats land?",
+      "desc": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) unveiled his caucus’s committee assignments for the 120th Congress, handing some incoming first-term senators favorable placements as Democrats p",
+      "link": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 21:52:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Saginaw felon with 9 gun convictions charged with firearm offenses again",
+      "desc": "Clarence Thomas was caught by police driving with a stolen handgun, shortly after someone in a vehicle resembling his opened fire on a house on Throop Street.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-felon-charged-again-with-firearm-offenses-after-police-catch-him-with-stolen-gun.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 21:48:16 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Fetterman nabs seat on Senate Foreign Relations panel",
+      "desc": "Sen. John Fetterman (Pa.), one of the Democratic Party’s most ardent supporters of Israel, secured a coveted seat on the Senate Foreign Relations Committee ahead of the caucus regaining control of the",
+      "link": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 21:45:48 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Former Trump Defense secretary calls claims of imminent Cuba threat &#039;dubious&#039;",
+      "desc": "Mark Esper, who served as Defense secretary during President Trump’s first term, called the administration’s claims that Cuba was an imminent national security threat “dubious” and agreed with some we",
+      "link": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 21:23:09 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Sanders invites AI CEOs to testify before Senate Health panel",
+      "desc": "Sen. Bernie Sanders (I-Vt.), the incoming chair of the Senate Health, Education, Labor and Pensions (HELP) Committee, is calling for several artificial intelligence leaders to appear before his panel ",
+      "link": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:56:52 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Whitmer opts Michigan into Trump’s education freedom tax credit",
+      "desc": "Whitmer's office said the decision would deliver more resources to Michigan students.",
+      "link": "https://www.mlive.com/politics/2026/12/whitmer-opts-michigan-into-trumps-education-freedom-tax-credit.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:44:48 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+      "desc": "President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a meeting Tuesday of the Shield of the Americas coalition. Am",
+      "link": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:36:55 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Greene rips Trump over Cuba strikes: &#039;We didn&#039;t vote for imperialism&#039;",
+      "desc": "Former Rep. Marjorie Taylor Greene (R-Ga.) reupped her criticism of President Trump after the U.S. struck Cuba on Monday, accusing the president and his administration of “destabilizing peace around t",
+      "link": "https://thehill.com/policy/defense/6306541-greene-criticizes-trump-cuba-strikes/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:36:47 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Flint interim chief has lacked active Michigan police license since 2013",
+      "desc": "Flint's interim police chief James Gill has lacked an active Michigan law enforcement license since 2013. City officials say they knew this before appointing him.",
+      "link": "https://www.mlive.com/news/flint/2026/12/flint-interim-chief-has-lacked-active-michigan-police-license-since-2013.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:35:37 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Himes warns against idea Trump can launch war over &#039;scary stuff&#039; in Cuba",
+      "desc": "Rep. Jim Himes (D-Conn.) pushed back Tuesday on President Trump’s justification for striking Cuba, arguing that the presence of potentially threatening weapons does not give a president free rein to l",
+      "link": "https://thehill.com/homenews/house/6306296-himes-criticizes-trump-cuba-strikes/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 20:03:37 +0000",
+      "source": "The Hill Healthcare",
+      "tag": "health"
+    },
+    {
+      "title": "Great Lakes cruises named top 5 travel destination for 2027",
+      "desc": "USA TODAY travel writers put the region alongside destinations in Thailand and Canada as cruise economic impact topped $310 million in 2026.",
+      "link": "https://www.mlive.com/life/2026/12/great-lakes-cruises-named-top-5-travel-destination-for-2027.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:55:08 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "GOP lawmaker threatens U.S. ally’s territories: ‘We’re not stopping at Cuba’",
+      "desc": "“They don’t deserve them.”",
+      "link": "https://www.mlive.com/politics/2026/12/gop-lawmaker-threatens-us-allys-territories-were-not-stopping-at-cuba.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:51:58 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Outgoing GOP congressman backstabs Trump twice in one day",
+      "desc": "He is set to leave Congress Sunday.",
+      "link": "https://www.mlive.com/politics/2026/12/outgoing-gop-congressman-backstabs-trump-twice-in-one-day.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:44:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Cheboygan driver charged after hitting parked state police patrol car",
+      "desc": "A Gaylord Post trooper and a juvenile were treated and released after the rear-end crash on Mackinaw Avenue. Police say the driver was impaired.",
+      "link": "https://www.mlive.com/news/2026/12/cheboygan-driver-charged-after-hitting-parked-state-police-patrol-car.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:41:03 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Sherrod Brown, former Banking chair, to return to panel",
+      "desc": "Sen. Sherrod Brown (D-Ohio) will once again sit on the Senate Banking Committee, after chairing the panel for the final four years of his first stint in the upper chamber. Brown will be one of 13 Demo",
+      "link": "https://thehill.com/homenews/senate/6306417-brown-joins-senate-banking-committee/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:39:24 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "House to vote next week on Cuba war powers resolution limiting Trump",
+      "desc": "Rep. Gregory Meeks (D-N.Y.), the incoming chair of the House Foreign Affairs Committee, said a Cuba war powers resolution is expected to hit the House floor next Tuesday. Meeks told MS NOW that he is ",
+      "link": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:37:48 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Woman shot and killed by officers after chase, standoff with police",
+      "desc": "Officers opened fire on a woman who exited a crashed truck armed with a gun after a midnight chase.",
+      "link": "https://www.mlive.com/news/kalamazoo/2026/12/woman-shot-and-killed-by-officers-after-chase-standoff-with-police.html",
+      "date": "Dec 29, 2026",
+      "rawDate": "Tue, 29 Dec 2026 19:33:40 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
       "title": "See which companies made the biggest Michigan layoffs in 2026",
-      "desc": "More than 600 Spirit Airlines employees in Detroit lost their jobs after the ultra-low-cost airline went out of business this spring. Flagstar Bank, meanwhile, shed hundreds more employees in 2026 ami",
+      "desc": "More than 600 Spirit Airlines employees in Detroit lost their jobs after the ultra-low-cost airline went out of business this spring. Fifth Third Bank, meanwhile, shed hundreds more employees in 2026 ",
       "link": "https://www.mlive.com/news/2026/12/see-which-companies-made-the-biggest-michigan-layoffs-in-2026.html",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 19:16:59 +0000",
@@ -18,24 +306,6 @@
       "rawDate": "Tue, 29 Dec 2026 19:13:50 +0000",
       "source": "The Hill Defense",
       "tag": "safety"
-    },
-    {
-      "title": "Mississippi Sen-elect. Colom gets prized Appropriations post",
-      "desc": "Sen.-elect Scott Colom (D-Miss.) will join the powerful Senate Appropriations Committee in the new Congress, a coveted spot for a freshman. The assignment, announced alongside the slate of Democratic ",
-      "link": "https://thehill.com/homenews/senate/6306338-colom-joins-senate-appropriations-committee/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 18:54:23 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN; Schumer sets 120th committee assignments",
-      "desc": "Mike Waltz, the U.S. ambassador to the United Nations, firmly backed President Trump's strikes on Cuba at a U.N. Security Council emergency meeting Tuesday. “President Trump did his duty. He did his d",
-      "link": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 18:54:12 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Man, 73, critically injured in Albion convenience store stabbing",
@@ -79,17 +349,8 @@
       "link": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 18:06:54 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
-      "desc": "Outgoing Rep. Nancy Mace (R-S.C.) said Tuesday that she believed Secretary of State Marco Rubio had secured the 2028 Republican presidential nomination with his handling of Monday’s drone strikes on C",
-      "link": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 17:53:36 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Michigan has a new economic development head. Who is Stefan Pryor?",
@@ -106,8 +367,8 @@
       "link": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 17:07:14 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
@@ -115,8 +376,8 @@
       "link": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 17:03:26 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Bessent, citing Musk&#039;s deposits, says 4 million more Trump Accounts claimed",
@@ -162,15 +423,6 @@
       "rawDate": "Tue, 29 Dec 2026 16:44:29 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Trump blames Democratic attacks for failure to reach Iran deal",
-      "desc": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a ",
-      "link": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 16:22:36 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Trump announces &#039;final&#039; prisoner exchange between Ukraine, Russia",
@@ -227,93 +479,12 @@
       "tag": "safety"
     },
     {
-      "title": "More than 100 international law experts say US military strikes on Cuba &#039;manifestly unlawful&#039;",
-      "desc": "More than 100 international law experts have signed a letter condemning U.S. strikes against Cuba on Monday, calling it an act of aggression in clear violation of the United Nations charter. The exper",
-      "link": "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 15:28:43 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "CMU student from Nepal in coma after e-bike crash in Isabella County",
       "desc": "A CMU student from Nepal remains in a coma after being struck by an SUV while riding an e-bike, with friends fundraising to bring his family from overseas.",
       "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/cmu-student-from-nepal-severely-injured-in-e-bike-suv-crash.html",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 15:00:00 +0000",
       "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Incoming House Armed Services chair sees &#039;no justification&#039; for Cuba strikes",
-      "desc": "Rep. Adam Smith (D-Wash.), the incoming chair of the House Armed Services Committee, slammed the Trump administration for how it justified strikes on Cuba, saying there was no evidence the island inte",
-      "link": "https://thehill.com/homenews/house/6305692-adam-smith-house-democrats-us-cuba-strikes-criticism/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:58:24 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Man shot in Ann Arbor apartment, police arrest 3 suspects",
-      "desc": "An 18-year-old man was shot in an Ann Arbor apartment Monday night in what investigators believe was a targeted attack, with three suspects arrested.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/man-shot-in-ann-arbor-apartment-police-arrest-3-suspects.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:42:04 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Alcohol, THC contributed to crash that killed 2 high schoolers, injured 3 others",
-      "desc": "Three of the passengers also weren't wearing a seat belt, the crash report shows.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/alcohol-thc-contributed-to-crash-that-killed-2-high-schoolers-injured-3-others.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:33:28 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "UN Security Council weighs fallout from US strikes on Cuba",
-      "desc": "The United Nations Security Council is holding an emergency meeting Tuesday requested by Russia and China to discuss the U.S. military strikes against Cuba. The meeting comes as international criticis",
-      "link": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:27:51 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "1 dead, 2 injured after driver loses consciousness in Hilldale County crash",
-      "desc": "A 70-year-old driver lost consciousness and crashed in Scipio Township, killing an 86-year-old passenger and injuring others.",
-      "link": "https://www.mlive.com/news/jackson/2026/12/1-dead-2-injured-after-driver-loses-consciousness-in-hilldale-county-crash.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:24:39 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Retired Army general: Trump&#039;s Cuba claims &#039;total fabrications and lies&#039;",
-      "desc": "Retired Army Maj. Gen. Randy Manner accused President Trump on Monday of manufacturing a national security threat to justify his military strike on Cuba, as questions mount over whether the weapons ta",
-      "link": "https://thehill.com/policy/defense/6305566-retired-general-disputes-cuba-strike/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:24:05 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Putin admits Russian missile &#039;regrettably&#039; violated Finnish airspace",
-      "desc": "Russian President Vladimir Putin admitted Monday that a missile from his country entered Finnish airspace before it was shot down, calling the deviation an “unintentional incident.” Putin acknowledged",
-      "link": "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:05:08 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Colombian president voices support for US intervention in Cuba",
-      "desc": "Colombian President Abelardo de la Espriella voiced support Monday for the U.S. military intervention in Cuba, praising President Trump and Secretary of State Marco Rubio and calling on other democrac",
-      "link": "https://thehill.com/policy/international/6305430-colombia-abelardo-de-la-espriella-us-strikes-cuba-support/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 14:04:36 +0000",
-      "source": "The Hill Defense",
       "tag": "safety"
     },
     {
@@ -335,33 +506,6 @@
       "tag": "technology"
     },
     {
-      "title": "Man, 19, dies after car crashes into trees",
-      "desc": "The driver of the vehicle died but his passenger survived, Montcalm County sheriff's deputies said.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/man-19-dies-after-car-crashes-into-trees.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 13:20:30 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Saginaw man hospitalized after being struck by car",
-      "desc": "A 51-year-old Saginaw man was struck by a vehicle while standing in the roadway on State Street and hospitalized Monday evening.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-pedestrian-hospitalized-after-crash-in-saginaw-township.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 13:16:48 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Mark Kelly blasts Trump&#039;s &#039;half-baked&#039; rationale for Cuba attack",
-      "desc": "Sen. Mark Kelly (D-Ariz.) is calling on Congress to investigate President Trump’s decision to authorize U.S. military strikes on Cuba, looking to prevent the Trump administration from escalating the c",
-      "link": "https://thehill.com/homenews/senate/6305398-mark-kelly-donald-trump-rationale-cuba-strikes-criticism/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 13:05:54 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Trump warns this soon-to-be law could potentially trigger World War III",
       "desc": "The president says he will neither sign nor veto it.",
       "link": "https://www.mlive.com/politics/2026/12/trump-warns-this-soon-to-be-law-could-lead-to-world-war-iii.html",
@@ -369,24 +513,6 @@
       "rawDate": "Tue, 29 Dec 2026 12:55:00 +0000",
       "source": "MLive Politics",
       "tag": "government"
-    },
-    {
-      "title": "From Chick-fil-A to new downtown shops, these businesses opened in Bay County in 2026",
-      "desc": "Restaurants, retailers and locally owned businesses brought new options to Bay County this year, while several familiar buildings found new life.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/from-chick-fil-a-to-new-downtown-shops-these-businesses-opened-in-bay-county-in-2026.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 12:40:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "State police respond to officer-involved shooting in Branch County",
-      "desc": "A shooting involving a police officer is under investigation Tuesday Dec. 29, in Branch County.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/state-police-respond-to-officer-involved-shooting-in-branch-county.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 12:32:47 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
@@ -452,15 +578,6 @@
       "tag": "technology"
     },
     {
-      "title": "The Trader Joe's freezer item fans say they think about every single day is officially gone",
-      "desc": "Shoppers are sounding off on social media after the grocer quietly discontinued a fan-favorite.",
-      "link": "https://www.mlive.com/life/2026/12/fans-are-heartbroken-after-trader-joes-pulled-this-holiday-appetizer-without-any-warning.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 10:30:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
       "title": "The Worst Hacks of 2026",
       "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
       "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -468,15 +585,6 @@
       "rawDate": "Tue, 29 Dec 2026 10:00:00 +0000",
       "source": "Wired",
       "tag": "technology"
-    },
-    {
-      "title": "Detroit man charged in Christmas Day hammer and knife attack",
-      "desc": "Sylvester Callaway, 69, faces assault charges after allegedly beating his sleeping wife with a hammer and stabbing her on Christmas morning.",
-      "link": "https://www.mlive.com/news/detroit/2026/12/prosecutors-charge-detroit-man-in-christmas-day-hammer-and-knife-attack.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 01:28:04 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
@@ -513,15 +621,6 @@
       "rawDate": "Mon, 28 Dec 2026 19:47:30 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "Voices for Children president, CEO to lead child advocacy office for new governor",
-      "desc": "Claudnyse Holloman has served as president and CEO of Voices for Children in Flint since 2015.",
-      "link": "https://www.mlive.com/news/flint/2026/12/voices-for-children-president-ceo-to-lead-child-advocacy-office-for-new-governor.html",
-      "date": "Dec 28, 2026",
-      "rawDate": "Mon, 28 Dec 2026 17:30:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
     },
     {
       "title": "Everything We Know About the US Attack on Cuba",
@@ -659,33 +758,6 @@
       "tag": "health"
     },
     {
-      "title": "Musk blasts House Democrat as &#039;traitor to the United States&#039; over Starlink probe",
-      "desc": "Tech billionaire Elon Musk took aim at Rep. Jimmy Panetta (D-Calif.) on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX's admission to throttling the Ukrainian milita",
-      "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-      "date": "Dec 25, 2026",
-      "rawDate": "Fri, 25 Dec 2026 00:16:06 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Trump says he&#039;ll sign chip export bill, but &#039;details&#039; are up to him",
-      "desc": "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I've seen it. It was just delivered, but I'll be read",
-      "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 23:41:23 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "OpenAI resuming internal use of AI model that planned wedding",
-      "desc": "OpenAI announced it would resume its internal use of an AI model that unexpectedly pursued its own goals during an experiment last week, including planning a virtual group wedding, the company reporte",
-      "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 23:08:08 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer&#039;s diagnosis",
       "desc": "Sen. Andy Kim (D-N.J.) expressed in a new interview that he was “barely holding it together” following his father’s Alzheimer’s diagnosis last year amid his push to lower healthcare costs for struggli",
       "link": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/",
@@ -794,38 +866,11 @@
       "tag": "health"
     },
     {
-      "title": "Kenya declared Ebola-free after 42 days with no new infections",
-      "desc": "NAIROBI, Kenya (AP) — Kenya's government declared the country Ebola-free Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak has been concentra",
-      "link": "https://thehill.com/policy/international/kenya-declared-ebola-free/",
-      "date": "Dec 23, 2026",
-      "rawDate": "Wed, 23 Dec 2026 15:59:01 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
       "title": "How many Michigan students were expelled last year? See your school’s total.",
       "desc": "Michigan's expulsion data shows what the most common reasons were for expulsions, as well as the demographic breakdown.",
       "link": "https://www.mlive.com/data/2026/12/how-many-michigan-students-were-expelled-last-year-see-your-schools-total.html",
       "date": "Dec 23, 2026",
       "rawDate": "Wed, 23 Dec 2026 12:20:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "Trump administration limits tax credits for some immigrants",
-      "desc": "The Treasury Department and IRS restricted access Monday to multiple refundable tax credits for certain immigrants, part of the Trump administration’s efforts to bar noncitizens from receiving federal",
-      "link": "https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 21:52:15 +0000",
-      "source": "The Hill Healthcare",
-      "tag": "health"
-    },
-    {
-      "title": "Township seeks resident donations to support legal fight against University of Michigan",
-      "desc": "The township plans to sue over the upcoming Los Alamos National Laboratory supercomputing facility that is partnered with UM.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/township-seeks-resident-donations-to-support-legal-fight-against-university-of-michigan.html",
-      "date": "Dec 22, 2026",
-      "rawDate": "Tue, 22 Dec 2026 19:30:00 +0000",
       "source": "MLive Education",
       "tag": "education"
     }

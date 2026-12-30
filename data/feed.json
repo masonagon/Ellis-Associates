@@ -1,6 +1,51 @@
 {
-  "generated": "2026-12-30T01:02:43.874Z",
+  "generated": "2026-12-30T08:51:28.485Z",
   "news": [
+    {
+      "title": "Elizabeth Holmes&#039;s new legal team has past ties to Trump",
+      "desc": "Disgraced Theranos founder Elizabeth Holmes recently replaced her longtime legal team with a new law firm that has ties to President Trump, according to court filings. “Given the Government’s miscondu",
+      "link": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 03:39:52 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+      "desc": "No one owns the nighttime sky, but Elon Musk acts as though he does.",
+      "link": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 02:30:00 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Trump says Rubio and Cuban government having &quot;extremely good talks&quot;",
+      "desc": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with the Cuban government. “I think I can say that he's having extremely good talks. We want to see a ",
+      "link": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 02:11:17 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Meta exec said AI tech will slowly hollow out &#039;the entirety of human society&#039;: Report",
+      "desc": "Meta’s chief AI officer reportedly suggested at a private retreat over the summer that evolving technologies would replace humans in the workforce in the coming years. “We will all recognize that obvi",
+      "link": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 01:15:37 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Whitmer opts into Trump-backed scholarship tax credit",
+      "desc": "Outgoing Michigan Gov. Gretchen Whitmer (D) announced Tuesday she is opting her state into President Trump's Federal Scholarship Tax Credit program, joining a small group of Democrats to enroll in the",
+      "link": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
+      "date": "Dec 30, 2026",
+      "rawDate": "Wed, 30 Dec 2026 01:05:57 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
     {
       "title": "State troopers on scene of barricaded suspect in Calhoun County",
       "desc": "State police have asked nearby residents to remain indoors if possible.",
@@ -92,31 +137,13 @@
       "tag": "safety"
     },
     {
-      "title": "Fresh group of Dems to sit on Senate Banking Committee",
-      "desc": "{beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Fresh group of Dems to sit on Senate Banking Committee New blood is coming to the Senate Banking Committee, as six fresh",
-      "link": "https://thehill.com/newsletters/business-economy/6306951-fresh-group-of-dems-to-sit-on-senate-banking-committee/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 22:41:19 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Congress calls in AI CEOs",
-      "desc": "{beacon} Technology Technology &#8202; The Big Story  Congress wants to hear from AI leaders Both the House and Senate are calling in CEOs from major AI companies to testify in the new year amid growi",
-      "link": "https://thehill.com/newsletters/technology/6306918-congress-calls-in-ai-ceos/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 22:26:46 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Trump signs sweeping bipartisan health package into law",
       "desc": "President Trump signed into law the bipartisan healthcare package that Congress passed just before leaving Washington for the year, a White House spokesperson said Tuesday.  The Health Care Extenders ",
       "link": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 22:09:15 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Healthcare",
+      "tag": "health"
     },
     {
       "title": "House Judiciary Democrat: Trump &#039;trying to provoke&#039; impeachment over Cuba strikes",
@@ -124,8 +151,8 @@
       "link": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 22:04:16 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
+      "source": "The Hill Defense",
+      "tag": "safety"
     },
     {
       "title": "Ypsilanti pizzeria to close amid slow business, economic uncertainty",
@@ -137,15 +164,6 @@
       "tag": "associations"
     },
     {
-      "title": "Which committee assignments did new Senate Democrats land?",
-      "desc": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) unveiled his caucus’s committee assignments for the 120th Congress, handing some incoming first-term senators favorable placements as Democrats p",
-      "link": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 21:52:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Saginaw felon with 9 gun convictions charged with firearm offenses again",
       "desc": "Clarence Thomas was caught by police driving with a stolen handgun, shortly after someone in a vehicle resembling his opened fire on a house on Throop Street.",
       "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-felon-charged-again-with-firearm-offenses-after-police-catch-him-with-stolen-gun.html",
@@ -153,15 +171,6 @@
       "rawDate": "Tue, 29 Dec 2026 21:48:16 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "Fetterman nabs seat on Senate Foreign Relations panel",
-      "desc": "Sen. John Fetterman (Pa.), one of the Democratic Party’s most ardent supporters of Israel, secured a coveted seat on the Senate Foreign Relations Committee ahead of the caucus regaining control of the",
-      "link": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 21:45:48 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Former Trump Defense secretary calls claims of imminent Cuba threat &#039;dubious&#039;",
@@ -461,15 +470,6 @@
       "tag": "government"
     },
     {
-      "title": "Fidel Castro&#039;s exiled daughter tells Cuba&#039;s leaders: &#039;Realize you have lost&#039;",
-      "desc": "The exiled daughter of former Cuban leader Fidel Castro said she hopes the U.S. strikes in Havana on Monday will bring about lasting change for the country but cautioned that the limited military acti",
-      "link": "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 15:58:08 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "Man arrested in Big Rapids Meijer fight involving 2 couples",
       "desc": "Two couples were arguing in the Big Rapids Meijer checkout lane when the dispute turned physical, Mecosta County sheriff's deputies said.",
       "link": "https://www.mlive.com/news/grand-rapids/2026/12/man-arrested-in-big-rapids-meijer-fight-involving-2-couples.html",
@@ -542,18 +542,18 @@
       "tag": "technology"
     },
     {
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "desc": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "title": "Get Ready for AI in Your Brain",
+      "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 11:00:00 +0000",
       "source": "Wired",
       "tag": "technology"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "desc": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "desc": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "date": "Dec 29, 2026",
       "rawDate": "Tue, 29 Dec 2026 11:00:00 +0000",
       "source": "Wired",
@@ -729,24 +729,6 @@
       "rawDate": "Sat, 26 Dec 2026 12:00:00 +0000",
       "source": "MLive Education",
       "tag": "education"
-    },
-    {
-      "title": "LinkedIn founder warns of &#039;cybersecurity apocalypse&#039; in 2027",
-      "desc": "LinkedIn founder Reid Hoffman warned of a potential “cybersecurity apocalypse” in the next year as federal agencies urge businesses to update their cyber infrastructure to meet the threat of growing A",
-      "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
-      "date": "Dec 25, 2026",
-      "rawDate": "Fri, 25 Dec 2026 22:54:39 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Gen Z&#039;s love affair with AI is hitting a wall",
-      "desc": "New research suggests that artificial intelligence is alienating some of the youngest members of the workforce, despite Gen Z’s reputation as technologically savvy.  A global survey from UKG and Workp",
-      "link": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
-      "date": "Dec 25, 2026",
-      "rawDate": "Fri, 25 Dec 2026 16:43:36 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",

@@ -1,6 +1,249 @@
 {
-  "generated": "2026-12-31T11:47:10.162Z",
+  "generated": "2026-12-31T19:17:41.973Z",
   "news": [
+    {
+      "title": "Trump signed 175 bills into law this week. Here are 7 that matter",
+      "desc": "President Trump capped off a productive end to the 119th Congress by signing 175 bills into law, many of them bipartisan, in the final days of 2026. The new laws include an extension of U.S. spy power",
+      "link": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 19:14:34 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Restaurant chain that had almost 900 locations in 2007 will open 2027 with only 134 left",
+      "desc": "The company closed 60 restaurants in 2026, nearly a third of what remained of the once popular chain.",
+      "link": "https://www.mlive.com/business/2026/12/restaurant-chain-that-had-almost-900-locations-in-2007-will-open-2027-with-only-134-left.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 18:57:27 +0000",
+      "source": "MLive Business",
+      "tag": "associations"
+    },
+    {
+      "title": "Hassett calls Trump’s economic opinions &#039;interesting&#039; after president labels Fed a US enemy",
+      "desc": "National Economic Council Director Kevin Hassett on Thursday characterized President Trump's economic opinions as \"interesting\" after the president accused the Federal Reserve of being a bigger enemy ",
+      "link": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 18:10:35 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Hassett calls Trump’s economic opinions &#8216;interesting&#8217; after president labels Fed a US enemy",
+      "desc": "National Economic Council Director Kevin Hassett on Thursday characterized President Trump&#8217;s economic opinions as &#8220;interesting&#8221; after the president accused the Federal Reserve of bei",
+      "link": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 18:10:35 +0000",
+      "source": "The Hill Economy",
+      "tag": "associations"
+    },
+    {
+      "title": "Savit reiterates support for former chief assistant as Washtenaw County’s next prosecutor",
+      "desc": "Michigan’s incoming attorney general and recently resigned Washtenaw County prosecutor supports Victoria Burton-Harris amid accusations she retaliated against staff who do not support her bid to repla",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/savit-reiterates-support-for-former-chief-assistant-as-washtenaw-countys-next-prosecutor.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 18:04:56 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+      "desc": "Conservative commentator Tucker Carlson bashed Defense Secretary Pete Hegseth over new reports indicating President Trump is weighing a renewed round of military strikes against Iran. “The United Stat",
+      "link": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 18:01:30 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "House Ethics staff demands Nancy Mace pay back excess lodging reimbursements",
+      "desc": "House Ethics Committee staffers are demanding that outgoing Rep. Nancy Mace (R-S.C.) repay more than $11,000 in excess lodging reimbursements, finding she likely violated the chamber’s rules.  The Hou",
+      "link": "https://thehill.com/homenews/house/6310269-house-ethics-nancy-mace-lodging-reimbursements/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 17:56:33 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Jeffries won’t commit to China select panel in new Congress",
+      "desc": "Speaker-designate Hakeem Jeffries’s (D-N.Y.) office said Thursday that the top Democratic leader will evaluate whether to continue the operations of a key China select panel. Jeffries’s spokesperson C",
+      "link": "https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 17:49:32 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Pentagon directs military to &#039;refine&#039; contingency plans in case Cuba retaliates",
+      "desc": "The Pentagon directed U.S. Southern Command (Southcom), which oversees U.S. forces in Central and South America, to “refine” short-term plans in case Cuba strikes back against U.S. service members at ",
+      "link": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 17:25:52 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Trump signs legislation banning Chinese cars through 2042",
+      "desc": "President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national security. ",
+      "link": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 16:58:38 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Former Trump adviser: El-Sayed could &#039;pull an Obama&#039; and run for president in 2028",
+      "desc": "Former White House AI and cryptocurrency czar David Sacks says Michigan Sen.-elect Abdul El-Sayed (D) could be running for president in 2028, calling him one of the leading progressives in the Democra",
+      "link": "https://thehill.com/homenews/campaign/6309897-david-sacks-all-in-podcast-el-sayed/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 16:32:34 +0000",
+      "source": "The Hill Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Microsoft AI exec predicts &#039;serious loss of control&#039; incident in 2027",
+      "desc": "Microsoft AI chief Mustafa Suleyman is predicting self-sustaining agents (SSAs) or \"rogue\" AI agents will cause a major loss-of-control incident in 2027, while also bringing a decade of biology breakt",
+      "link": "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 16:08:32 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Lutnick says Commerce Department never received TikTok settlement funds",
+      "desc": "Commerce Secretary Howard Lutnick said Thursday that his agency \"never received or controlled\" funds from a TikTok settlement, after Senate Democrats raised concerns about his role in the administrati",
+      "link": "https://thehill.com/homenews/administration/6309811-lutnick-denies-tiktok-settlement-funds-received/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:59:26 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "Midland man dies after Porsche crosses into oncoming traffic on M-20",
+      "desc": "A Midland man died Wednesday when his vehicle veered into oncoming traffic on M-20, colliding with a Jeep carrying four people, including two infants.",
+      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/midland-man-dies-after-porsche-crosses-into-oncoming-traffic-on-m-20.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:59:22 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Woman seriously injured after being struck by SUV in Monroe County",
+      "desc": "A Toledo woman was hospitalized in serious condition after being struck by an SUV while walking along Smith Road in Bedford Township on Dec. 30.",
+      "link": "https://www.mlive.com/news/ann-arbor/2026/12/woman-seriously-injured-after-being-struck-by-suv-in-monroe-county.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:42:53 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Iran warns US against renewed strikes as oil prices jump",
+      "desc": "Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to j",
+      "link": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:41:55 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Fire destroys garage contents, cause investigated as possible arson",
+      "desc": "A Jackson garage fire destroyed its contents Wednesday evening, with police identifying two suspects as investigators probe a possible arson.",
+      "link": "https://www.mlive.com/news/jackson/2026/12/fire-destroys-garage-contents-cause-investigated-as-possible-arson.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:25:30 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "NSA identifies vulnerable cryptographic algorithms",
+      "desc": "The National Security Agency (NSA) on Wednesday identified several traditional encryption algorithms that are at risk from new AI developments, after issuing a warning earlier this month for organizat",
+      "link": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 15:00:02 +0000",
+      "source": "The Hill Tech",
+      "tag": "technology"
+    },
+    {
+      "title": "House Democrat: Republican&#039;s claim that Cuba poses threat &#039;absolutely ridiculous&#039;",
+      "desc": "Rep. Gregory Meeks (D-N.Y.), the incoming chair of the House Foreign Affairs Committee, slammed his Republican predecessor for saying that Cuba poses a threat to the U.S. and vowed oversight once he t",
+      "link": "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 14:49:35 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Whitmer signs bill exempting children’s lemonade stands from licensure",
+      "desc": "“When life gives you lemons, make lemonade” is a phrase that may soon apply again to a trio of Michigan brothers.",
+      "link": "https://www.mlive.com/politics/2026/12/whitmer-signs-bill-exempting-childrens-lemonade-stands-from-licensure.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 14:36:20 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
+    {
+      "title": "Senate Democrat: &#039;It&#039;s always the Epstein files and we attack&#039;",
+      "desc": "Sen. John Hickenlooper (D-Colo.) on Wednesday suggested President Trump directs U.S. forces to launch attacks somewhere across the globe anytime the government's files on the convicted sex offender Je",
+      "link": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 14:24:45 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+      "desc": "Former Trump campaign staffer Caroline Sunshine blasted Vice President Vance for his notable silence about the U.S. strikes on Cuba, demanding that he should either come out in support of the operatio",
+      "link": "https://thehill.com/homenews/administration/6309476-caroline-sunshine-jd-vance-cuba-strikes-silence/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 14:04:15 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Russia, Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+      "desc": "KYIV, Ukraine (AP) — Russia and Ukraine began a 48-hour ceasefire Thursday to mark the New Year and swapped 700 more prisoners of war as part of the largest exchange since Moscow’s all-out invasion of",
+      "link": "https://thehill.com/policy/international/russia-ukraine-new-year-ceasefire-prisoner-swap-2026/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 13:51:20 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Man struck, killed by vehicle in Muskegon",
+      "desc": "Muskegon police said a 59-year-old man was struck by a vehicle and killed early Thursday, Dec. 31.",
+      "link": "https://www.mlive.com/news/muskegon/2026/12/man-struck-killed-by-vehicle-in-muskegon.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 13:24:39 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Americans should consider leaving Cuba, US Embassy says",
+      "desc": "The U.S. Embassy in Havana issued a security alert Wednesday to Americans in Cuba, warning them to consider departing or sheltering in place after U.S. strikes briefly paused most flights in and out o",
+      "link": "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 12:59:05 +0000",
+      "source": "The Hill Defense",
+      "tag": "safety"
+    },
+    {
+      "title": "Northern Michigan jury duty scam calls: What to know",
+      "desc": "Callers posing as a “Deputy Cortez” claim you missed jury duty and demand money. The sheriff’s office says no such deputy exists.",
+      "link": "https://www.mlive.com/news/2026/12/northern-michigan-jury-duty-scam-calls-what-to-know.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 12:32:20 +0000",
+      "source": "MLive Crime",
+      "tag": "safety"
+    },
+    {
+      "title": "Trump’s White House saw major shake-ups in 2026. Here are the notable figures who left.",
+      "desc": "A string of close advisers, staffers and Cabinet members left the White House in 2026.",
+      "link": "https://www.mlive.com/politics/2026/12/trumps-white-house-saw-major-shake-ups-in-2026-here-are-the-notable-figures-who-left.html",
+      "date": "Dec 31, 2026",
+      "rawDate": "Thu, 31 Dec 2026 12:00:00 +0000",
+      "source": "MLive Politics",
+      "tag": "government"
+    },
     {
       "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
       "desc": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
@@ -18,24 +261,6 @@
       "rawDate": "Thu, 31 Dec 2026 11:10:14 +0000",
       "source": "The Hill Tech",
       "tag": "technology"
-    },
-    {
-      "title": "The biggest political winners and losers of 2026",
-      "desc": "This year was packed with political drama that is sure to spill over into the new year. War on Iran, a seismic midterm election, the seizure of a South American leader and domestic battles over everyt",
-      "link": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/",
-      "date": "Dec 31, 2026",
-      "rawDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "States take on transgender rights, Big Tech and guns with new laws in 2027",
-      "desc": "The new year will usher in new laws, including some controversial measures approved in the midterms that are set to take effect as early as Jan. 1.  Voters in four states this fall approved ballot mea",
-      "link": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
-      "date": "Dec 31, 2026",
-      "rawDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Trump threatened a bigger attack against Cuba: What that might look like",
@@ -56,15 +281,6 @@
       "tag": "technology"
     },
     {
-      "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
-      "desc": "President Trump’s new 50 percent tariffs on Canadian cars and auto parts are set to go into effect on New Year’s Day, marking the latest chapter in a months-long trade war between the neighboring coun",
-      "link": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
-      "date": "Dec 31, 2026",
-      "rawDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "desc": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
       "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
@@ -75,7 +291,7 @@
     },
     {
       "title": "Trump weighing resumption of major military strikes on Iran: Report",
-      "desc": "President Trump is weighing on a new round of military strikes against Iran and administration officials have convened in the past week to discuss options, the New York Times reported. On Wednesday, T",
+      "desc": "President Trump is weighing a new round of military strikes against Iran, and administration officials have convened in the past week to discuss options, The New York Times reported. On Wednesday, Tru",
       "link": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
       "date": "Dec 31, 2026",
       "rawDate": "Thu, 31 Dec 2026 03:36:32 +0000",
@@ -90,15 +306,6 @@
       "rawDate": "Thu, 31 Dec 2026 02:03:37 +0000",
       "source": "MLive Crime",
       "tag": "safety"
-    },
-    {
-      "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-      "desc": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people c",
-      "link": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
-      "date": "Dec 31, 2026",
-      "rawDate": "Thu, 31 Dec 2026 01:07:16 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
     },
     {
       "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
@@ -119,42 +326,6 @@
       "tag": "safety"
     },
     {
-      "title": "DeSantis says &#039;the worst Democrat&#039; would win over &#039;your favorite Republican&#039; if presidential election held now",
-      "desc": "Outgoing Florida Gov. Ron DeSantis (R) said the Republican brand is facing challenges at present but predicted that the Democrats could grow unpopular in the next two years before the 2028 presidentia",
-      "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 23:40:13 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
-      "desc": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Trump vetoes Boebert water bill and permitting changes President Trump vetoed three bills Wednesday, including tweak",
-      "link": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 23:28:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Days later, Trump formally informs Congress of Cuba strikes",
-      "desc": "{beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story  Days later, Trump formally informs Congress of Cuba strikes Days after President Trump ordered a U.S. mi",
-      "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 23:16:10 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Khanna calls out lack of &#039;anti-war voices&#039; in Senate committee assignments",
-      "desc": "Rep. Ro Khanna (D-Calif.) took to the social platform X early Wednesday to call for increased representation of “real anti-war voices” on Senate committees that have oversight of military and intellig",
-      "link": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 23:01:22 +0000",
-      "source": "The Hill Politics",
-      "tag": "government"
-    },
-    {
       "title": "Wayne County court hit by cyberattack",
       "desc": "A cyberattack disrupted Wayne County's Third Judicial Circuit Court, taking down phones, email, and its website on Dec. 30.",
       "link": "https://www.mlive.com/news/2026/12/cyberattack-takes-down-wayne-county-courts-phones-email-website.html",
@@ -164,17 +335,8 @@
       "tag": "safety"
     },
     {
-      "title": "Federal Reserve meeting minutes point to more rate hikes",
-      "desc": "{beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story&#160; Federal Reserve meeting minutes point to more rate hikes Federal Open Market Committee (FOMC)&#160;officials are br",
-      "link": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 22:53:38 +0000",
-      "source": "The Hill Economy",
-      "tag": "associations"
-    },
-    {
-      "title": "Trump&#039;s drug czar: Military action against Mexican cartels &#039;can come at any time&#039;",
-      "desc": "President Trump’s drug czar vowed to take action against drug cartels in Mexico with or without the assistance of the Mexican government, foreshadowing possible additional action for the administratio",
+      "title": "Trump&#039;s drug czar threatens military action against cartels &#039;at any time&#039; if Mexico doesn&#039;t cooperate",
+      "desc": "Correction: A previous version of this article mischaracterized comments made by Sara Carter, head of the White House Office of National Drug Control Policy. President Trump’s drug czar vowed to take ",
       "link": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
       "date": "Dec 30, 2026",
       "rawDate": "Wed, 30 Dec 2026 22:43:15 +0000",
@@ -308,40 +470,13 @@
       "tag": "safety"
     },
     {
-      "title": "Whitmer signs first overhaul of Michigan’s mobile home park law since 1987",
-      "desc": "A bill package signed by Gov. Gretchen Whitmer strengthens oversight and expands protections for residents of mobile home parks.",
-      "link": "https://www.mlive.com/news/2026/12/whitmer-signs-first-overhaul-of-michigans-mobile-home-park-law-since-1987.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 17:58:55 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Newsom roasted after posting farewell-to-California vid: ‘A legend in his own mind’",
-      "desc": "Term-limited gov eyes 2028 White House race.",
-      "link": "https://www.mlive.com/politics/2026/12/newsom-roasted-after-posting-farewell-to-california-vid-a-legend-in-his-own-mind.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 17:32:13 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
       "title": "Betsy DeVos praises Whitmer’s education tax opt in, state superintendent ‘disappointed’",
       "desc": "Stakeholders have shared strong opinions on Gov. Gretchen Whitmer's decision to opt Michigan into President Donald Trump's Education Freedom Tax Credit.",
       "link": "https://www.mlive.com/politics/2026/12/betsy-devos-praises-whitmers-education-tax-opt-in-state-superintendent-disappointed.html",
       "date": "Dec 30, 2026",
       "rawDate": "Wed, 30 Dec 2026 16:55:03 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "Historic Saginaw drug store’s building hits the market",
-      "desc": "The former drug store began as a hardware and grocery store in 1862 before transitioning to a pharmacy in 1906.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/historic-saginaw-drug-stores-building-hits-the-market.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 16:49:12 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
+      "source": "MLive Education",
+      "tag": "education"
     },
     {
       "title": "2 injured, 1 critically, after stabbing in Flint",
@@ -350,15 +485,6 @@
       "date": "Dec 30, 2026",
       "rawDate": "Wed, 30 Dec 2026 16:39:35 +0000",
       "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Cuba strikes spark debate over Trump’s war power authority",
-      "desc": "The U.S. military strikes in Cuba this week are raising fresh legal questions about international law and whether President Trump was authorized to order the strikes without permission from Congress. ",
-      "link": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 16:25:28 +0000",
-      "source": "The Hill Defense",
       "tag": "safety"
     },
     {
@@ -389,33 +515,6 @@
       "tag": "technology"
     },
     {
-      "title": "Campos-Duffy on Cuba strike criticism: Americans &#039;rightfully war weary &#038; skeptical&#039;",
-      "desc": "Fox News’s Rachel Campos-Duffy said Tuesday President Trump should “choose engagements wisely” after launching military strikes on Cuba, cautioning that Americans are weary from yet another foreign en",
-      "link": "https://thehill.com/media/6308004-campos-duffy-urges-trump-caution/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 15:56:01 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Florida Republican: &#039;I don&#039;t think we should be so shy about advocating for regime change&#039;",
-      "desc": "Rep. Mario Díaz-Balart (R-Fla.) called for the U.S. to step up its support for the Cuban opposition and regime change following President Trump’s military strikes on the island earlier this week. “I d",
-      "link": "https://thehill.com/homenews/house/6307891-mario-diaz-balart-florida-cuba-regime-change-us-strikes-trump-administration/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 15:47:03 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "2 National Guard fighter jets collide on Arizona tarmac",
-      "desc": "Two National Guard F-16 fighter jets collided and caught fire Tuesday on the runway at Tucson International Airport in Arizona.   The aircraft were assigned to the 162nd Wing and the pilots are underg",
-      "link": "https://thehill.com/policy/defense/6307719-arizona-national-guard-fighter-jet-collision-tucson/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 14:48:25 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
       "title": "El-Sayed, Andrews joining Sanders on Senate Health panel",
       "desc": "Sens.-elect Abdul El-Sayed (D-Mich.) and Annie Andrews (D-S.C.) will join Sen. Bernie Sanders (I-Vt.) on the Senate Health, Education, Labor and Pensions (HELP) Committee next month, as Democrats prep",
       "link": "https://thehill.com/homenews/senate/6307530-el-sayed-andrews-join-help-committee/",
@@ -423,69 +522,6 @@
       "rawDate": "Wed, 30 Dec 2026 14:41:37 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Waltz says US knows who supplied Cuba with attack drones, declines to elaborate",
-      "desc": "Mike Waltz, the U.S. ambassador to the United Nations, suggested Tuesday that the Trump administration knows who supplied Cuba with certain components for alleged attack drones that officials believed",
-      "link": "https://thehill.com/homenews/administration/6307498-mike-waltz-cuba-drones-military-strikes-justification/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 14:11:00 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Mark Kelly: Cuba strikes &#039;like Iran all over again&#039;",
-      "desc": "Sen. Mark Kelly (D-Ariz.) on Tuesday warned that the U.S. risks getting bogged down in another war following President Trump’s decision to strike Cuba, questioning what the administration hopes to acc",
-      "link": "https://thehill.com/homenews/senate/6307487-mark-kelly-donald-trump-intelligence-cuba-strikes-iran-war-comparison/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 14:02:00 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "See which Saginaw-area businesses closed in 2026",
-      "desc": "Several Saginaw-area businesses shuttered this year, including three Wendy's locations, a Pottery Barn Outlet, and a decades-old family pharmacy.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/see-which-saginaw-area-businesses-closed-in-2026.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 13:30:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Panetta: Trump military actions &#039;a message of weakness to the world&#039;",
-      "desc": "Former Defense Secretary Leon Panetta said Tuesday that President Trump has diminished the country’s standing on the world stage through his military actions in Iran and Cuba. “The United States has b",
-      "link": "https://thehill.com/homenews/administration/6307436-leon-panetta-donald-trump-military-actions-fallout/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 12:55:05 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
-    },
-    {
-      "title": "Trump has a message for Democrats who want to tear down his ballroom",
-      "desc": "\"It wouldn’t even make a dent after a day of knocking,\" the president told The Washington Post.",
-      "link": "https://www.mlive.com/politics/2026/12/trump-has-a-message-for-democrats-who-want-to-tear-down-his-ballroom.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 12:55:00 +0000",
-      "source": "MLive Politics",
-      "tag": "government"
-    },
-    {
-      "title": "International manufacturer, decades old assisted living center among Bay County businesses that closed in 2026",
-      "desc": "From a 140-year-old assisted living facility to the closure of SK Siltron’s Bay County site, 2026 brought closures, consolidations and new directions for familiar local establishments.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/international-manufacturer-decades-old-assisted-living-center-among-bay-county-businesses-that-closed-in-2026.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 12:45:00 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
-      "desc": "ANKARA, Turkey (AP) — Turkey’s Defense Ministry announced Wednesday that its Russian-made S-400 air defense systems have been removed from Turkish territory, potentially lifting a major obstacle to it",
-      "link": "https://thehill.com/policy/defense/turkey-russia-s-400-f-35s/",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 12:20:42 +0000",
-      "source": "The Hill Defense",
-      "tag": "safety"
     },
     {
       "title": "Wayne County community college first in Michigan to offer new job training grants",
@@ -497,18 +533,18 @@
       "tag": "education"
     },
     {
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "desc": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "desc": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
       "date": "Dec 30, 2026",
       "rawDate": "Wed, 30 Dec 2026 11:30:00 +0000",
       "source": "Wired",
       "tag": "technology"
     },
     {
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "desc": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "desc": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
       "date": "Dec 30, 2026",
       "rawDate": "Wed, 30 Dec 2026 11:30:00 +0000",
       "source": "Wired",
@@ -542,33 +578,6 @@
       "tag": "technology"
     },
     {
-      "title": "State troopers on scene of barricaded suspect in Calhoun County",
-      "desc": "State police have asked nearby residents to remain indoors if possible.",
-      "link": "https://www.mlive.com/news/kalamazoo/2026/12/michigan-state-police-respond-to-barricaded-suspect-in-calhoun-county.html",
-      "date": "Dec 30, 2026",
-      "rawDate": "Wed, 30 Dec 2026 00:01:05 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Bomb threat on Frontier flight from Detroit not credible",
-      "desc": "The plane landed safely at LaGuardia on Tuesday, and passengers were evacuated while law enforcement swept the aircraft, the airline said.",
-      "link": "https://www.mlive.com/news/2026/12/bomb-threat-on-frontier-flight-from-detroit-deemed-not-credible.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 23:42:22 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
-      "title": "Mayor, police urge revelers to not fire guns to ring in New Year’s in Flint",
-      "desc": "“Remember, what goes up must come down. A single bullet can injure or kill an innocent person,” said Flint Assistant Police Chief Kevin Smith.",
-      "link": "https://www.mlive.com/news/flint/2026/12/mayor-police-urge-revelers-to-not-fire-guns-to-ring-in-new-years-in-flint.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 22:44:31 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Trump signs sweeping bipartisan health package into law",
       "desc": "President Trump signed into law the bipartisan healthcare package that Congress passed just before leaving Washington for the year, a White House spokesperson said Tuesday.  The Health Care Extenders ",
       "link": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
@@ -576,24 +585,6 @@
       "rawDate": "Tue, 29 Dec 2026 22:09:15 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Ypsilanti pizzeria to close amid slow business, economic uncertainty",
-      "desc": "Owner Omar Sowe is closing his halal pizzeria after struggling with slow sales and unpaid rent.",
-      "link": "https://www.mlive.com/news/ann-arbor/2026/12/ypsilanti-pizzeria-to-close-amid-slow-business-economic-uncertainty.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 22:02:35 +0000",
-      "source": "MLive Business",
-      "tag": "associations"
-    },
-    {
-      "title": "Saginaw felon with 9 gun convictions charged with firearm offenses again",
-      "desc": "Clarence Thomas was caught by police driving with a stolen handgun, shortly after someone in a vehicle resembling his opened fire on a house on Throop Street.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/saginaw-felon-charged-again-with-firearm-offenses-after-police-catch-him-with-stolen-gun.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 21:48:16 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Sanders invites AI CEOs to testify before Senate Health panel",
@@ -614,15 +605,6 @@
       "tag": "education"
     },
     {
-      "title": "Flint interim chief has lacked active Michigan police license since 2013",
-      "desc": "Flint's interim police chief James Gill has lacked an active Michigan law enforcement license since 2013. City officials say they knew this before appointing him.",
-      "link": "https://www.mlive.com/news/flint/2026/12/flint-interim-chief-has-lacked-active-michigan-police-license-since-2013.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 20:35:37 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
-    },
-    {
       "title": "Himes warns against idea Trump can launch war over &#039;scary stuff&#039; in Cuba",
       "desc": "Rep. Jim Himes (D-Conn.) pushed back Tuesday on President Trump’s justification for striking Cuba, arguing that the presence of potentially threatening weapons does not give a president free rein to l",
       "link": "https://thehill.com/homenews/house/6306296-himes-criticizes-trump-cuba-strikes/",
@@ -630,15 +612,6 @@
       "rawDate": "Tue, 29 Dec 2026 20:03:37 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Cheboygan driver charged after hitting parked state police patrol car",
-      "desc": "A Gaylord Post trooper and a juvenile were treated and released after the rear-end crash on Mackinaw Avenue. Police say the driver was impaired.",
-      "link": "https://www.mlive.com/news/2026/12/cheboygan-driver-charged-after-hitting-parked-state-police-patrol-car.html",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 19:41:03 +0000",
-      "source": "MLive Crime",
-      "tag": "safety"
     },
     {
       "title": "Sherrod Brown, former Banking chair, to return to panel",
@@ -659,33 +632,6 @@
       "tag": "health"
     },
     {
-      "title": "Bessent, citing Musk&#039;s deposits, says 4 million more Trump Accounts claimed",
-      "desc": "Treasury Secretary Scott Bessent said Monday that parents have claimed an additional 4 million Trump Accounts, the Trump administration’s new investment accounts for children. Bessent also praised tec",
-      "link": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 17:02:35 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Altman, Musk, Zuckerberg to appear before House panel",
-      "desc": "A group of leading AI CEOs will testify before the House Energy and Commerce Committee in the new year, the panel announced Tuesday. Anthropic's Dario Amodei, OpenAI's Sam Altman, Meta's Mark Zuckerbe",
-      "link": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 16:05:53 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
-      "title": "Wyoming governor declares state of emergency after cyberattacks on state agencies",
-      "desc": "One incident earlier this month impacted the state’s payroll system and delayed payments to state vendors and contractors, while a later attack led the state to take several of its websites and online",
-      "link": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
-      "date": "Dec 29, 2026",
-      "rawDate": "Tue, 29 Dec 2026 13:29:58 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
-    },
-    {
       "title": "Democrats have big plans for healthcare. Here&#039;s what could stand in their way",
       "desc": "Democrats are ramping up for a fight to enact sweeping healthcare reforms when they take control of Congress next year, but achieving some of those legislative goals could be an uphill battle.  The in",
       "link": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/",
@@ -693,15 +639,6 @@
       "rawDate": "Tue, 29 Dec 2026 11:00:00 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
-      "desc": "Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a report ",
-      "link": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
-      "date": "Dec 28, 2026",
-      "rawDate": "Mon, 28 Dec 2026 21:33:43 +0000",
-      "source": "The Hill Tech",
-      "tag": "technology"
     },
     {
       "title": "Reversing Medicaid cuts is first priority, Jeffries says",
@@ -783,24 +720,6 @@
       "rawDate": "Thu, 24 Dec 2026 20:04:46 +0000",
       "source": "The Hill Healthcare",
       "tag": "health"
-    },
-    {
-      "title": "Plan to turn former Grand Rapids school into affordable housing gets financial boost",
-      "desc": "The state has awarded $1.65 million in federal low-income housing tax credits to a project that would turn the former Stocking Elementary School property into 48 affordable apartments.",
-      "link": "https://www.mlive.com/news/grand-rapids/2026/12/plan-to-turn-former-grand-rapids-school-into-affordable-housing-gets-financial-boost.html",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 13:55:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
-    },
-    {
-      "title": "How a Saginaw teen’s talents — and the mentors who believed in him — helped him reach his dream college",
-      "desc": "Joseph Hale is the first in his family to attend college, and he says he knows others are watching his example.",
-      "link": "https://www.mlive.com/news/saginaw-bay-city/2026/12/how-a-saginaw-teens-talents-and-the-mentors-who-believed-in-him-helped-him-reach-his-dream-college.html",
-      "date": "Dec 24, 2026",
-      "rawDate": "Thu, 24 Dec 2026 12:40:00 +0000",
-      "source": "MLive Education",
-      "tag": "education"
     },
     {
       "title": "Public health officials warn RFK Jr. could undermine CDC&#039;s measles plan",
